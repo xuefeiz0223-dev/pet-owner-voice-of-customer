@@ -1,0 +1,20 @@
+# Raw and intermediate data are large and come from a third-party dataset:
+# never commit them. Anyone can rebuild them with the scripts in src/.
+data/raw/
+data/interim/
+data/processed/
+
+# Python / notebooks / OS noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# Files with full review text stay local (licensing); text-free validation labels are in outputs/tables/
+outputs/samples/
+# Large review-level Tableau extracts can be rebuilt with src/12_export_tableau.py
+outputs/tableau/reviews.csv
+outputs/tableau/review_themes.csv
+# Personal notes and guides (Chinese) - not part of the public repo
+docs/for_me/
