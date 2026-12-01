@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pet Owner Voice of Customer - Key Findings</title>
+<style>
+  @page { size: Letter; margin: 0.5in 0.6in 0.45in 0.6in; }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color: #191919; font-size: 11pt;
+         line-height: 1.32; margin: 0; }
+  .eyebrow { font-size: 8.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: #666; margin: 0 0 4pt; }
+  h1 { font-size: 19pt; line-height: 1.15; margin: 0 0 5pt; font-weight: 700; letter-spacing: -0.01em; }
+  .sub { color: #555; font-size: 10.5pt; margin: 0 0 9pt; }
+  .kpis { display: flex; gap: 0; border-top: 1px solid #e3e3e3; border-bottom: 1px solid #e3e3e3;
+          padding: 6pt 0; margin-bottom: 10pt; }
+  .kpi { flex: 1; padding: 0 8pt; border-left: 1px solid #ececec; }
+  .kpi:first-child { border-left: none; padding-left: 0; }
+  .kpi b { display: block; font-size: 13pt; font-weight: 700; }
+  .kpi span { font-size: 8.5pt; color: #666; line-height: 1.25; display: block; }
+  .finding { border-left: 4px solid; padding: 1pt 0 1pt 11pt; margin: 0 0 9pt; }
+  .finding h2 { font-size: 12.5pt; margin: 0 0 3pt; font-weight: 700; }
+  .finding h2 .n { color: #888; font-weight: 600; margin-right: 4pt; }
+  ul { margin: 0 0 5pt; padding-left: 13pt; }
+  li { margin: 0 0 2.5pt; }
+  .rec { background: #f4f6f9; border-radius: 4px; padding: 5pt 8pt; }
+  .rec b { font-weight: 700; }
+  .dog { border-color: #257de0; } .cat { border-color: #f47230; } .flea { border-color: #00b894; }
+  .foot { font-size: 8pt; color: #666; border-top: 1px solid #e3e3e3; padding-top: 5pt; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <p class="eyebrow">Pet owner voice of customer &middot; Amazon reviews, Jan 2019 &ndash; Sep 2023</p>
+  <h1>Pet owners forgive a high price, not a product that fails at first use</h1>
+  <p class="sub">224,941 verified Amazon reviews of the top 10 brands in dog food, cat litter and flea &amp; tick.
+     58&ndash;79% of negative reviews describe a first-use problem; price complaints barely move ratings (&le;2 points).</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>224,941</b><span>verified reviews,<br>30 brands, 3 categories</span></div>
+    <div class="kpi"><b>33 themes</b><span>two-level codebook built<br>from 300 hand-read reviews</span></div>
+    <div class="kpi"><b>86% / 95%</b><span>hand-checked tag precision<br>(complaints / praise)</span></div>
+    <div class="kpi"><b>AUC 0.84&ndash;0.91</b><span>key driver models,<br>one per category</span></div>
+  </div>
+
+  <div class="finding flea">
+    <h2><span class="n">1</span>Flea &amp; tick: efficacy and trust decide the rating</h2>
+    <ul>
+      <li>&ldquo;Doesn&rsquo;t work&rdquo; appears in 63% of negative reviews and adds 46 points to the chance of a
+          1&ndash;2&#9733; review, the largest driver in the study.</li>
+      <li>&ldquo;It used to work&rdquo; complaints run about 2&times; the category rate for Frontline and Advantage;
+          11% of Seresto&rsquo;s negative reviews doubt the collar is genuine (3&times; the category).</li>
+      <li>After the March 2021 news reports on EPA incident data, Seresto&rsquo;s negative reviews citing a safety
+          scare rose from 2.5% to 12.6%; other brands stayed near 2.4%.</li>
+    </ul>
+    <div class="rec"><b>Recommendation:</b> make efficacy checkable and trust visible. Ship a &ldquo;not working?&rdquo;
+      guide (dosing, treating the home, resistance) with every order, add a serial-number authenticity check, and keep
+      a safety-communication plan ready for news events.</div>
+  </div>
+
+  <div class="finding dog">
+    <h2><span class="n">2</span>Dog food: the pet&rsquo;s reaction makes or breaks the review</h2>
+    <ul>
+      <li>Refusal (20% of negative reviews), digestive upset (21%) and illness (15%) lead; spoiled or contaminated
+          food hurts most per mention (+27 points), and 1 in 5 of those reviews contrasts Amazon with store purchases.</li>
+      <li>Friction is rising: price complaints doubled (3.8% &rarr; 7.7% of negative reviews, 2019&ndash;22) and
+          &ldquo;can&rsquo;t return it&rdquo; climbed from 2.7% to 6.6% (2023).</li>
+    </ul>
+    <div class="rec"><b>Recommendation:</b> offer a &ldquo;picky pet&rdquo; guarantee that refunds without a return,
+      add a gradual-switch feeding guide to first orders, and audit lot freshness for online inventory.</div>
+  </div>
+
+  <div class="finding cat">
+    <h2><span class="n">3</span>Cat litter: the basics fail, and bold claims make it worse</h2>
+    <ul>
+      <li>Poor clumping (24% of negative reviews, +24 points), tracking (22%) and dust (21%) dominate; 29% of dust
+          complaints quote a &ldquo;dust-free&rdquo; or &ldquo;low-dust&rdquo; claim back at the brand.</li>
+      <li>Each brand has a signature weak spot: dust for Nature&rsquo;s Miracle (48% of its negative reviews), tracking
+          for &ouml;kocat (38%), refills that run out early for PetSafe (7&times; the category rate).</li>
+    </ul>
+    <div class="rec"><b>Recommendation:</b> fix the brand&rsquo;s signature weak spot first, and back each performance
+      claim with a published test, or soften it.</div>
+  </div>
+
+  <div class="foot">
+    <b>Method.</b> Reviews were tagged with a regex codebook (33 themes) and validated on 490 hand-checked tags:
+    86% precision for pain points in 1&ndash;3&#9733; reviews, 95% for praise in 4&ndash;5&#9733; reviews. &ldquo;Points&rdquo;
+    are average marginal effects on the probability of a 1&ndash;2&#9733; review from one logistic regression per
+    category (themes + review length). These are associations, not causal effects; incident reports do not establish
+    causation. <b>Data:</b> Amazon Reviews 2023 (Hou et al., 2024, arXiv:2403.03952), used for education only.
+  </div>
+</body>
+</html>
