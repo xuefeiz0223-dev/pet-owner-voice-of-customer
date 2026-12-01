@@ -8,7 +8,7 @@ for the top 10 brands in three categories: **dog food, cat litter, and flea & ti
 > 58–79% of negative reviews describe a first-use problem; price complaints barely move ratings (≤2 points).
 
 - 📄 One-page findings: [`docs/Findings_OnePager.pdf`](docs/Findings_OnePager.pdf)
-- 📊 Interactive dashboard (Tableau Public): *link to be added*
+- 📊 Interactive dashboard (Tableau Public): [Pet Owner Voice of Customer](https://public.tableau.com/app/profile/xuefei.zhong/viz/PetOwnerVoiceofCustomer/PetOwnerVoiceofCustomer) — pick a category and a brand to see review volume, the problems behind 1–2★ reviews, how they moved over time, and each brand's weak spots versus its category
 
 ---
 
@@ -139,7 +139,7 @@ raw JSONL (8.4 GB) ──► 01 product table ──► 02 stream & filter revie
 src/                 pipeline scripts, run in order (run_all.py), config.py, themes.py (codebook)
 outputs/figures/     fig01–fig11 (PNG)
 outputs/tables/      every number behind the charts, data funnel, model results, validation summary
-outputs/tableau/     tidy tables for the Tableau Public dashboard
+outputs/tableau/     tidy tables for the dashboard + the packaged workbook (pet_owner_voc.twbx)
 docs/                one-page findings (PDF + HTML source), codebook.csv
 data/                raw / interim / processed (not committed)
 ```
