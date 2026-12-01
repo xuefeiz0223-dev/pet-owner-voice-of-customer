@@ -1,0 +1,4 @@
+analysis_category,products,with_price,p10,median,p90,pct_with_price
+Dog Food,990,425,17.98,42.0,89.98,0.43
+Cat Litter,341,106,12.95,25.48,54.74,0.31
+Flea & Tick,188,137,9.66,29.67,71.79,0.73

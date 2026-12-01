@@ -1,0 +1,28 @@
+round,measure,value,n
+1,sample precision (themes equally weighted),76.0,100
+1,precision weighted by theme frequency,82.8,100
+1,sample precision - context,66.7,3
+1,sample precision - pain,76.1,67
+1,sample precision - praise,76.7,30
+2,sample precision (themes equally weighted),81.0,100
+2,precision weighted by theme frequency,87.6,100
+2,sample precision - context,100.0,3
+2,sample precision - pain,77.6,67
+2,sample precision - praise,86.7,30
+3,sample precision (themes equally weighted),79.0,100
+3,precision weighted by theme frequency,84.6,100
+3,sample precision - context,100.0,3
+3,sample precision - pain,73.1,67
+3,sample precision - praise,90.0,30
+4,sample precision (themes equally weighted),75.0,100
+4,precision weighted by theme frequency,84.7,100
+4,sample precision - context,66.7,3
+4,sample precision - pain,65.7,67
+4,sample precision - praise,96.7,30
+5,sample precision (themes equally weighted),62.9,70
+5,precision weighted by theme frequency,59.2,70
+5,sample precision - pain,58.3,60
+5,sample precision - praise,90.0,10
+6,sample precision (themes equally weighted),75.0,20
+6,precision weighted by theme frequency,76.4,20
+6,sample precision - pain,75.0,20

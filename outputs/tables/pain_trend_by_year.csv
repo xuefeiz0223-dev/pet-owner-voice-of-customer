@@ -1,0 +1,266 @@
+analysis_category,year,reviews,negative_reviews,pct_negative,theme_id,theme,pct_of_negative,mentions
+Dog Food,2019,22388,2767,12.36,pet_rejects,Pet refuses it (won't eat / won't use),20.24,560
+Dog Food,2019,22388,2767,12.36,digestive_upset,"Vomiting, diarrhea or upset stomach",21.72,601
+Dog Food,2019,22388,2767,12.36,got_sick,"Pet got sick, needed the vet, or died",15.65,433
+Dog Food,2019,22388,2767,12.36,skin_reaction,"Skin reaction, hair loss or itching",3.14,87
+Dog Food,2019,22388,2767,12.36,bad_smell,Product smells bad / scent too strong,4.05,112
+Dog Food,2019,22388,2767,12.36,changed_inconsistent,Formula changed / inconsistent batches,6.79,188
+Dog Food,2019,22388,2767,12.36,contamination_defect,"Spoiled, contaminated or defective",11.13,308
+Dog Food,2019,22388,2767,12.36,price_value,Too expensive / price went up,3.79,105
+Dog Food,2019,22388,2767,12.36,listing_mismatch,Not as described / wrong item / false claims,2.17,60
+Dog Food,2019,22388,2767,12.36,damaged_packaging,"Arrived damaged, opened or leaking",10.01,277
+Dog Food,2019,22388,2767,12.36,delivery_problem,"Late, missing or short delivery",1.08,30
+Dog Food,2019,22388,2767,12.36,authenticity,Counterfeit / untrusted seller,1.41,39
+Dog Food,2019,22388,2767,12.36,hard_to_use,"Hard to apply, messy, or won't stay on",0.47,13
+Dog Food,2019,22388,2767,12.36,returns_service,Can't return / refund / poor service,2.67,74
+Dog Food,2019,22388,2767,12.36,safety_concern,"Safety scare: recall, FDA/EPA, toxic",5.75,159
+Dog Food,2019,22388,2767,12.36,texture_size,Texture or kibble size problems,2.53,70
+Dog Food,2020,23752,3907,16.45,pet_rejects,Pet refuses it (won't eat / won't use),19.71,770
+Dog Food,2020,23752,3907,16.45,digestive_upset,"Vomiting, diarrhea or upset stomach",21.58,843
+Dog Food,2020,23752,3907,16.45,got_sick,"Pet got sick, needed the vet, or died",15.0,586
+Dog Food,2020,23752,3907,16.45,skin_reaction,"Skin reaction, hair loss or itching",2.61,102
+Dog Food,2020,23752,3907,16.45,bad_smell,Product smells bad / scent too strong,4.63,181
+Dog Food,2020,23752,3907,16.45,changed_inconsistent,Formula changed / inconsistent batches,6.27,245
+Dog Food,2020,23752,3907,16.45,contamination_defect,"Spoiled, contaminated or defective",13.97,546
+Dog Food,2020,23752,3907,16.45,price_value,Too expensive / price went up,4.5,176
+Dog Food,2020,23752,3907,16.45,listing_mismatch,Not as described / wrong item / false claims,1.77,69
+Dog Food,2020,23752,3907,16.45,damaged_packaging,"Arrived damaged, opened or leaking",10.08,394
+Dog Food,2020,23752,3907,16.45,delivery_problem,"Late, missing or short delivery",1.0,39
+Dog Food,2020,23752,3907,16.45,authenticity,Counterfeit / untrusted seller,1.87,73
+Dog Food,2020,23752,3907,16.45,hard_to_use,"Hard to apply, messy, or won't stay on",0.41,16
+Dog Food,2020,23752,3907,16.45,returns_service,Can't return / refund / poor service,2.84,111
+Dog Food,2020,23752,3907,16.45,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.92,114
+Dog Food,2020,23752,3907,16.45,texture_size,Texture or kibble size problems,3.02,118
+Dog Food,2021,22483,4338,19.29,pet_rejects,Pet refuses it (won't eat / won't use),21.37,927
+Dog Food,2021,22483,4338,19.29,digestive_upset,"Vomiting, diarrhea or upset stomach",21.02,912
+Dog Food,2021,22483,4338,19.29,got_sick,"Pet got sick, needed the vet, or died",15.68,680
+Dog Food,2021,22483,4338,19.29,skin_reaction,"Skin reaction, hair loss or itching",2.14,93
+Dog Food,2021,22483,4338,19.29,bad_smell,Product smells bad / scent too strong,4.29,186
+Dog Food,2021,22483,4338,19.29,changed_inconsistent,Formula changed / inconsistent batches,6.96,302
+Dog Food,2021,22483,4338,19.29,contamination_defect,"Spoiled, contaminated or defective",10.49,455
+Dog Food,2021,22483,4338,19.29,price_value,Too expensive / price went up,5.83,253
+Dog Food,2021,22483,4338,19.29,listing_mismatch,Not as described / wrong item / false claims,2.1,91
+Dog Food,2021,22483,4338,19.29,damaged_packaging,"Arrived damaged, opened or leaking",8.6,373
+Dog Food,2021,22483,4338,19.29,delivery_problem,"Late, missing or short delivery",1.24,54
+Dog Food,2021,22483,4338,19.29,authenticity,Counterfeit / untrusted seller,1.43,62
+Dog Food,2021,22483,4338,19.29,hard_to_use,"Hard to apply, messy, or won't stay on",0.21,9
+Dog Food,2021,22483,4338,19.29,returns_service,Can't return / refund / poor service,3.87,168
+Dog Food,2021,22483,4338,19.29,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.21,96
+Dog Food,2021,22483,4338,19.29,texture_size,Texture or kibble size problems,3.23,140
+Dog Food,2022,20629,3683,17.85,pet_rejects,Pet refuses it (won't eat / won't use),19.28,710
+Dog Food,2022,20629,3683,17.85,digestive_upset,"Vomiting, diarrhea or upset stomach",19.52,719
+Dog Food,2022,20629,3683,17.85,got_sick,"Pet got sick, needed the vet, or died",14.25,525
+Dog Food,2022,20629,3683,17.85,skin_reaction,"Skin reaction, hair loss or itching",2.31,85
+Dog Food,2022,20629,3683,17.85,bad_smell,Product smells bad / scent too strong,4.45,164
+Dog Food,2022,20629,3683,17.85,changed_inconsistent,Formula changed / inconsistent batches,4.89,180
+Dog Food,2022,20629,3683,17.85,contamination_defect,"Spoiled, contaminated or defective",12.03,443
+Dog Food,2022,20629,3683,17.85,price_value,Too expensive / price went up,7.66,282
+Dog Food,2022,20629,3683,17.85,listing_mismatch,Not as described / wrong item / false claims,1.9,70
+Dog Food,2022,20629,3683,17.85,damaged_packaging,"Arrived damaged, opened or leaking",10.4,383
+Dog Food,2022,20629,3683,17.85,delivery_problem,"Late, missing or short delivery",2.28,84
+Dog Food,2022,20629,3683,17.85,authenticity,Counterfeit / untrusted seller,1.33,49
+Dog Food,2022,20629,3683,17.85,hard_to_use,"Hard to apply, messy, or won't stay on",0.35,13
+Dog Food,2022,20629,3683,17.85,returns_service,Can't return / refund / poor service,5.08,187
+Dog Food,2022,20629,3683,17.85,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.01,74
+Dog Food,2022,20629,3683,17.85,texture_size,Texture or kibble size problems,2.74,101
+Dog Food,2023,6172,1158,18.76,pet_rejects,Pet refuses it (won't eat / won't use),19.86,230
+Dog Food,2023,6172,1158,18.76,digestive_upset,"Vomiting, diarrhea or upset stomach",16.41,190
+Dog Food,2023,6172,1158,18.76,got_sick,"Pet got sick, needed the vet, or died",11.14,129
+Dog Food,2023,6172,1158,18.76,skin_reaction,"Skin reaction, hair loss or itching",2.07,24
+Dog Food,2023,6172,1158,18.76,bad_smell,Product smells bad / scent too strong,3.97,46
+Dog Food,2023,6172,1158,18.76,changed_inconsistent,Formula changed / inconsistent batches,5.27,61
+Dog Food,2023,6172,1158,18.76,contamination_defect,"Spoiled, contaminated or defective",11.4,132
+Dog Food,2023,6172,1158,18.76,price_value,Too expensive / price went up,7.43,86
+Dog Food,2023,6172,1158,18.76,listing_mismatch,Not as described / wrong item / false claims,2.76,32
+Dog Food,2023,6172,1158,18.76,damaged_packaging,"Arrived damaged, opened or leaking",9.76,113
+Dog Food,2023,6172,1158,18.76,delivery_problem,"Late, missing or short delivery",2.42,28
+Dog Food,2023,6172,1158,18.76,authenticity,Counterfeit / untrusted seller,0.6,7
+Dog Food,2023,6172,1158,18.76,hard_to_use,"Hard to apply, messy, or won't stay on",0.6,7
+Dog Food,2023,6172,1158,18.76,returns_service,Can't return / refund / poor service,6.65,77
+Dog Food,2023,6172,1158,18.76,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.76,32
+Dog Food,2023,6172,1158,18.76,texture_size,Texture or kibble size problems,2.59,30
+Cat Litter,2019,14560,2797,19.21,pet_rejects,Pet refuses it (won't eat / won't use),4.4,123
+Cat Litter,2019,14560,2797,19.21,digestive_upset,"Vomiting, diarrhea or upset stomach",0.43,12
+Cat Litter,2019,14560,2797,19.21,got_sick,"Pet got sick, needed the vet, or died",1.39,39
+Cat Litter,2019,14560,2797,19.21,skin_reaction,"Skin reaction, hair loss or itching",0.72,20
+Cat Litter,2019,14560,2797,19.21,odor_control_fail,Doesn't control litter-box odor,11.66,326
+Cat Litter,2019,14560,2797,19.21,dusty,Dusty litter,21.88,612
+Cat Litter,2019,14560,2797,19.21,tracking_mess,Tracks everywhere / messy,17.91,501
+Cat Litter,2019,14560,2797,19.21,clumping_fail,"Poor clumping, mushy or sticks to box",26.6,744
+Cat Litter,2019,14560,2797,19.21,bad_smell,Product smells bad / scent too strong,3.47,97
+Cat Litter,2019,14560,2797,19.21,changed_inconsistent,Formula changed / inconsistent batches,5.33,149
+Cat Litter,2019,14560,2797,19.21,contamination_defect,"Spoiled, contaminated or defective",1.64,46
+Cat Litter,2019,14560,2797,19.21,price_value,Too expensive / price went up,4.29,120
+Cat Litter,2019,14560,2797,19.21,listing_mismatch,Not as described / wrong item / false claims,1.36,38
+Cat Litter,2019,14560,2797,19.21,damaged_packaging,"Arrived damaged, opened or leaking",5.11,143
+Cat Litter,2019,14560,2797,19.21,delivery_problem,"Late, missing or short delivery",0.54,15
+Cat Litter,2019,14560,2797,19.21,authenticity,Counterfeit / untrusted seller,1.11,31
+Cat Litter,2019,14560,2797,19.21,hard_to_use,"Hard to apply, messy, or won't stay on",3.79,106
+Cat Litter,2019,14560,2797,19.21,returns_service,Can't return / refund / poor service,1.0,28
+Cat Litter,2019,14560,2797,19.21,safety_concern,"Safety scare: recall, FDA/EPA, toxic",0.89,25
+Cat Litter,2019,14560,2797,19.21,wears_off,Wears off too soon / doesn't last,1.32,37
+Cat Litter,2020,16011,3700,23.11,pet_rejects,Pet refuses it (won't eat / won't use),4.92,182
+Cat Litter,2020,16011,3700,23.11,digestive_upset,"Vomiting, diarrhea or upset stomach",0.57,21
+Cat Litter,2020,16011,3700,23.11,got_sick,"Pet got sick, needed the vet, or died",1.49,55
+Cat Litter,2020,16011,3700,23.11,skin_reaction,"Skin reaction, hair loss or itching",1.46,54
+Cat Litter,2020,16011,3700,23.11,odor_control_fail,Doesn't control litter-box odor,10.54,390
+Cat Litter,2020,16011,3700,23.11,dusty,Dusty litter,22.43,830
+Cat Litter,2020,16011,3700,23.11,tracking_mess,Tracks everywhere / messy,26.27,972
+Cat Litter,2020,16011,3700,23.11,clumping_fail,"Poor clumping, mushy or sticks to box",23.43,867
+Cat Litter,2020,16011,3700,23.11,bad_smell,Product smells bad / scent too strong,4.54,168
+Cat Litter,2020,16011,3700,23.11,changed_inconsistent,Formula changed / inconsistent batches,4.3,159
+Cat Litter,2020,16011,3700,23.11,contamination_defect,"Spoiled, contaminated or defective",1.3,48
+Cat Litter,2020,16011,3700,23.11,price_value,Too expensive / price went up,3.81,141
+Cat Litter,2020,16011,3700,23.11,listing_mismatch,Not as described / wrong item / false claims,1.65,61
+Cat Litter,2020,16011,3700,23.11,damaged_packaging,"Arrived damaged, opened or leaking",3.86,143
+Cat Litter,2020,16011,3700,23.11,delivery_problem,"Late, missing or short delivery",0.84,31
+Cat Litter,2020,16011,3700,23.11,authenticity,Counterfeit / untrusted seller,0.89,33
+Cat Litter,2020,16011,3700,23.11,hard_to_use,"Hard to apply, messy, or won't stay on",2.97,110
+Cat Litter,2020,16011,3700,23.11,returns_service,Can't return / refund / poor service,0.92,34
+Cat Litter,2020,16011,3700,23.11,safety_concern,"Safety scare: recall, FDA/EPA, toxic",1.16,43
+Cat Litter,2020,16011,3700,23.11,wears_off,Wears off too soon / doesn't last,0.92,34
+Cat Litter,2021,15843,3882,24.5,pet_rejects,Pet refuses it (won't eat / won't use),5.15,200
+Cat Litter,2021,15843,3882,24.5,digestive_upset,"Vomiting, diarrhea or upset stomach",0.64,25
+Cat Litter,2021,15843,3882,24.5,got_sick,"Pet got sick, needed the vet, or died",1.21,47
+Cat Litter,2021,15843,3882,24.5,skin_reaction,"Skin reaction, hair loss or itching",1.03,40
+Cat Litter,2021,15843,3882,24.5,odor_control_fail,Doesn't control litter-box odor,10.23,397
+Cat Litter,2021,15843,3882,24.5,dusty,Dusty litter,19.73,766
+Cat Litter,2021,15843,3882,24.5,tracking_mess,Tracks everywhere / messy,24.01,932
+Cat Litter,2021,15843,3882,24.5,clumping_fail,"Poor clumping, mushy or sticks to box",22.28,865
+Cat Litter,2021,15843,3882,24.5,bad_smell,Product smells bad / scent too strong,4.04,157
+Cat Litter,2021,15843,3882,24.5,changed_inconsistent,Formula changed / inconsistent batches,4.59,178
+Cat Litter,2021,15843,3882,24.5,contamination_defect,"Spoiled, contaminated or defective",1.78,69
+Cat Litter,2021,15843,3882,24.5,price_value,Too expensive / price went up,4.59,178
+Cat Litter,2021,15843,3882,24.5,listing_mismatch,Not as described / wrong item / false claims,1.85,72
+Cat Litter,2021,15843,3882,24.5,damaged_packaging,"Arrived damaged, opened or leaking",4.07,158
+Cat Litter,2021,15843,3882,24.5,delivery_problem,"Late, missing or short delivery",0.85,33
+Cat Litter,2021,15843,3882,24.5,authenticity,Counterfeit / untrusted seller,0.9,35
+Cat Litter,2021,15843,3882,24.5,hard_to_use,"Hard to apply, messy, or won't stay on",2.63,102
+Cat Litter,2021,15843,3882,24.5,returns_service,Can't return / refund / poor service,1.24,48
+Cat Litter,2021,15843,3882,24.5,safety_concern,"Safety scare: recall, FDA/EPA, toxic",1.06,41
+Cat Litter,2021,15843,3882,24.5,wears_off,Wears off too soon / doesn't last,1.34,52
+Cat Litter,2022,13617,3277,24.07,pet_rejects,Pet refuses it (won't eat / won't use),5.65,185
+Cat Litter,2022,13617,3277,24.07,digestive_upset,"Vomiting, diarrhea or upset stomach",0.67,22
+Cat Litter,2022,13617,3277,24.07,got_sick,"Pet got sick, needed the vet, or died",1.34,44
+Cat Litter,2022,13617,3277,24.07,skin_reaction,"Skin reaction, hair loss or itching",1.43,47
+Cat Litter,2022,13617,3277,24.07,odor_control_fail,Doesn't control litter-box odor,10.96,359
+Cat Litter,2022,13617,3277,24.07,dusty,Dusty litter,17.55,575
+Cat Litter,2022,13617,3277,24.07,tracking_mess,Tracks everywhere / messy,20.66,677
+Cat Litter,2022,13617,3277,24.07,clumping_fail,"Poor clumping, mushy or sticks to box",23.71,777
+Cat Litter,2022,13617,3277,24.07,bad_smell,Product smells bad / scent too strong,3.81,125
+Cat Litter,2022,13617,3277,24.07,changed_inconsistent,Formula changed / inconsistent batches,4.85,159
+Cat Litter,2022,13617,3277,24.07,contamination_defect,"Spoiled, contaminated or defective",1.53,50
+Cat Litter,2022,13617,3277,24.07,price_value,Too expensive / price went up,5.74,188
+Cat Litter,2022,13617,3277,24.07,listing_mismatch,Not as described / wrong item / false claims,1.07,35
+Cat Litter,2022,13617,3277,24.07,damaged_packaging,"Arrived damaged, opened or leaking",4.49,147
+Cat Litter,2022,13617,3277,24.07,delivery_problem,"Late, missing or short delivery",1.28,42
+Cat Litter,2022,13617,3277,24.07,authenticity,Counterfeit / untrusted seller,0.92,30
+Cat Litter,2022,13617,3277,24.07,hard_to_use,"Hard to apply, messy, or won't stay on",2.84,93
+Cat Litter,2022,13617,3277,24.07,returns_service,Can't return / refund / poor service,1.19,39
+Cat Litter,2022,13617,3277,24.07,safety_concern,"Safety scare: recall, FDA/EPA, toxic",1.04,34
+Cat Litter,2022,13617,3277,24.07,wears_off,Wears off too soon / doesn't last,1.13,37
+Cat Litter,2023,4572,1151,25.17,pet_rejects,Pet refuses it (won't eat / won't use),6.08,70
+Cat Litter,2023,4572,1151,25.17,digestive_upset,"Vomiting, diarrhea or upset stomach",0.43,5
+Cat Litter,2023,4572,1151,25.17,got_sick,"Pet got sick, needed the vet, or died",1.74,20
+Cat Litter,2023,4572,1151,25.17,skin_reaction,"Skin reaction, hair loss or itching",1.48,17
+Cat Litter,2023,4572,1151,25.17,odor_control_fail,Doesn't control litter-box odor,10.6,122
+Cat Litter,2023,4572,1151,25.17,dusty,Dusty litter,23.54,271
+Cat Litter,2023,4572,1151,25.17,tracking_mess,Tracks everywhere / messy,21.46,247
+Cat Litter,2023,4572,1151,25.17,clumping_fail,"Poor clumping, mushy or sticks to box",21.37,246
+Cat Litter,2023,4572,1151,25.17,bad_smell,Product smells bad / scent too strong,5.13,59
+Cat Litter,2023,4572,1151,25.17,changed_inconsistent,Formula changed / inconsistent batches,4.78,55
+Cat Litter,2023,4572,1151,25.17,contamination_defect,"Spoiled, contaminated or defective",1.74,20
+Cat Litter,2023,4572,1151,25.17,price_value,Too expensive / price went up,5.3,61
+Cat Litter,2023,4572,1151,25.17,listing_mismatch,Not as described / wrong item / false claims,1.13,13
+Cat Litter,2023,4572,1151,25.17,damaged_packaging,"Arrived damaged, opened or leaking",3.74,43
+Cat Litter,2023,4572,1151,25.17,delivery_problem,"Late, missing or short delivery",0.87,10
+Cat Litter,2023,4572,1151,25.17,authenticity,Counterfeit / untrusted seller,0.52,6
+Cat Litter,2023,4572,1151,25.17,hard_to_use,"Hard to apply, messy, or won't stay on",1.82,21
+Cat Litter,2023,4572,1151,25.17,returns_service,Can't return / refund / poor service,1.74,20
+Cat Litter,2023,4572,1151,25.17,safety_concern,"Safety scare: recall, FDA/EPA, toxic",1.04,12
+Cat Litter,2023,4572,1151,25.17,wears_off,Wears off too soon / doesn't last,1.65,19
+Flea & Tick,2019,14610,4300,29.43,pet_rejects,Pet refuses it (won't eat / won't use),0.81,35
+Flea & Tick,2019,14610,4300,29.43,digestive_upset,"Vomiting, diarrhea or upset stomach",1.74,75
+Flea & Tick,2019,14610,4300,29.43,got_sick,"Pet got sick, needed the vet, or died",6.81,293
+Flea & Tick,2019,14610,4300,29.43,skin_reaction,"Skin reaction, hair loss or itching",9.56,411
+Flea & Tick,2019,14610,4300,29.43,ineffective,Doesn't work (fleas / ticks remain),64.44,2771
+Flea & Tick,2019,14610,4300,29.43,bad_smell,Product smells bad / scent too strong,2.65,114
+Flea & Tick,2019,14610,4300,29.43,changed_inconsistent,Formula changed / inconsistent batches,5.23,225
+Flea & Tick,2019,14610,4300,29.43,contamination_defect,"Spoiled, contaminated or defective",3.4,146
+Flea & Tick,2019,14610,4300,29.43,price_value,Too expensive / price went up,3.3,142
+Flea & Tick,2019,14610,4300,29.43,listing_mismatch,Not as described / wrong item / false claims,0.53,23
+Flea & Tick,2019,14610,4300,29.43,damaged_packaging,"Arrived damaged, opened or leaking",1.58,68
+Flea & Tick,2019,14610,4300,29.43,delivery_problem,"Late, missing or short delivery",0.28,12
+Flea & Tick,2019,14610,4300,29.43,authenticity,Counterfeit / untrusted seller,5.93,255
+Flea & Tick,2019,14610,4300,29.43,hard_to_use,"Hard to apply, messy, or won't stay on",1.51,65
+Flea & Tick,2019,14610,4300,29.43,returns_service,Can't return / refund / poor service,2.4,103
+Flea & Tick,2019,14610,4300,29.43,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.33,100
+Flea & Tick,2019,14610,4300,29.43,wears_off,Wears off too soon / doesn't last,3.16,136
+Flea & Tick,2020,15067,5936,39.4,pet_rejects,Pet refuses it (won't eat / won't use),0.64,38
+Flea & Tick,2020,15067,5936,39.4,digestive_upset,"Vomiting, diarrhea or upset stomach",2.09,124
+Flea & Tick,2020,15067,5936,39.4,got_sick,"Pet got sick, needed the vet, or died",7.93,471
+Flea & Tick,2020,15067,5936,39.4,skin_reaction,"Skin reaction, hair loss or itching",8.96,532
+Flea & Tick,2020,15067,5936,39.4,ineffective,Doesn't work (fleas / ticks remain),63.93,3795
+Flea & Tick,2020,15067,5936,39.4,bad_smell,Product smells bad / scent too strong,2.78,165
+Flea & Tick,2020,15067,5936,39.4,changed_inconsistent,Formula changed / inconsistent batches,3.89,231
+Flea & Tick,2020,15067,5936,39.4,contamination_defect,"Spoiled, contaminated or defective",3.13,186
+Flea & Tick,2020,15067,5936,39.4,price_value,Too expensive / price went up,3.2,190
+Flea & Tick,2020,15067,5936,39.4,listing_mismatch,Not as described / wrong item / false claims,0.69,41
+Flea & Tick,2020,15067,5936,39.4,damaged_packaging,"Arrived damaged, opened or leaking",1.67,99
+Flea & Tick,2020,15067,5936,39.4,delivery_problem,"Late, missing or short delivery",0.64,38
+Flea & Tick,2020,15067,5936,39.4,authenticity,Counterfeit / untrusted seller,4.77,283
+Flea & Tick,2020,15067,5936,39.4,hard_to_use,"Hard to apply, messy, or won't stay on",1.25,74
+Flea & Tick,2020,15067,5936,39.4,returns_service,Can't return / refund / poor service,2.43,144
+Flea & Tick,2020,15067,5936,39.4,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.58,153
+Flea & Tick,2020,15067,5936,39.4,wears_off,Wears off too soon / doesn't last,2.63,156
+Flea & Tick,2021,15573,6849,43.98,pet_rejects,Pet refuses it (won't eat / won't use),0.88,60
+Flea & Tick,2021,15573,6849,43.98,digestive_upset,"Vomiting, diarrhea or upset stomach",1.96,134
+Flea & Tick,2021,15573,6849,43.98,got_sick,"Pet got sick, needed the vet, or died",10.95,750
+Flea & Tick,2021,15573,6849,43.98,skin_reaction,"Skin reaction, hair loss or itching",10.09,691
+Flea & Tick,2021,15573,6849,43.98,ineffective,Doesn't work (fleas / ticks remain),62.21,4261
+Flea & Tick,2021,15573,6849,43.98,bad_smell,Product smells bad / scent too strong,2.1,144
+Flea & Tick,2021,15573,6849,43.98,changed_inconsistent,Formula changed / inconsistent batches,3.07,210
+Flea & Tick,2021,15573,6849,43.98,contamination_defect,"Spoiled, contaminated or defective",2.04,140
+Flea & Tick,2021,15573,6849,43.98,price_value,Too expensive / price went up,2.42,166
+Flea & Tick,2021,15573,6849,43.98,listing_mismatch,Not as described / wrong item / false claims,0.57,39
+Flea & Tick,2021,15573,6849,43.98,damaged_packaging,"Arrived damaged, opened or leaking",1.14,78
+Flea & Tick,2021,15573,6849,43.98,delivery_problem,"Late, missing or short delivery",0.34,23
+Flea & Tick,2021,15573,6849,43.98,authenticity,Counterfeit / untrusted seller,3.08,211
+Flea & Tick,2021,15573,6849,43.98,hard_to_use,"Hard to apply, messy, or won't stay on",1.24,85
+Flea & Tick,2021,15573,6849,43.98,returns_service,Can't return / refund / poor service,2.25,154
+Flea & Tick,2021,15573,6849,43.98,safety_concern,"Safety scare: recall, FDA/EPA, toxic",4.15,284
+Flea & Tick,2021,15573,6849,43.98,wears_off,Wears off too soon / doesn't last,2.19,150
+Flea & Tick,2022,15183,6467,42.59,pet_rejects,Pet refuses it (won't eat / won't use),0.59,38
+Flea & Tick,2022,15183,6467,42.59,digestive_upset,"Vomiting, diarrhea or upset stomach",1.9,123
+Flea & Tick,2022,15183,6467,42.59,got_sick,"Pet got sick, needed the vet, or died",9.4,608
+Flea & Tick,2022,15183,6467,42.59,skin_reaction,"Skin reaction, hair loss or itching",10.0,647
+Flea & Tick,2022,15183,6467,42.59,ineffective,Doesn't work (fleas / ticks remain),62.66,4052
+Flea & Tick,2022,15183,6467,42.59,bad_smell,Product smells bad / scent too strong,2.41,156
+Flea & Tick,2022,15183,6467,42.59,changed_inconsistent,Formula changed / inconsistent batches,3.22,208
+Flea & Tick,2022,15183,6467,42.59,contamination_defect,"Spoiled, contaminated or defective",3.05,197
+Flea & Tick,2022,15183,6467,42.59,price_value,Too expensive / price went up,3.09,200
+Flea & Tick,2022,15183,6467,42.59,listing_mismatch,Not as described / wrong item / false claims,0.36,23
+Flea & Tick,2022,15183,6467,42.59,damaged_packaging,"Arrived damaged, opened or leaking",1.69,109
+Flea & Tick,2022,15183,6467,42.59,delivery_problem,"Late, missing or short delivery",0.45,29
+Flea & Tick,2022,15183,6467,42.59,authenticity,Counterfeit / untrusted seller,2.58,167
+Flea & Tick,2022,15183,6467,42.59,hard_to_use,"Hard to apply, messy, or won't stay on",1.39,90
+Flea & Tick,2022,15183,6467,42.59,returns_service,Can't return / refund / poor service,2.23,144
+Flea & Tick,2022,15183,6467,42.59,safety_concern,"Safety scare: recall, FDA/EPA, toxic",3.22,208
+Flea & Tick,2022,15183,6467,42.59,wears_off,Wears off too soon / doesn't last,2.27,147
+Flea & Tick,2023,4481,1770,39.5,pet_rejects,Pet refuses it (won't eat / won't use),0.51,9
+Flea & Tick,2023,4481,1770,39.5,digestive_upset,"Vomiting, diarrhea or upset stomach",1.81,32
+Flea & Tick,2023,4481,1770,39.5,got_sick,"Pet got sick, needed the vet, or died",9.44,167
+Flea & Tick,2023,4481,1770,39.5,skin_reaction,"Skin reaction, hair loss or itching",10.0,177
+Flea & Tick,2023,4481,1770,39.5,ineffective,Doesn't work (fleas / ticks remain),60.56,1072
+Flea & Tick,2023,4481,1770,39.5,bad_smell,Product smells bad / scent too strong,2.54,45
+Flea & Tick,2023,4481,1770,39.5,changed_inconsistent,Formula changed / inconsistent batches,3.67,65
+Flea & Tick,2023,4481,1770,39.5,contamination_defect,"Spoiled, contaminated or defective",2.77,49
+Flea & Tick,2023,4481,1770,39.5,price_value,Too expensive / price went up,2.54,45
+Flea & Tick,2023,4481,1770,39.5,listing_mismatch,Not as described / wrong item / false claims,0.17,3
+Flea & Tick,2023,4481,1770,39.5,damaged_packaging,"Arrived damaged, opened or leaking",1.3,23
+Flea & Tick,2023,4481,1770,39.5,delivery_problem,"Late, missing or short delivery",0.62,11
+Flea & Tick,2023,4481,1770,39.5,authenticity,Counterfeit / untrusted seller,1.81,32
+Flea & Tick,2023,4481,1770,39.5,hard_to_use,"Hard to apply, messy, or won't stay on",1.24,22
+Flea & Tick,2023,4481,1770,39.5,returns_service,Can't return / refund / poor service,1.92,34
+Flea & Tick,2023,4481,1770,39.5,safety_concern,"Safety scare: recall, FDA/EPA, toxic",2.43,43
+Flea & Tick,2023,4481,1770,39.5,wears_off,Wears off too soon / doesn't last,2.37,42

@@ -1,0 +1,75 @@
+analysis_category,theme_id,theme,polarity,group,journey_stage,prevalence_all_pct,prevalence_negative_pct,odds_ratio,or_ci_low,or_ci_high,p_value,ame_pp,ame_ci_low_pp,ame_ci_high_pp,importance
+Dog Food,pet_rejects,Pet refuses it (won't eat / won't use),pain,Pet health & acceptance,3 First use,6.44,20.17,6.829,6.39,7.299,0.0,21.47,20.57,22.37,1.383
+Dog Food,digestive_upset,"Vomiting, diarrhea or upset stomach",pain,Pet health & acceptance,3 First use,5.96,20.6,5.34,4.941,5.771,0.0,18.23,17.2,19.26,1.087
+Dog Food,got_sick,"Pet got sick, needed the vet, or died",pain,Pet health & acceptance,3 First use,3.42,14.84,7.333,6.619,8.124,0.0,22.76,21.31,24.21,0.778
+Dog Food,skin_reaction,"Skin reaction, hair loss or itching",pain,Pet health & acceptance,3 First use,1.32,2.47,1.708,1.457,2.003,4.328169774587904e-11,4.82,3.25,6.38,0.064
+Dog Food,bad_smell,Product smells bad / scent too strong,pain,Product quality & consistency,3 First use,1.37,4.35,3.326,2.854,3.876,1.9443733931519653e-53,12.11,10.28,13.94,0.166
+Dog Food,changed_inconsistent,Formula changed / inconsistent batches,pain,Product quality & consistency,4 Long-term,1.43,6.16,5.396,4.625,6.297,9.397134662107553e-102,18.33,16.27,20.4,0.262
+Dog Food,contamination_defect,"Spoiled, contaminated or defective",pain,Product quality & consistency,3 First use,2.74,11.88,9.664,8.69,10.746,0.0,26.75,25.19,28.32,0.733
+Dog Food,price_value,Too expensive / price went up,pain,Value & listing,1 Before purchase,5.28,5.69,1.239,1.129,1.36,6.770020878324901e-06,1.81,1.0,2.63,0.096
+Dog Food,listing_mismatch,Not as described / wrong item / false claims,pain,Value & listing,1 Before purchase,0.53,2.03,7.156,5.818,8.803,2.004129059095071e-77,22.13,19.23,25.02,0.117
+Dog Food,damaged_packaging,"Arrived damaged, opened or leaking",pain,Delivery & service,2 Delivery,3.02,9.71,5.504,5.031,6.021,2.589605278669473e-303,18.54,17.35,19.74,0.56
+Dog Food,delivery_problem,"Late, missing or short delivery",pain,Delivery & service,2 Delivery,0.46,1.48,5.937,4.788,7.362,3.1949797218123773e-59,19.52,16.61,22.43,0.09
+Dog Food,authenticity,Counterfeit / untrusted seller,pain,Delivery & service,2 Delivery,0.36,1.45,5.257,3.847,7.184,2.128994762293947e-25,17.9,13.77,22.04,0.064
+Dog Food,hard_to_use,"Hard to apply, messy, or won't stay on",pain,Usability,3 First use,0.24,0.37,0.667,0.46,0.968,0.033102028654242506,-3.07,-5.67,-0.46,0.0
+Dog Food,returns_service,Can't return / refund / poor service,pain,Delivery & service,2 Delivery,0.81,3.89,7.692,6.229,9.499,4.364783746046358e-80,23.21,20.22,26.19,0.188
+Dog Food,safety_concern,"Safety scare: recall, FDA/EPA, toxic",pain,Trust & safety,4 Long-term,0.85,3.0,4.177,3.443,5.066,1.0382457328828586e-47,14.92,12.48,17.36,0.127
+Dog Food,texture_size,Texture or kibble size problems,pain,Product quality & consistency,3 First use,1.33,2.9,2.471,2.13,2.866,5.958345744709901e-33,8.66,7.03,10.29,0.115
+Dog Food,pet_loves,Pet loves it / eats eagerly,praise,Pet health & acceptance,3 First use,51.52,12.63,0.105,0.099,0.111,0.0,-18.22,-18.63,-17.81,0.0
+Dog Food,health_benefits,"Healthier coat, skin, weight or energy",praise,Pet health & acceptance,4 Long-term,2.82,0.75,0.133,0.105,0.167,2.812402307248323e-66,-11.33,-12.12,-10.54,0.0
+Dog Food,good_digestion,Good digestion / firm stool,praise,Pet health & acceptance,4 Long-term,1.41,0.89,0.226,0.178,0.285,1.9152948017043976e-35,-9.19,-10.22,-8.16,0.0
+Dog Food,good_value,Good value / lasts long,praise,Value & listing,1 Before purchase,8.75,1.56,0.152,0.131,0.176,2.0124015781800703e-137,-11.17,-11.75,-10.6,0.0
+Dog Food,convenient_delivery,Convenient delivery / Subscribe & Save,praise,Delivery & service,2 Delivery,3.51,1.55,0.373,0.316,0.44,2.052176278811057e-31,-6.76,-7.68,-5.83,0.0
+Dog Food,recommend_rebuy,Will buy again / recommend / vet-recommended,praise,Loyalty & trust,4 Long-term,5.19,1.79,0.217,0.187,0.253,2.0226104021864058e-88,-9.52,-10.19,-8.85,0.0
+Dog Food,long_time_user,Long-time user (context),context,Loyalty & trust,4 Long-term,1.84,2.6,0.849,0.725,0.993,0.040605775061709384,-1.3,-2.51,-0.09,0.0
+Cat Litter,pet_rejects,Pet refuses it (won't eat / won't use),pain,Pet health & acceptance,3 First use,2.4,5.13,3.2,2.835,3.611,2.73554045739546e-79,17.52,15.48,19.56,0.42
+Cat Litter,digestive_upset,"Vomiting, diarrhea or upset stomach",pain,Pet health & acceptance,3 First use,0.27,0.57,1.673,1.16,2.413,0.005869299125105907,7.14,1.67,12.6,0.019
+Cat Litter,got_sick,"Pet got sick, needed the vet, or died",pain,Pet health & acceptance,3 First use,0.65,1.38,1.926,1.52,2.44,5.6640664753602086e-08,9.28,5.62,12.93,0.06
+Cat Litter,skin_reaction,"Skin reaction, hair loss or itching",pain,Pet health & acceptance,3 First use,0.65,1.2,1.611,1.274,2.036,6.762717443197152e-05,6.57,3.11,10.04,0.043
+Cat Litter,odor_control_fail,Doesn't control litter-box odor,pain,Product performance,3 First use,4.46,10.77,3.884,3.544,4.256,2.8751051921554913e-185,20.93,19.35,22.51,0.933
+Cat Litter,dusty,Dusty litter,pain,Product performance,3 First use,10.38,20.63,2.982,2.798,3.179,7.070535544645366e-246,16.23,15.18,17.28,1.685
+Cat Litter,tracking_mess,Tracks everywhere / messy,pain,Product performance,3 First use,11.87,22.48,2.553,2.402,2.714,3.9032364647648714e-198,13.65,12.67,14.63,1.62
+Cat Litter,clumping_fail,"Poor clumping, mushy or sticks to box",pain,Product performance,3 First use,9.46,23.63,4.567,4.281,4.871,0.0,24.03,22.89,25.16,2.273
+Cat Litter,bad_smell,Product smells bad / scent too strong,pain,Product quality & consistency,3 First use,1.98,4.09,2.448,2.141,2.799,4.1108156394408297e-39,13.07,10.9,15.25,0.259
+Cat Litter,changed_inconsistent,Formula changed / inconsistent batches,pain,Product quality & consistency,4 Long-term,1.76,4.73,3.149,2.723,3.641,6.571180028087824e-54,17.31,14.85,19.77,0.305
+Cat Litter,contamination_defect,"Spoiled, contaminated or defective",pain,Product quality & consistency,3 First use,0.57,1.57,4.145,3.261,5.27,3.685416054296656e-31,21.99,17.82,26.15,0.125
+Cat Litter,price_value,Too expensive / price went up,pain,Value & listing,1 Before purchase,4.21,4.65,1.132,1.018,1.259,0.02262396993157566,1.61,0.2,3.02,0.068
+Cat Litter,listing_mismatch,Not as described / wrong item / false claims,pain,Value & listing,1 Before purchase,0.48,1.48,6.021,4.591,7.897,1.762164057898759e-38,28.53,23.78,33.27,0.137
+Cat Litter,damaged_packaging,"Arrived damaged, opened or leaking",pain,Delivery & service,2 Delivery,2.12,4.28,2.456,2.177,2.771,2.7444129076167694e-48,13.11,11.16,15.07,0.278
+Cat Litter,delivery_problem,"Late, missing or short delivery",pain,Delivery & service,2 Delivery,0.37,0.88,3.921,2.958,5.198,2.0684934602490735e-21,21.0,16.14,25.87,0.078
+Cat Litter,authenticity,Counterfeit / untrusted seller,pain,Delivery & service,2 Delivery,0.42,0.91,2.182,1.616,2.948,3.6196467853931813e-07,11.24,6.46,16.01,0.047
+Cat Litter,hard_to_use,"Hard to apply, messy, or won't stay on",pain,Usability,3 First use,2.03,2.92,1.499,1.312,1.713,2.8102391964167964e-09,5.51,3.58,7.43,0.112
+Cat Litter,returns_service,Can't return / refund / poor service,pain,Delivery & service,2 Delivery,0.35,1.14,5.25,3.77,7.31,9.649690086575464e-23,26.11,20.32,31.9,0.091
+Cat Litter,safety_concern,"Safety scare: recall, FDA/EPA, toxic",pain,Trust & safety,4 Long-term,0.39,1.05,3.097,2.265,4.236,1.4614227197598272e-12,16.99,11.71,22.26,0.066
+Cat Litter,wears_off,Wears off too soon / doesn't last,pain,Product performance,4 Long-term,0.59,1.21,2.385,1.882,3.021,5.983416849526351e-13,12.65,8.84,16.47,0.075
+Cat Litter,pet_loves,Pet loves it / eats eagerly,praise,Pet health & acceptance,3 First use,10.22,3.15,0.209,0.187,0.233,3.136567598347569e-174,-15.33,-16.07,-14.59,0.0
+Cat Litter,odor_control_good,Great odor control,praise,Product performance,3 First use,15.95,6.25,0.271,0.25,0.294,9.113932194034916e-210,-13.77,-14.45,-13.1,0.0
+Cat Litter,low_dust_tracking,Low dust & low tracking,praise,Product performance,3 First use,12.75,7.66,0.377,0.348,0.409,6.10565140309583e-123,-10.72,-11.47,-9.98,0.0
+Cat Litter,clumps_well,Clumps well / easy to scoop,praise,Product performance,3 First use,17.32,6.12,0.243,0.224,0.264,5.8666372812020624e-251,-14.74,-15.39,-14.1,0.0
+Cat Litter,good_value,Good value / lasts long,praise,Value & listing,1 Before purchase,9.3,2.87,0.213,0.19,0.239,6.825748162451156e-156,-15.14,-15.91,-14.36,0.0
+Cat Litter,convenient_delivery,Convenient delivery / Subscribe & Save,praise,Delivery & service,2 Delivery,2.12,0.97,0.367,0.3,0.449,2.1622613241512787e-22,-10.57,-12.27,-8.88,0.0
+Cat Litter,recommend_rebuy,Will buy again / recommend / vet-recommended,praise,Loyalty & trust,4 Long-term,4.0,1.08,0.213,0.178,0.256,2.5144458682411393e-62,-14.67,-15.83,-13.51,0.0
+Cat Litter,long_time_user,Long-time user (context),context,Loyalty & trust,4 Long-term,3.28,2.78,0.557,0.486,0.638,3.8856193632540805e-17,-6.72,-8.11,-5.33,0.0
+Flea & Tick,pet_rejects,Pet refuses it (won't eat / won't use),pain,Pet health & acceptance,3 First use,0.8,0.71,0.692,0.54,0.888,0.0037872337188973823,-4.24,-7.07,-1.42,0.0
+Flea & Tick,digestive_upset,"Vomiting, diarrhea or upset stomach",pain,Pet health & acceptance,3 First use,0.9,1.93,5.106,3.913,6.664,3.328343268764931e-33,20.51,17.06,23.97,0.185
+Flea & Tick,got_sick,"Pet got sick, needed the vet, or died",pain,Pet health & acceptance,3 First use,4.76,9.04,4.752,4.276,5.28,1.1873253205075904e-184,19.86,18.47,21.26,0.945
+Flea & Tick,skin_reaction,"Skin reaction, hair loss or itching",pain,Pet health & acceptance,3 First use,5.63,9.71,4.418,4.028,4.847,1.400610276058343e-217,18.85,17.63,20.06,1.061
+Flea & Tick,ineffective,Doesn't work (fleas / ticks remain),pain,Product performance,3 First use,30.5,62.99,17.61,16.745,18.52,0.0,46.39,45.63,47.14,14.149
+Flea & Tick,bad_smell,Product smells bad / scent too strong,pain,Product quality & consistency,3 First use,2.19,2.46,1.35,1.168,1.562,5.138477557688435e-05,3.58,1.82,5.34,0.078
+Flea & Tick,changed_inconsistent,Formula changed / inconsistent batches,pain,Product quality & consistency,4 Long-term,2.18,3.71,2.265,1.944,2.641,1.353866156833395e-25,10.02,8.08,11.96,0.218
+Flea & Tick,contamination_defect,"Spoiled, contaminated or defective",pain,Product quality & consistency,3 First use,1.37,2.84,6.586,5.391,8.046,4.7324863853108634e-76,23.87,21.28,26.45,0.327
+Flea & Tick,price_value,Too expensive / price went up,pain,Value & listing,1 Before purchase,3.48,2.93,0.76,0.668,0.865,3.365905017434435e-05,-3.18,-4.66,-1.7,0.0
+Flea & Tick,listing_mismatch,Not as described / wrong item / false claims,pain,Value & listing,1 Before purchase,0.27,0.51,4.845,3.261,7.198,5.6273349643671574e-15,19.77,14.65,24.89,0.053
+Flea & Tick,damaged_packaging,"Arrived damaged, opened or leaking",pain,Delivery & service,2 Delivery,0.91,1.49,3.917,3.231,4.748,5.790857117544104e-44,17.05,14.55,19.54,0.155
+Flea & Tick,delivery_problem,"Late, missing or short delivery",pain,Delivery & service,2 Delivery,0.25,0.45,5.743,3.903,8.448,7.061334168952471e-19,21.96,16.99,26.94,0.055
+Flea & Tick,authenticity,Counterfeit / untrusted seller,pain,Delivery & service,2 Delivery,1.85,3.74,5.115,4.276,6.118,2.3280905859834632e-71,20.59,18.26,22.91,0.381
+Flea & Tick,hard_to_use,"Hard to apply, messy, or won't stay on",pain,Usability,3 First use,1.32,1.33,1.293,1.078,1.552,0.005678964406335496,3.06,0.87,5.25,0.04
+Flea & Tick,returns_service,Can't return / refund / poor service,pain,Delivery & service,2 Delivery,0.96,2.29,11.273,7.949,15.987,4.499814080809744e-42,30.63,26.3,34.97,0.294
+Flea & Tick,safety_concern,"Safety scare: recall, FDA/EPA, toxic",pain,Trust & safety,4 Long-term,1.52,3.11,5.236,4.308,6.364,4.070760581791969e-62,20.89,18.35,23.43,0.318
+Flea & Tick,wears_off,Wears off too soon / doesn't last,pain,Product performance,4 Long-term,1.76,2.49,3.403,2.921,3.965,1.244068148529008e-55,15.2,13.24,17.16,0.268
+Flea & Tick,pet_loves,Pet loves it / eats eagerly,praise,Pet health & acceptance,3 First use,2.0,1.31,0.393,0.329,0.469,5.479037157918562e-25,-10.53,-12.45,-8.62,0.0
+Flea & Tick,effective,Works: kills / prevents fleas & ticks,praise,Product performance,3 First use,37.28,12.89,0.128,0.121,0.136,0.0,-26.44,-27.11,-25.77,0.0
+Flea & Tick,good_value,Good value / lasts long,praise,Value & listing,1 Before purchase,9.02,2.7,0.23,0.207,0.255,1.2433551247348798e-164,-16.61,-17.72,-15.51,0.0
+Flea & Tick,convenient_delivery,Convenient delivery / Subscribe & Save,praise,Delivery & service,2 Delivery,1.34,0.3,0.214,0.16,0.286,2.0162227646444393e-25,-16.84,-19.73,-13.94,0.0
+Flea & Tick,recommend_rebuy,Will buy again / recommend / vet-recommended,praise,Loyalty & trust,4 Long-term,4.49,1.01,0.152,0.129,0.179,1.0326356681116385e-111,-20.45,-22.01,-18.88,0.0
+Flea & Tick,long_time_user,Long-time user (context),context,Loyalty & trust,4 Long-term,3.18,2.26,0.48,0.417,0.552,9.431655487307628e-25,-8.36,-9.9,-6.82,0.0

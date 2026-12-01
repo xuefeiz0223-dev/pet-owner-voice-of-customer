@@ -1,0 +1,491 @@
+round,sample_id,review_id,theme_id,polarity,category,brand,rating,correct,note,tone_match
+1,1,99050,odor_control_good,praise,Cat Litter,Dr. Elsey's,5,N,'wish it would mask the odor better' is a complaint,True
+1,2,120856,low_dust_tracking,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+1,3,202202,bad_smell,pain,Flea & Tick,Hartz,1,Y,,True
+1,4,28080,odor_control_good,praise,Cat Litter,Tidy Cats,2,N,'zero odor control' is a complaint,False
+1,5,122960,convenient_delivery,praise,Flea & Tick,Frontline,5,Y,,True
+1,6,101682,ineffective,pain,Flea & Tick,Capstar,2,Y,,True
+1,7,102735,changed_inconsistent,pain,Flea & Tick,Advantage,1,Y,,True
+1,8,101514,low_dust_tracking,praise,Cat Litter,Fresh Step,2,N,quotes the claim 'says it doesn't track' then says it tracked,False
+1,9,7451,pet_loves,praise,Dog Food,Hill's Science Diet,4,Y,,True
+1,10,11176,safety_concern,pain,Flea & Tick,Frontline,1,Y,,True
+1,11,59178,convenient_delivery,praise,Dog Food,Hill's Science Diet,3,N,"subscription billing complaint, not praise",False
+1,12,223739,contamination_defect,pain,Dog Food,Purina ONE,1,Y,,True
+1,13,95574,authenticity,pain,Flea & Tick,PetArmor,5,Y,,False
+1,14,75044,delivery_problem,pain,Flea & Tick,Frontline,1,Y,,True
+1,15,6880,damaged_packaging,pain,Cat Litter,Nature's Miracle,2,Y,,True
+1,16,204312,clumping_fail,pain,Cat Litter,Arm & Hammer,1,N,"'difficult to clean' refers to paw prints on the couch, not the litter",True
+1,17,209101,clumping_fail,pain,Cat Litter,Nature's Miracle,3,Y,,True
+1,18,93637,price_value,pain,Cat Litter,Dr. Elsey's,2,N,'not worth the effort' is not about price,True
+1,19,10149,effective,praise,Flea & Tick,Seresto,5,Y,,True
+1,20,64916,got_sick,pain,Flea & Tick,Hartz,5,Y,,False
+1,21,187666,pet_rejects,pain,Dog Food,Blue Buffalo,3,Y,,True
+1,22,5058,good_digestion,praise,Dog Food,Hill's Science Diet,5,Y,,True
+1,23,179672,long_time_user,context,Flea & Tick,Seresto,5,Y,,True
+1,24,93318,returns_service,pain,Flea & Tick,Frontline,1,Y,,True
+1,25,42362,odor_control_fail,pain,Cat Litter,PetSafe,3,Y,,True
+1,26,11772,bad_smell,pain,Cat Litter,World's Best,2,Y,,True
+1,27,144304,recommend_rebuy,praise,Dog Food,Pedigree,5,Y,,True
+1,28,22822,tracking_mess,pain,Cat Litter,Nature's Miracle,5,N,"'drag around my apartment' is about weight, not tracking",False
+1,29,190158,listing_mismatch,pain,Dog Food,Hill's Science Diet,5,N,owner changed to a different kind; not a wrong item,False
+1,30,5776,changed_inconsistent,pain,Cat Litter,World's Best,2,Y,,True
+1,31,125575,pet_loves,praise,Cat Litter,Fresh Step,5,Y,,True
+1,32,9345,long_time_user,context,Dog Food,Hill's Science Diet,5,Y,,True
+1,33,210247,delivery_problem,pain,Cat Litter,Tidy Cats,1,Y,,True
+1,34,33105,recommend_rebuy,praise,Dog Food,Hill's Science Diet,5,Y,,True
+1,35,13115,good_value,praise,Flea & Tick,PetArmor,5,Y,,True
+1,36,15981,contamination_defect,pain,Dog Food,Cesar,2,Y,,True
+1,37,138840,listing_mismatch,pain,Cat Litter,PetSafe,2,Y,,True
+1,38,39755,hard_to_use,pain,Flea & Tick,K9 Advantix,1,N,"'couldn't move' is a paralysis reaction, not usability",True
+1,39,63964,dusty,pain,Cat Litter,Arm & Hammer,3,Y,,True
+1,40,100023,bad_smell,pain,Cat Litter,World's Best,5,N,positive: 'no more disgusting smell' (negation 2 words away),False
+1,41,139658,clumps_well,praise,Cat Litter,Fresh Step,5,Y,,True
+1,42,57990,delivery_problem,pain,Cat Litter,Fresh Step,5,Y,,False
+1,43,187239,effective,praise,Flea & Tick,Capstar,5,Y,,True
+1,44,99509,ineffective,pain,Flea & Tick,Vet's Best,1,Y,,True
+1,45,7661,low_dust_tracking,praise,Cat Litter,Arm & Hammer,5,Y,,True
+1,46,208334,contamination_defect,pain,Flea & Tick,Seresto,2,Y,,True
+1,47,140154,price_value,pain,Dog Food,Royal Canin,4,Y,,False
+1,48,223156,convenient_delivery,praise,Dog Food,Pedigree,4,Y,,True
+1,49,90711,tracking_mess,pain,Cat Litter,Fresh Step,5,Y,,False
+1,50,220857,long_time_user,context,Cat Litter,Fresh Step,5,N,'had cats for years' - not a long-time user of the product,True
+1,51,113414,price_value,pain,Dog Food,Purina ONE,5,Y,,False
+1,52,11995,authenticity,pain,Dog Food,Purina Pro Plan,1,Y,,True
+1,53,210825,dusty,pain,Cat Litter,Arm & Hammer,1,Y,,True
+1,54,102021,digestive_upset,pain,Dog Food,Wellness,5,N,pre-existing diarrhea that this food helped,False
+1,55,140064,hard_to_use,pain,Flea & Tick,Hartz,5,N,"'stays out too long' is about the dog, not collar fit",False
+1,56,142075,damaged_packaging,pain,Dog Food,Wellness,2,Y,,True
+1,57,79110,odor_control_fail,pain,Cat Litter,Fresh Step,5,N,positive: 'doesn't stink',False
+1,58,192407,clumps_well,praise,Cat Litter,Boxiecat,1,N,negated: 'in no way ... easy to scoop',False
+1,59,38968,pet_rejects,pain,Dog Food,Nutro,3,Y,,True
+1,60,116155,good_digestion,praise,Dog Food,Cesar,5,Y,,True
+1,61,114188,clumping_fail,pain,Cat Litter,Nature's Miracle,1,N,"'doesn't absorb smell' is about odor, not clumping",True
+1,62,24243,safety_concern,pain,Dog Food,Pedigree,5,N,"'as i recall' (remember), not a product recall",False
+1,63,46574,health_benefits,praise,Dog Food,Purina Pro Plan,4,Y,,True
+1,64,50523,price_value,pain,Flea & Tick,Seresto,5,N,says it is cheaper on Amazon than at the vet,False
+1,65,11599,listing_mismatch,pain,Flea & Tick,Vet's Best,1,N,'choosing a different item next time' - not a wrong item,True
+1,66,152002,good_value,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+1,67,211909,got_sick,pain,Dog Food,Hill's Science Diet,1,Y,,True
+1,68,173788,hard_to_use,pain,Cat Litter,Tidy Cats,5,Y,,False
+1,69,148758,pet_rejects,pain,Dog Food,Blue Buffalo,1,Y,,True
+1,70,205780,good_value,praise,Flea & Tick,Capstar,5,Y,,True
+1,71,45585,authenticity,pain,Flea & Tick,Seresto,1,Y,,True
+1,72,141422,dusty,pain,Cat Litter,Boxiecat,4,N,"dust refers to the previous brand, not this product",False
+1,73,181208,returns_service,pain,Dog Food,Pedigree,1,Y,,True
+1,74,223840,returns_service,pain,Flea & Tick,Frontline,1,Y,,True
+1,75,181598,digestive_upset,pain,Flea & Tick,Seresto,1,Y,,True
+1,76,58347,recommend_rebuy,praise,Cat Litter,ökocat,5,Y,,True
+1,77,201265,skin_reaction,pain,Flea & Tick,TevraPet,1,Y,,True
+1,78,140344,pet_loves,praise,Dog Food,Pedigree,5,Y,,True
+1,79,118154,clumps_well,praise,Cat Litter,PetSafe,5,Y,,True
+1,80,31038,skin_reaction,pain,Flea & Tick,Hartz,1,Y,,True
+1,81,170877,tracking_mess,pain,Cat Litter,Tidy Cats,2,Y,,True
+1,82,120663,tracking_mess,pain,Cat Litter,Fresh Step,2,N,"'sticky mess' inside the box is clumping, not tracking",True
+1,83,26253,got_sick,pain,Flea & Tick,Capstar,1,Y,,True
+1,84,196025,ineffective,pain,Flea & Tick,PetArmor,1,Y,,True
+1,85,67655,odor_control_fail,pain,Cat Litter,Boxiecat,5,N,stink refers to the cat with previous litters; this one worked,False
+1,86,56586,damaged_packaging,pain,Dog Food,Blue Buffalo,1,Y,,True
+1,87,219238,dusty,pain,Cat Litter,Fresh Step,3,Y,,True
+1,88,175776,digestive_upset,pain,Dog Food,Blue Buffalo,1,Y,,True
+1,89,36025,health_benefits,praise,Dog Food,Purina ONE,5,N,'don't know if they lose weight' - no benefit claimed,True
+1,90,109563,effective,praise,Flea & Tick,Amazon Basics,5,Y,,True
+1,91,220638,pet_rejects,pain,Cat Litter,World's Best,1,Y,,True
+1,92,151286,ineffective,pain,Flea & Tick,K9 Advantix,2,Y,,True
+1,93,223366,safety_concern,pain,Flea & Tick,Vet's Best,1,Y,,True
+1,94,161289,odor_control_good,praise,Cat Litter,Fresh Step,5,Y,,True
+1,95,83356,digestive_upset,pain,Dog Food,Blue Buffalo,1,Y,,True
+1,96,103001,good_digestion,praise,Dog Food,Purina ONE,5,N,'to be gentle on her stomach' is the owner's intent for another flavor,True
+1,97,178256,got_sick,pain,Dog Food,Blue Buffalo,1,Y,,True
+1,98,157435,health_benefits,praise,Dog Food,Wellness,5,Y,,True
+1,99,199082,skin_reaction,pain,Flea & Tick,Vet's Best,2,Y,,True
+1,100,107883,changed_inconsistent,pain,Dog Food,Purina Pro Plan,1,Y,,True
+2,1,142427,low_dust_tracking,praise,Cat Litter,Fresh Step,5,Y,,True
+2,2,182935,clumping_fail,pain,Cat Litter,Dr. Elsey's,2,Y,,True
+2,3,165667,authenticity,pain,Flea & Tick,Seresto,1,Y,,True
+2,4,106938,dusty,pain,Cat Litter,Fresh Step,1,Y,,True
+2,5,16496,ineffective,pain,Flea & Tick,Advantage,1,Y,,True
+2,6,4166,dusty,pain,Cat Litter,World's Best,5,N,'dusty' describes clay litter (comparison),False
+2,7,83700,pet_rejects,pain,Dog Food,Wellness,5,N,'won't eat dinner without them' = loves the product,False
+2,8,108188,tracking_mess,pain,Cat Litter,Arm & Hammer,1,Y,,True
+2,9,121256,tracking_mess,pain,Cat Litter,ökocat,3,Y,,True
+2,10,212213,skin_reaction,pain,Flea & Tick,Hartz,1,Y,,True
+2,11,178210,long_time_user,context,Flea & Tick,TevraPet,5,Y,,True
+2,12,64992,convenient_delivery,praise,Dog Food,Blue Buffalo,4,Y,,True
+2,13,22070,effective,praise,Flea & Tick,Advantage,5,Y,,True
+2,14,188248,skin_reaction,pain,Dog Food,Pedigree,3,Y,,True
+2,15,178322,pet_rejects,pain,Dog Food,Purina ONE,1,Y,,True
+2,16,79476,odor_control_fail,pain,Cat Litter,Fresh Step,5,N,positive: 'doesn't make your house smell',False
+2,17,169314,pet_rejects,pain,Cat Litter,Fresh Step,1,N,"owner 'not a fan', not the pet refusing",True
+2,18,156391,tracking_mess,pain,Cat Litter,Fresh Step,5,Y,,False
+2,19,35060,returns_service,pain,Flea & Tick,Seresto,1,Y,,True
+2,20,42869,odor_control_good,praise,Cat Litter,Nature's Miracle,5,Y,,True
+2,21,182547,bad_smell,pain,Cat Litter,Dr. Elsey's,1,Y,,True
+2,22,213948,got_sick,pain,Dog Food,Blue Buffalo,1,Y,,True
+2,23,80628,low_dust_tracking,praise,Cat Litter,Boxiecat,3,N,mocks the claim: 'whoever said this was dust free is crazy',False
+2,24,192481,price_value,pain,Dog Food,Pedigree,1,Y,,True
+2,25,214108,good_digestion,praise,Dog Food,Purina ONE,5,Y,,True
+2,26,169500,digestive_upset,pain,Dog Food,Stella & Chewy's,1,Y,,True
+2,27,57285,dusty,pain,Cat Litter,Arm & Hammer,5,N,negated: 'doesn't have a lot of dust',False
+2,28,177827,effective,praise,Flea & Tick,Hartz,5,Y,,True
+2,29,167779,good_digestion,praise,Dog Food,Purina Pro Plan,5,Y,,True
+2,30,76161,returns_service,pain,Flea & Tick,Seresto,1,Y,,True
+2,31,8607,safety_concern,pain,Dog Food,Hill's Science Diet,5,Y,,False
+2,32,128567,pet_rejects,pain,Dog Food,Pedigree,1,Y,,True
+2,33,98625,ineffective,pain,Flea & Tick,Hartz,3,Y,,True
+2,34,152826,listing_mismatch,pain,Dog Food,Pedigree,1,Y,,True
+2,35,188898,changed_inconsistent,pain,Cat Litter,PetSafe,1,N,"'used to be $40, now $70' is a price increase, not a formula change",True
+2,36,152212,effective,praise,Flea & Tick,Advantage,5,Y,,True
+2,37,172971,digestive_upset,pain,Dog Food,Purina Pro Plan,5,N,pre-existing occasional diarrhea that this food fixed,False
+2,38,122843,good_value,praise,Dog Food,Purina Pro Plan,5,Y,,True
+2,39,13124,convenient_delivery,praise,Dog Food,Purina ONE,1,N,"'for convenience I bought from amazon' - motivation, not praise",False
+2,40,150209,got_sick,pain,Dog Food,Hill's Science Diet,5,N,pre-existing hypoglycemic seizures; food helped,False
+2,41,99367,skin_reaction,pain,Flea & Tick,Advantage,1,Y,,True
+2,42,129950,delivery_problem,pain,Dog Food,Cesar,1,Y,,True
+2,43,199250,clumps_well,praise,Cat Litter,ökocat,5,Y,,True
+2,44,205176,delivery_problem,pain,Flea & Tick,Advantage,1,Y,,True
+2,45,14242,recommend_rebuy,praise,Dog Food,Purina Pro Plan,5,Y,,True
+2,46,12688,clumping_fail,pain,Cat Litter,Arm & Hammer,4,Y,,False
+2,47,122744,odor_control_fail,pain,Cat Litter,Dr. Elsey's,3,Y,,True
+2,48,57016,tracking_mess,pain,Cat Litter,Fresh Step,1,N,"litter spilled because the shipment arrived open (delivery), not tracking",True
+2,49,135144,hard_to_use,pain,Flea & Tick,Seresto,3,Y,,True
+2,50,83144,authenticity,pain,Cat Litter,Arm & Hammer,1,Y,,True
+2,51,12065,got_sick,pain,Dog Food,Hill's Science Diet,1,Y,,True
+2,52,64128,recommend_rebuy,praise,Dog Food,Nutro,4,Y,,True
+2,53,196139,ineffective,pain,Flea & Tick,Seresto,5,Y,,False
+2,54,160355,hard_to_use,pain,Flea & Tick,Amazon Basics,5,N,"'fleas were falling off' is efficacy, not a collar falling off",False
+2,55,140815,authenticity,pain,Cat Litter,Arm & Hammer,2,N,"'think of it like a knockoff/store brand' - inferior imitation, not a counterfeit claim",True
+2,56,113742,contamination_defect,pain,Dog Food,Cesar,5,N,'spoiled upbringing' = pampered dog,False
+2,57,110788,safety_concern,pain,Dog Food,Hill's Science Diet,1,Y,,True
+2,58,140268,price_value,pain,Flea & Tick,K9 Advantix,4,Y,,False
+2,59,59036,long_time_user,context,Dog Food,Purina Pro Plan,5,Y,,True
+2,60,165784,got_sick,pain,Dog Food,Stella & Chewy's,1,Y,,True
+2,61,49452,health_benefits,praise,Dog Food,Blue Buffalo,5,Y,,True
+2,62,132992,recommend_rebuy,praise,Dog Food,Hill's Science Diet,5,Y,,True
+2,63,82863,good_value,praise,Cat Litter,Dr. Elsey's,4,Y,,True
+2,64,148775,long_time_user,context,Cat Litter,PetSafe,1,Y,,True
+2,65,165795,clumps_well,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+2,66,139410,odor_control_good,praise,Cat Litter,Arm & Hammer,5,Y,,True
+2,67,101257,damaged_packaging,pain,Dog Food,Purina Pro Plan,3,Y,,True
+2,68,140636,delivery_problem,pain,Cat Litter,Dr. Elsey's,1,Y,,True
+2,69,3524,safety_concern,pain,Dog Food,Hill's Science Diet,1,Y,,True
+2,70,117565,good_value,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+2,71,211727,health_benefits,praise,Dog Food,Nutro,5,Y,,True
+2,72,92844,listing_mismatch,pain,Dog Food,Wellness,2,Y,,True
+2,73,67273,pet_loves,praise,Dog Food,Blue Buffalo,5,Y,,True
+2,74,140351,pet_loves,praise,Dog Food,Royal Canin,5,Y,,True
+2,75,70660,odor_control_good,praise,Cat Litter,Boxiecat,5,Y,,True
+2,76,209490,hard_to_use,pain,Cat Litter,Fresh Step,2,Y,,True
+2,77,95470,bad_smell,pain,Dog Food,Nutro,1,Y,,True
+2,78,167632,changed_inconsistent,pain,Cat Litter,Tidy Cats,5,N,compares the lightweight version to the regular one; not a change over time,False
+2,79,41549,damaged_packaging,pain,Dog Food,Pedigree,2,Y,,True
+2,80,87215,price_value,pain,Cat Litter,World's Best,5,Y,,False
+2,81,92857,digestive_upset,pain,Dog Food,Nutro,1,Y,,True
+2,82,11203,pet_loves,praise,Dog Food,Cesar,2,Y,,False
+2,83,142934,contamination_defect,pain,Flea & Tick,Vet's Best,3,Y,,True
+2,84,60219,changed_inconsistent,pain,Dog Food,Blue Buffalo,1,Y,,True
+2,85,101277,odor_control_fail,pain,Cat Litter,PetSafe,5,N,positive: 'does not make your house smell',False
+2,86,149295,clumping_fail,pain,Cat Litter,Dr. Elsey's,5,Y,,False
+2,87,216639,returns_service,pain,Dog Food,Purina Pro Plan,1,Y,,True
+2,88,36904,listing_mismatch,pain,Flea & Tick,K9 Advantix,3,Y,,True
+2,89,128751,clumps_well,praise,Cat Litter,Cat's Pride,5,Y,,True
+2,90,63425,convenient_delivery,praise,Dog Food,Pedigree,1,N,negated: 'wasn't delivered on time',False
+2,91,9037,damaged_packaging,pain,Dog Food,Wellness,1,Y,,True
+2,92,79556,bad_smell,pain,Flea & Tick,Hartz,5,N,positive: 'doesn't have a strong smell' (negation 3 words away),False
+2,93,4472,digestive_upset,pain,Dog Food,Blue Buffalo,1,Y,,True
+2,94,212004,good_digestion,praise,Dog Food,Purina Pro Plan,5,Y,,True
+2,95,149433,low_dust_tracking,praise,Cat Litter,Arm & Hammer,5,Y,,True
+2,96,100434,price_value,pain,Flea & Tick,Advantage,1,Y,,True
+2,97,55987,dusty,pain,Cat Litter,Tidy Cats,3,Y,,True
+2,98,163783,health_benefits,praise,Dog Food,Hill's Science Diet,5,N,hypothetical: 'hopefully will help my pup lose weight',True
+2,99,79037,ineffective,pain,Flea & Tick,PetArmor,1,Y,,True
+2,100,86507,contamination_defect,pain,Dog Food,Stella & Chewy's,2,Y,,True
+3,1,99733,convenient_delivery,praise,Cat Litter,Tidy Cats,5,Y,,True
+3,2,157178,pet_loves,praise,Dog Food,Purina ONE,5,Y,,True
+3,3,198120,digestive_upset,pain,Dog Food,Blue Buffalo,1,Y,,True
+3,4,112282,safety_concern,pain,Dog Food,Hill's Science Diet,1,Y,,True
+3,5,88547,recommend_rebuy,praise,Flea & Tick,Frontline,1,N,recommends AGAINST buying,False
+3,6,130233,low_dust_tracking,praise,Cat Litter,Arm & Hammer,5,Y,,True
+3,7,203004,long_time_user,context,Cat Litter,PetSafe,1,Y,,True
+3,8,212490,price_value,pain,Dog Food,Royal Canin,5,Y,,False
+3,9,118693,dusty,pain,Cat Litter,PetSafe,1,Y,,True
+3,10,91251,ineffective,pain,Flea & Tick,Amazon Basics,1,Y,,True
+3,11,191167,effective,praise,Flea & Tick,K9 Advantix,5,Y,,True
+3,12,74801,got_sick,pain,Flea & Tick,K9 Advantix,1,Y,,True
+3,13,213096,health_benefits,praise,Dog Food,Purina ONE,5,Y,,True
+3,14,130679,long_time_user,context,Dog Food,Purina ONE,3,Y,,True
+3,15,48038,bad_smell,pain,Cat Litter,Arm & Hammer,4,N,"'smells really bad' refers to uncovered feces (odor control), not the product's scent",False
+3,16,97161,good_digestion,praise,Dog Food,Hill's Science Diet,5,Y,,True
+3,17,90556,low_dust_tracking,praise,Cat Litter,Dr. Elsey's,1,Y,,False
+3,18,49922,dusty,pain,Cat Litter,Nature's Miracle,1,Y,,True
+3,19,108517,hard_to_use,pain,Dog Food,Blue Buffalo,4,Y,,False
+3,20,132882,price_value,pain,Cat Litter,Cat's Pride,3,N,negated: 'not super expensive',True
+3,21,149558,good_digestion,praise,Dog Food,Purina Pro Plan,5,Y,,True
+3,22,67823,skin_reaction,pain,Dog Food,Blue Buffalo,5,N,food helped pre-existing skin issues,False
+3,23,174170,got_sick,pain,Dog Food,Purina ONE,5,N,general research on grain-free diets and heart disease; pet not sick,False
+3,24,130974,digestive_upset,pain,Dog Food,Pedigree,1,Y,,True
+3,25,203473,odor_control_good,praise,Cat Litter,Fresh Step,3,Y,,False
+3,26,31798,clumps_well,praise,Cat Litter,PetSafe,5,Y,,True
+3,27,71899,ineffective,pain,Flea & Tick,TevraPet,3,Y,,True
+3,28,153135,safety_concern,pain,Cat Litter,Tidy Cats,1,Y,,True
+3,29,23617,listing_mismatch,pain,Flea & Tick,Seresto,1,Y,,True
+3,30,86880,damaged_packaging,pain,Dog Food,Pedigree,3,Y,,True
+3,31,10162,clumping_fail,pain,Cat Litter,Nature's Miracle,3,Y,,True
+3,32,5269,digestive_upset,pain,Dog Food,Purina Pro Plan,5,N,negated: 'doesn't give my dog diarrhea',False
+3,33,157297,skin_reaction,pain,Flea & Tick,Capstar,5,Y,,False
+3,34,103359,clumping_fail,pain,Cat Litter,Arm & Hammer,1,Y,,True
+3,35,164446,good_value,praise,Dog Food,Hill's Science Diet,5,Y,,True
+3,36,86919,got_sick,pain,Dog Food,Royal Canin,1,Y,,True
+3,37,36014,hard_to_use,pain,Cat Litter,Tidy Cats,5,Y,,False
+3,38,131237,clumps_well,praise,Cat Litter,Fresh Step,5,Y,,True
+3,39,153852,clumping_fail,pain,Cat Litter,Dr. Elsey's,3,Y,,True
+3,40,67207,contamination_defect,pain,Dog Food,Nutro,1,N,"'check for worms' = parasites in the dog, not bugs in the food",True
+3,41,99711,ineffective,pain,Flea & Tick,K9 Advantix,1,Y,,True
+3,42,214213,tracking_mess,pain,Cat Litter,Tidy Cats,1,Y,,True
+3,43,119164,bad_smell,pain,Dog Food,Blue Buffalo,3,Y,,True
+3,44,86612,changed_inconsistent,pain,Flea & Tick,Advantage,3,Y,,True
+3,45,47767,convenient_delivery,praise,Dog Food,Hill's Science Diet,5,Y,,True
+3,46,90638,good_value,praise,Cat Litter,PetSafe,5,Y,,True
+3,47,71232,effective,praise,Flea & Tick,TevraPet,5,Y,,True
+3,48,218011,effective,praise,Flea & Tick,Seresto,4,Y,,True
+3,49,222323,pet_loves,praise,Dog Food,Blue Buffalo,5,Y,,True
+3,50,115947,listing_mismatch,pain,Dog Food,Purina Pro Plan,1,Y,,True
+3,51,82058,delivery_problem,pain,Dog Food,Pedigree,5,Y,,False
+3,52,20837,health_benefits,praise,Dog Food,Nutro,5,N,'Healthy Weight' is the product name,True
+3,53,211319,odor_control_good,praise,Cat Litter,ökocat,5,Y,,True
+3,54,199456,returns_service,pain,Flea & Tick,TevraPet,1,Y,,True
+3,55,60905,ineffective,pain,Flea & Tick,Seresto,1,N,"'doesn't help when I opened it...' idiom, not efficacy",True
+3,56,73504,convenient_delivery,praise,Flea & Tick,Advantage,3,Y,,False
+3,57,83199,authenticity,pain,Flea & Tick,Advantage,1,Y,,True
+3,58,178707,recommend_rebuy,praise,Dog Food,Hill's Science Diet,5,Y,,True
+3,59,219673,delivery_problem,pain,Cat Litter,Tidy Cats,1,Y,,True
+3,60,33458,authenticity,pain,Flea & Tick,Advantage,1,Y,,True
+3,61,220512,tracking_mess,pain,Cat Litter,ökocat,5,N,past tracking problem that this litter solved,False
+3,62,2740,delivery_problem,pain,Flea & Tick,Seresto,5,N,'hasn't come in with a single tick' - not a delivery,False
+3,63,99215,low_dust_tracking,praise,Cat Litter,Tidy Cats,1,N,negated: 'no longer dust free',False
+3,64,58597,good_value,praise,Cat Litter,Cat's Pride,5,Y,,True
+3,65,129031,damaged_packaging,pain,Dog Food,Purina ONE,5,Y,,False
+3,66,91198,clumps_well,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+3,67,28475,changed_inconsistent,pain,Dog Food,Hill's Science Diet,2,Y,,True
+3,68,183427,listing_mismatch,pain,Dog Food,Pedigree,3,Y,,True
+3,69,72171,bad_smell,pain,Flea & Tick,Hartz,1,Y,,True
+3,70,74550,price_value,pain,Flea & Tick,Seresto,1,Y,,True
+3,71,161452,digestive_upset,pain,Dog Food,Purina ONE,5,N,negated: 'no problem with runny stools',False
+3,72,107891,returns_service,pain,Dog Food,Nutro,1,Y,,True
+3,73,31892,long_time_user,context,Dog Food,Cesar,5,Y,,True
+3,74,163748,tracking_mess,pain,Cat Litter,Tidy Cats,5,N,negated: 'doesn't track the litter all over the house',False
+3,75,107161,pet_loves,praise,Dog Food,Stella & Chewy's,5,Y,,True
+3,76,221484,damaged_packaging,pain,Flea & Tick,Seresto,1,Y,,True
+3,77,20561,pet_rejects,pain,Dog Food,Hill's Science Diet,3,Y,,True
+3,78,62482,hard_to_use,pain,Cat Litter,Tidy Cats,5,Y,,False
+3,79,91553,returns_service,pain,Dog Food,Nutro,1,Y,,True
+3,80,105913,pet_rejects,pain,Cat Litter,Tidy Cats,2,Y,,True
+3,81,131376,safety_concern,pain,Dog Food,Royal Canin,5,N,"previous dog's cancer, unrelated to the product",False
+3,82,106726,dusty,pain,Cat Litter,Arm & Hammer,4,N,positive: 'the lowest dust clay formula',False
+3,83,87348,odor_control_good,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+3,84,114888,tracking_mess,pain,Cat Litter,Fresh Step,1,Y,,True
+3,85,213452,skin_reaction,pain,Flea & Tick,Amazon Basics,1,Y,,True
+3,86,42759,contamination_defect,pain,Dog Food,Hill's Science Diet,3,Y,,True
+3,87,181672,price_value,pain,Dog Food,Pedigree,1,Y,,True
+3,88,129906,odor_control_fail,pain,Cat Litter,Fresh Step,5,N,'stinky job' = the chore,False
+3,89,168116,changed_inconsistent,pain,Dog Food,Cesar,1,Y,,True
+3,90,166958,recommend_rebuy,praise,Dog Food,Hill's Science Diet,5,Y,,True
+3,91,216320,got_sick,pain,Flea & Tick,Advantage,1,N,"vet visit because fleas persisted, not illness caused by the product",True
+3,92,156968,contamination_defect,pain,Dog Food,Purina Pro Plan,1,Y,,True
+3,93,219934,good_digestion,praise,Dog Food,Purina Pro Plan,4,Y,,True
+3,94,210990,odor_control_fail,pain,Cat Litter,Fresh Step,3,N,counterfactual: 'I'd prefer it smelled of pee than like this' (scent complaint),True
+3,95,137038,odor_control_fail,pain,Cat Litter,PetSafe,1,Y,,True
+3,96,111141,pet_rejects,pain,Dog Food,Purina ONE,5,N,'will not eat anything else' = loves it,False
+3,97,184668,health_benefits,praise,Dog Food,Royal Canin,5,Y,,True
+3,98,206015,authenticity,pain,Flea & Tick,Seresto,3,Y,,True
+3,99,54509,pet_rejects,pain,Dog Food,Purina Pro Plan,5,N,negated: 'never turns his nose up',False
+3,100,99679,dusty,pain,Cat Litter,Fresh Step,1,Y,,True
+4,1,213430,odor_control_fail,pain,Cat Litter,Arm & Hammer,1,N,'smelly' = perfume complaint (product scent),True
+4,2,40845,got_sick,pain,Flea & Tick,Advantage,3,Y,,True
+4,3,128732,recommend_rebuy,praise,Flea & Tick,Seresto,5,Y,,True
+4,4,32340,ineffective,pain,Flea & Tick,Seresto,2,Y,,True
+4,5,140096,returns_service,pain,Flea & Tick,Amazon Basics,2,Y,,True
+4,6,79248,dusty,pain,Cat Litter,Dr. Elsey's,5,N,negated: 'without a bunch of dust',False
+4,7,39529,delivery_problem,pain,Flea & Tick,Seresto,5,N,"'only got one tick' = efficacy, not a short delivery",False
+4,8,56965,long_time_user,context,Flea & Tick,Vet's Best,5,N,'only use this if I see a flea' - not loyalty,True
+4,9,38518,contamination_defect,pain,Dog Food,Stella & Chewy's,3,Y,,True
+4,10,91083,listing_mismatch,pain,Cat Litter,ökocat,1,N,'I thought I ordered the wrong kind but...' - product changed,True
+4,11,118444,price_value,pain,Cat Litter,Fresh Step,5,Y,,False
+4,12,78143,pet_rejects,pain,Flea & Tick,K9 Advantix,3,N,'doesn't like to sit still' - not rejecting the product,True
+4,13,117120,recommend_rebuy,praise,Dog Food,Purina Pro Plan,5,Y,,True
+4,14,109615,tracking_mess,pain,Cat Litter,Cat's Pride,1,Y,,True
+4,15,73387,skin_reaction,pain,Flea & Tick,Hartz,1,Y,,True
+4,16,118603,changed_inconsistent,pain,Flea & Tick,Advantage,5,N,'stopped working' refers to other products,False
+4,17,110085,skin_reaction,pain,Flea & Tick,Seresto,5,N,"negated: 'no ticks, fleas or skin issues'",False
+4,18,169676,tracking_mess,pain,Cat Litter,Fresh Step,4,Y,,False
+4,19,71848,bad_smell,pain,Dog Food,Purina Pro Plan,5,Y,,False
+4,20,160599,delivery_problem,pain,Flea & Tick,Vet's Best,5,Y,,False
+4,21,25415,odor_control_good,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+4,22,102321,digestive_upset,pain,Cat Litter,Cat's Pride,5,N,owner felt like throwing up from the smell,False
+4,23,21501,odor_control_good,praise,Cat Litter,PetSafe,5,Y,,True
+4,24,105343,effective,praise,Flea & Tick,PetArmor,3,Y,,False
+4,25,130240,clumps_well,praise,Cat Litter,Arm & Hammer,5,Y,,True
+4,26,10611,hard_to_use,pain,Cat Litter,Nature's Miracle,1,Y,,True
+4,27,38711,digestive_upset,pain,Dog Food,Nutro,1,Y,,True
+4,28,12917,health_benefits,praise,Dog Food,Purina Pro Plan,5,Y,,True
+4,29,63483,health_benefits,praise,Dog Food,Wellness,5,Y,,True
+4,30,45635,odor_control_fail,pain,Cat Litter,Boxiecat,5,N,positive: 'box odor practically non-existent',False
+4,31,46097,safety_concern,pain,Dog Food,Hill's Science Diet,5,Y,,False
+4,32,99529,returns_service,pain,Flea & Tick,Amazon Basics,1,Y,,True
+4,33,84747,tracking_mess,pain,Cat Litter,Tidy Cats,3,Y,,True
+4,34,60739,good_digestion,praise,Dog Food,Purina ONE,5,Y,,True
+4,35,126697,returns_service,pain,Dog Food,Cesar,1,Y,,True
+4,36,66276,effective,praise,Flea & Tick,Advantage,5,Y,,True
+4,37,139465,ineffective,pain,Flea & Tick,Frontline,1,Y,,True
+4,38,116453,good_value,praise,Cat Litter,Tidy Cats,4,Y,,True
+4,39,19989,digestive_upset,pain,Dog Food,Blue Buffalo,5,N,'great for dogs with digestive problems' (pre-existing),False
+4,40,176708,contamination_defect,pain,Dog Food,Blue Buffalo,1,N,'got a bug' = stomach bug,True
+4,41,211229,digestive_upset,pain,Dog Food,Royal Canin,5,N,negated: 'never had an upset stomach',False
+4,42,177016,effective,praise,Flea & Tick,Advantage,5,Y,,True
+4,43,83502,got_sick,pain,Flea & Tick,Advantage,1,Y,,True
+4,44,150802,hard_to_use,pain,Cat Litter,Arm & Hammer,2,Y,,True
+4,45,163878,dusty,pain,Cat Litter,Fresh Step,5,N,negated: 'not create a lot of dust',False
+4,46,69092,recommend_rebuy,praise,Dog Food,Cesar,5,Y,,True
+4,47,83595,dusty,pain,Cat Litter,Arm & Hammer,1,Y,,True
+4,48,151399,skin_reaction,pain,Flea & Tick,Hartz,1,N,"scratching caused by fleas (ineffective), not a reaction",True
+4,49,219433,convenient_delivery,praise,Dog Food,Purina Pro Plan,1,Y,,False
+4,50,80740,dusty,pain,Cat Litter,Tidy Cats,5,N,dust describes lightweight litters in general (comparison),False
+4,51,34295,low_dust_tracking,praise,Cat Litter,Cat's Pride,5,Y,,True
+4,52,191365,listing_mismatch,pain,Cat Litter,Tidy Cats,4,Y,,False
+4,53,135501,ineffective,pain,Flea & Tick,Advantage,1,Y,,True
+4,54,51747,pet_loves,praise,Dog Food,Blue Buffalo,5,Y,,True
+4,55,180817,clumping_fail,pain,Cat Litter,Dr. Elsey's,2,Y,,True
+4,56,158067,bad_smell,pain,Flea & Tick,Vet's Best,1,Y,,True
+4,57,110660,ineffective,pain,Flea & Tick,Amazon Basics,1,Y,,True
+4,58,130752,damaged_packaging,pain,Dog Food,Royal Canin,1,Y,,True
+4,59,49808,clumps_well,praise,Cat Litter,Arm & Hammer,5,Y,,True
+4,60,214625,low_dust_tracking,praise,Cat Litter,Arm & Hammer,5,Y,,True
+4,61,216089,tracking_mess,pain,Cat Litter,Arm & Hammer,2,N,"'sticks to everything' inside an automatic box, not tracking",True
+4,62,210599,safety_concern,pain,Flea & Tick,Hartz,1,Y,,True
+4,63,182447,pet_loves,praise,Dog Food,Royal Canin,5,Y,,True
+4,64,2183,bad_smell,pain,Dog Food,Cesar,1,Y,,True
+4,65,162800,price_value,pain,Flea & Tick,PetArmor,5,N,'the expensive products' = other brands,False
+4,66,207022,price_value,pain,Dog Food,Cesar,5,Y,,False
+4,67,60421,contamination_defect,pain,Dog Food,Purina ONE,1,Y,,True
+4,68,7980,clumping_fail,pain,Cat Litter,Dr. Elsey's,2,N,'does not clump hard' describes the other brand (A&H),True
+4,69,101554,convenient_delivery,praise,Dog Food,Pedigree,4,Y,,True
+4,70,92618,good_digestion,praise,Dog Food,Royal Canin,5,Y,,True
+4,71,108435,damaged_packaging,pain,Dog Food,Pedigree,4,Y,,False
+4,72,77480,got_sick,pain,Flea & Tick,Seresto,1,Y,,True
+4,73,53319,clumping_fail,pain,Cat Litter,Boxiecat,3,Y,,True
+4,74,92185,long_time_user,context,Flea & Tick,Frontline,5,Y,,True
+4,75,222242,safety_concern,pain,Dog Food,Purina ONE,1,Y,,True
+4,76,104777,authenticity,pain,Dog Food,Blue Buffalo,1,Y,,True
+4,77,4728,low_dust_tracking,praise,Cat Litter,Boxiecat,2,Y,,False
+4,78,194366,good_digestion,praise,Dog Food,Royal Canin,5,Y,,True
+4,79,163651,odor_control_good,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+4,80,208293,odor_control_fail,pain,Cat Litter,Fresh Step,1,N,house smelled of the Febreze scent = fragrance complaint,True
+4,81,2338,good_value,praise,Dog Food,Purina ONE,5,Y,,True
+4,82,88253,pet_rejects,pain,Dog Food,Pedigree,5,N,'doesn't eat much anyway' - small dog,False
+4,83,149343,pet_rejects,pain,Dog Food,Purina Pro Plan,1,Y,,True
+4,84,2181,delivery_problem,pain,Dog Food,Wellness,2,N,'never received any response' = customer service,True
+4,85,111104,changed_inconsistent,pain,Dog Food,Hill's Science Diet,2,Y,,True
+4,86,46361,price_value,pain,Dog Food,Hill's Science Diet,3,Y,,True
+4,87,51196,convenient_delivery,praise,Cat Litter,Tidy Cats,4,N,"'very convenient' about the old bucket packaging, not delivery",True
+4,88,27448,changed_inconsistent,pain,Dog Food,Hill's Science Diet,1,Y,,True
+4,89,218054,authenticity,pain,Flea & Tick,Seresto,1,Y,,True
+4,90,131828,good_value,praise,Dog Food,Nutro,5,Y,,True
+4,91,182957,long_time_user,context,Flea & Tick,Seresto,5,Y,,True
+4,92,193613,hard_to_use,pain,Cat Litter,Fresh Step,5,N,negated: 'not too heavy',False
+4,93,213787,got_sick,pain,Flea & Tick,TevraPet,5,N,negated: 'did not make my kitty sick or drool',False
+4,94,64739,damaged_packaging,pain,Dog Food,Pedigree,4,Y,,False
+4,95,90825,health_benefits,praise,Dog Food,Royal Canin,5,Y,,True
+4,96,169568,clumps_well,praise,Cat Litter,Dr. Elsey's,5,Y,,True
+4,97,73104,pet_rejects,pain,Dog Food,Purina ONE,1,Y,,True
+4,98,151601,pet_loves,praise,Dog Food,Hill's Science Diet,4,Y,,True
+4,99,21846,authenticity,pain,Flea & Tick,Seresto,1,Y,,True
+4,100,47443,listing_mismatch,pain,Dog Food,Stella & Chewy's,3,Y,,True
+5,1,78761,dusty,pain,Cat Litter,Tidy Cats,2,Y,,True
+5,2,76984,tracking_mess,pain,Cat Litter,Dr. Elsey's,5,N,negated: 'doesn't get tracked',False
+5,3,222182,odor_control_fail,pain,Cat Litter,Fresh Step,4,N,mostly positive: 'doesn't smell at all',False
+5,4,72989,convenient_delivery,praise,Dog Food,Nutro,5,Y,,True
+5,5,187817,digestive_upset,pain,Dog Food,Purina ONE,5,N,food solved existing digestive problems,False
+5,6,41767,hard_to_use,pain,Dog Food,Purina ONE,5,Y,,False
+5,7,141926,dusty,pain,Cat Litter,Tidy Cats,1,Y,,True
+5,8,64236,dusty,pain,Cat Litter,Nature's Miracle,5,Y,,False
+5,9,111580,dusty,pain,Cat Litter,Fresh Step,3,Y,,True
+5,10,95678,dusty,pain,Cat Litter,Arm & Hammer,2,N,'Cloud Control' is a product name,True
+5,11,181618,odor_control_fail,pain,Cat Litter,Fresh Step,5,N,positive: 'better absorbing ... smell',False
+5,12,156799,convenient_delivery,praise,Dog Food,Wellness,1,N,"'free shipping on chewy' - purchase motivation, not delivery praise",False
+5,13,22359,hard_to_use,pain,Cat Litter,Arm & Hammer,1,Y,,True
+5,14,211492,hard_to_use,pain,Flea & Tick,Advantage,5,N,negated: 'not too difficult to apply',False
+5,15,55207,odor_control_fail,pain,Cat Litter,PetSafe,1,Y,,True
+5,16,175422,pet_rejects,pain,Cat Litter,Fresh Step,5,Y,,False
+5,17,39645,odor_control_fail,pain,Cat Litter,Tidy Cats,1,N,"perfume complaint, not odor control",True
+5,18,220386,hard_to_use,pain,Cat Litter,ökocat,1,Y,,True
+5,19,17344,hard_to_use,pain,Cat Litter,Arm & Hammer,2,Y,,True
+5,20,157956,convenient_delivery,praise,Cat Litter,Fresh Step,5,Y,,True
+5,21,44944,odor_control_fail,pain,Cat Litter,Fresh Step,4,Y,,False
+5,22,55924,convenient_delivery,praise,Cat Litter,Tidy Cats,5,Y,,True
+5,23,140648,odor_control_fail,pain,Cat Litter,World's Best,5,N,positive: 'keeping the smell down',False
+5,24,17024,digestive_upset,pain,Dog Food,Royal Canin,4,N,pre-existing vomiting; food helps,False
+5,25,149760,tracking_mess,pain,Cat Litter,Tidy Cats,5,N,negated: 'no messy floors',False
+5,26,201238,odor_control_fail,pain,Cat Litter,Boxiecat,2,Y,,True
+5,27,146851,digestive_upset,pain,Dog Food,Wellness,1,Y,,True
+5,28,171184,tracking_mess,pain,Cat Litter,Arm & Hammer,3,Y,,True
+5,29,73722,pet_rejects,pain,Cat Litter,Tidy Cats,5,N,positive: stopped peeing outside the box,False
+5,30,111850,dusty,pain,Cat Litter,Arm & Hammer,2,Y,,True
+5,31,8568,pet_rejects,pain,Dog Food,Hill's Science Diet,5,N,'refuse to switch' = loyal to this food,False
+5,32,44648,dusty,pain,Cat Litter,Nature's Miracle,3,N,dust describes the previous brand,True
+5,33,150675,hard_to_use,pain,Dog Food,Stella & Chewy's,1,Y,,True
+5,34,96427,pet_rejects,pain,Dog Food,Royal Canin,5,N,"refuses the other kibble, eats this one",False
+5,35,213748,dusty,pain,Cat Litter,Tidy Cats,2,Y,,True
+5,36,94834,pet_rejects,pain,Dog Food,Royal Canin,5,N,owner 'didn't taste it',False
+5,37,85074,pet_rejects,pain,Dog Food,Hill's Science Diet,3,Y,,True
+5,38,193706,digestive_upset,pain,Flea & Tick,Frontline,1,Y,,True
+5,39,172159,hard_to_use,pain,Dog Food,Hill's Science Diet,1,Y,,True
+5,40,70646,hard_to_use,pain,Cat Litter,Tidy Cats,1,Y,,True
+5,41,140669,tracking_mess,pain,Cat Litter,PetSafe,2,Y,,True
+5,42,5226,hard_to_use,pain,Cat Litter,Dr. Elsey's,1,Y,,True
+5,43,3749,tracking_mess,pain,Cat Litter,Tidy Cats,3,Y,,True
+5,44,111052,tracking_mess,pain,Cat Litter,PetSafe,5,N,negated: 'doesn't get all over the floor',False
+5,45,122882,tracking_mess,pain,Cat Litter,Dr. Elsey's,1,N,'messy' cleaning = clumping problem,True
+5,46,216358,pet_rejects,pain,Dog Food,Purina ONE,2,Y,,True
+5,47,116665,digestive_upset,pain,Dog Food,Purina Pro Plan,1,Y,,True
+5,48,162169,odor_control_fail,pain,Cat Litter,World's Best,1,Y,,True
+5,49,154869,odor_control_fail,pain,Cat Litter,Fresh Step,5,N,positive: 'great for covering smell',False
+5,50,137077,convenient_delivery,praise,Cat Litter,Fresh Step,5,Y,,True
+5,51,74667,tracking_mess,pain,Cat Litter,Tidy Cats,1,Y,,True
+5,52,184409,pet_rejects,pain,Flea & Tick,TevraPet,1,N,'didn't touch them' = fleas (ineffective),True
+5,53,7932,digestive_upset,pain,Flea & Tick,TevraPet,1,N,negated: 'no one threw up',True
+5,54,139214,digestive_upset,pain,Dog Food,Hill's Science Diet,1,Y,,True
+5,55,59409,tracking_mess,pain,Cat Litter,Tidy Cats,5,N,negated: 'does not get tracked',False
+5,56,131661,convenient_delivery,praise,Flea & Tick,K9 Advantix,5,Y,,True
+5,57,201272,convenient_delivery,praise,Cat Litter,World's Best,5,Y,,True
+5,58,176741,dusty,pain,Cat Litter,Boxiecat,5,N,dust describes the previous brand (A&H),False
+5,59,91636,hard_to_use,pain,Flea & Tick,Seresto,1,Y,,True
+5,60,76143,tracking_mess,pain,Cat Litter,ökocat,2,Y,,True
+5,61,85796,digestive_upset,pain,Dog Food,Purina Pro Plan,1,Y,,True
+5,62,103742,digestive_upset,pain,Dog Food,Hill's Science Diet,5,N,negated: 'has not thrown up since',False
+5,63,38882,pet_rejects,pain,Dog Food,Stella & Chewy's,5,N,won't eat other food without this topper,False
+5,64,160641,convenient_delivery,praise,Dog Food,Cesar,5,Y,,True
+5,65,117576,dusty,pain,Cat Litter,ökocat,5,N,negated: 'doesn't have that ... cloud of dust',False
+5,66,110821,odor_control_fail,pain,Cat Litter,Fresh Step,2,Y,,True
+5,67,67541,convenient_delivery,praise,Dog Food,Purina ONE,5,Y,,True
+5,68,52040,pet_rejects,pain,Dog Food,Stella & Chewy's,3,Y,,True
+5,69,30176,digestive_upset,pain,Dog Food,Wellness,1,Y,,True
+5,70,223899,convenient_delivery,praise,Dog Food,Hill's Science Diet,5,Y,,True
+6,1,5808,texture_size,pain,Dog Food,Hill's Science Diet,3,Y,,True
+6,2,143969,wears_off,pain,Cat Litter,World's Best,5,N,'last 2 weeks' is normal use in a positive review,False
+6,3,86550,wears_off,pain,Flea & Tick,PetArmor,2,Y,,True
+6,4,89431,wears_off,pain,Flea & Tick,Seresto,1,Y,,True
+6,5,3730,wears_off,pain,Flea & Tick,Seresto,2,Y,,True
+6,6,139685,wears_off,pain,Flea & Tick,Capstar,3,Y,,True
+6,7,115132,texture_size,pain,Dog Food,Purina Pro Plan,1,N,'watery' describes vomit,True
+6,8,39144,texture_size,pain,Dog Food,Purina ONE,5,N,'liquid' vitamin,False
+6,9,223383,wears_off,pain,Flea & Tick,Advantage,1,Y,,True
+6,10,113397,texture_size,pain,Dog Food,Wellness,1,N,'mushy' describes stool,True
+6,11,129642,texture_size,pain,Dog Food,Nutro,2,Y,,True
+6,12,134804,wears_off,pain,Flea & Tick,Capstar,1,Y,,True
+6,13,80793,texture_size,pain,Dog Food,Hill's Science Diet,5,Y,,False
+6,14,107791,wears_off,pain,Flea & Tick,Frontline,4,Y,,False
+6,15,176479,texture_size,pain,Dog Food,Hill's Science Diet,1,N,'liquid' describes diarrhea,True
+6,16,81826,texture_size,pain,Dog Food,Wellness,3,Y,,True
+6,17,12177,texture_size,pain,Dog Food,Hill's Science Diet,3,Y,,True
+6,18,155505,wears_off,pain,Flea & Tick,Capstar,5,Y,,False
+6,19,38569,wears_off,pain,Flea & Tick,Seresto,1,Y,,True
+6,20,129080,texture_size,pain,Dog Food,Purina Pro Plan,2,Y,,True

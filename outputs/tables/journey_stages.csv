@@ -1,0 +1,13 @@
+analysis_category,journey_stage,pain_themes,pct_of_negative
+Dog Food,1 Before purchase,"price_value, listing_mismatch",7.53
+Dog Food,2 Delivery,"damaged_packaging, delivery_problem, authenticity, returns_service",15.59
+Dog Food,3 First use,"pet_rejects, digestive_upset, got_sick, skin_reaction, bad_smell, contamination_defect, hard_to_use, texture_size",58.42
+Dog Food,4 Long-term,"changed_inconsistent, safety_concern",8.95
+Cat Litter,1 Before purchase,"price_value, listing_mismatch",6.0
+Cat Litter,2 Delivery,"damaged_packaging, delivery_problem, authenticity, returns_service",6.85
+Cat Litter,3 First use,"pet_rejects, digestive_upset, got_sick, skin_reaction, odor_control_fail, dusty, tracking_mess, clumping_fail, bad_smell, contamination_defect, hard_to_use",67.68
+Cat Litter,4 Long-term,"changed_inconsistent, safety_concern, wears_off",6.84
+Flea & Tick,1 Before purchase,"price_value, listing_mismatch",3.43
+Flea & Tick,2 Delivery,"damaged_packaging, delivery_problem, authenticity, returns_service",7.61
+Flea & Tick,3 First use,"pet_rejects, digestive_upset, got_sick, skin_reaction, ineffective, bad_smell, contamination_defect, hard_to_use",79.16
+Flea & Tick,4 Long-term,"changed_inconsistent, safety_concern, wears_off",8.86

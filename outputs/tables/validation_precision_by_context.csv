@@ -1,0 +1,6 @@
+tag_type,review_tone_matches_tag,checked,correct,precision_pct
+context,True,12,10,83.3
+pain,False,106,37,34.9
+pain,True,242,209,86.4
+praise,False,17,7,41.2
+praise,True,113,107,94.7

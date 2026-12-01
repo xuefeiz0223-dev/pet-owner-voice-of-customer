@@ -1,0 +1,1162 @@
+analysis_category,brand,reviews,avg_rating,products,rank,share_of_category,selected
+Cat Litter,Fresh Step,12815,4.1118,69,1,0.1484,True
+Cat Litter,Tidy Cats,11333,3.9572,85,2,0.1313,True
+Cat Litter,Arm & Hammer,11064,3.8164,59,3,0.1282,True
+Cat Litter,Dr. Elsey's,9270,3.8433,27,4,0.1074,True
+Cat Litter,World's Best,4789,4.0125,34,5,0.0555,True
+Cat Litter,PetSafe,4780,3.9259,3,6,0.0554,True
+Cat Litter,Cat's Pride,3197,3.8477,17,7,0.037,True
+Cat Litter,ökocat,2855,3.8602,19,8,0.0331,True
+Cat Litter,Boxiecat,2261,3.5697,6,9,0.0262,True
+Cat Litter,Nature's Miracle,2239,3.2385,22,10,0.0259,True
+Cat Litter,Yesterday's News,1665,3.8186,7,11,0.0193,False
+Cat Litter,Ultrapet,1623,3.496,6,12,0.0188,False
+Cat Litter,Naturally Fresh,1351,3.9282,4,13,0.0156,False
+Cat Litter,Feline Pine,1310,3.9824,27,14,0.0152,False
+Cat Litter,Lucky Champ,834,4.0731,1,15,0.0097,False
+Cat Litter,LitterMaid,679,3.7364,6,16,0.0079,False
+Cat Litter,Fresh News,642,3.6589,2,17,0.0074,False
+Cat Litter,Scoop Away,611,4.4779,23,18,0.0071,False
+Cat Litter,sWheat Scoop,608,4.0839,10,19,0.007,False
+Cat Litter,SmartCat,607,4.1285,3,20,0.007,False
+Cat Litter,Sustainably Yours,571,4.0245,4,21,0.0066,False
+Cat Litter,Alpha Paw,552,3.337,1,22,0.0064,False
+Cat Litter,Purina,520,4.4673,10,23,0.006,False
+Cat Litter,Small Pet Select,498,2.8233,2,24,0.0058,False
+Cat Litter,Litter Pearls,445,3.2876,1,25,0.0052,False
+Cat Litter,KIT4CAT,359,4.3259,3,26,0.0042,False
+Cat Litter,Skoon,289,3.0865,6,27,0.0033,False
+Cat Litter,CAT LOVE,272,3.4485,1,28,0.0032,False
+Cat Litter,Hartz,265,3.6226,6,29,0.0031,False
+Cat Litter,glomire,256,3.793,1,30,0.003,False
+Cat Litter,Neon,253,3.087,1,31,0.0029,False
+Cat Litter,Cats Incredible,249,4.0884,6,32,0.0029,False
+Cat Litter,CatSpot,234,3.859,2,33,0.0027,False
+Cat Litter,So Phresh,221,3.9683,13,34,0.0026,False
+Cat Litter,Rufus & Coco,214,3.7056,2,35,0.0025,False
+Cat Litter,Garfield Cat Litter,212,4.1792,3,36,0.0025,False
+Cat Litter,Catalyst,208,3.8654,3,37,0.0024,False
+Cat Litter,SIMPLY PINE CAT LITTER,203,3.4433,1,38,0.0024,False
+Cat Litter,Ever Clean,192,4.7083,7,39,0.0022,False
+Cat Litter,BoxiePro,186,3.172,1,40,0.0022,False
+Cat Litter,PETNF,182,3.9505,4,41,0.0021,False
+Cat Litter,pidan,175,4.1714,11,42,0.002,False
+Cat Litter,Petmate,160,3.85,3,43,0.0019,False
+Cat Litter,Nourse,158,3.2278,2,44,0.0018,False
+Cat Litter,K KAMY'S ZOO,152,3.7895,1,45,0.0018,False
+Cat Litter,Weruva,151,4.0795,2,46,0.0017,False
+Cat Litter,dooli,149,4.4899,1,47,0.0017,False
+Cat Litter,Special Kitty,148,4.2635,9,48,0.0017,False
+Cat Litter,ECO>ABSORB,147,3.2245,1,49,0.0017,False
+Cat Litter,Four Paws,136,3.1176,1,50,0.0016,False
+Cat Litter,Oxbow,116,3.9828,1,51,0.0013,False
+Cat Litter,Generic,109,3.4954,18,52,0.0013,False
+Cat Litter,ARGEE,106,3.7736,1,53,0.0012,False
+Cat Litter,Vibrant Life,105,3.381,6,54,0.0012,False
+Cat Litter,One Earth Home,102,3.2647,1,55,0.0012,False
+Cat Litter,Just the Crystals,98,3.949,1,56,0.0011,False
+Cat Litter,Golden Cat,90,2.5889,1,57,0.001,False
+Cat Litter,ZEN KITTY,89,2.9213,3,58,0.001,False
+Cat Litter,Kaytee,87,3.6207,3,59,0.001,False
+Cat Litter,Good Earth,85,4.3176,1,60,0.001,False
+Cat Litter,Healthy Pet,83,3.8554,1,61,0.001,False
+Cat Litter,VETRESKA,78,3.6026,2,62,0.0009,False
+Cat Litter,Fresh News Paper Cat Litter,76,3.5,2,63,0.0009,False
+Cat Litter,Leg Avenue,72,3.6389,1,64,0.0008,False
+Cat Litter,Ultra,65,2.2923,2,65,0.0008,False
+Cat Litter,fresh step ultra unscented litter,65,4.4923,1,66,0.0008,False
+Cat Litter,PETKIT,64,3.875,1,67,0.0007,False
+Cat Litter,Feline Fresh,61,4.0492,5,68,0.0007,False
+Cat Litter,FreshMAGIC,61,3.7049,6,69,0.0007,False
+Cat Litter,Kitty Kaviar,61,3.082,1,70,0.0007,False
+Cat Litter,Zilla,59,4.4237,1,71,0.0007,False
+Cat Litter,Our Pets,52,4.1923,1,72,0.0006,False
+Cat Litter,LUBERDUSH,47,3.2979,1,73,0.0005,False
+Cat Litter,Whisker,46,3.4565,4,74,0.0005,False
+Cat Litter,Cedarific,45,4.3778,3,75,0.0005,False
+Cat Litter,Amazing,44,2.8864,1,76,0.0005,False
+Cat Litter,Felineasy,44,3.4773,1,77,0.0005,False
+Cat Litter,Mimi Litter,44,3.75,1,78,0.0005,False
+Cat Litter,Furberry,41,3.122,2,79,0.0005,False
+Cat Litter,PET STANDARD,39,4.1795,1,80,0.0005,False
+Cat Litter,VoagLuk,39,4.5641,3,81,0.0005,False
+Cat Litter,Amazon Basics,37,2.7027,1,82,0.0004,False
+Cat Litter,KITTYWOO,37,3.5135,3,83,0.0004,False
+Cat Litter,Ecopet,36,3.5556,1,84,0.0004,False
+Cat Litter,Premium Choice,36,3.5278,1,85,0.0004,False
+Cat Litter,WECATION,35,2.9143,3,86,0.0004,False
+Cat Litter,CatGenie,33,3.9697,2,87,0.0004,False
+Cat Litter,LifePlus Pet,33,4.1212,1,88,0.0004,False
+Cat Litter,NonScents,33,3.9697,1,89,0.0004,False
+Cat Litter,Northeastern,33,4.7273,1,90,0.0004,False
+Cat Litter,¡Hey Karen!,33,3.3939,2,91,0.0004,False
+Cat Litter,busutu,31,4.2903,1,92,0.0004,False
+Cat Litter,Clorox,30,4.4333,2,93,0.0003,False
+Cat Litter,FERGRELM ax,30,4.1667,1,94,0.0003,False
+Cat Litter,Kitti,30,4.4667,6,95,0.0003,False
+Cat Litter,Bolux,29,3.4828,3,96,0.0003,False
+Cat Litter,Whole Paws,29,2.931,1,97,0.0003,False
+Cat Litter,FUKUMARU,27,4.4074,2,98,0.0003,False
+Cat Litter,Marshall,27,4.2963,1,99,0.0003,False
+Cat Litter,Mcphee,27,4.6667,1,100,0.0003,False
+Cat Litter,Oil-Dri,27,3.3704,3,101,0.0003,False
+Cat Litter,Blue Buffalo,26,4.4615,2,102,0.0003,False
+Cat Litter,JONNY CAT,25,3.64,3,103,0.0003,False
+Cat Litter,JorVet,23,3.4783,1,104,0.0003,False
+Cat Litter,LotuFlor,22,4.3182,2,105,0.0003,False
+Cat Litter,MAOMIDA,22,3.2273,2,106,0.0003,False
+Cat Litter,Precious Cat,22,4.4091,5,107,0.0003,False
+Cat Litter,Red Rocket,22,3.8636,3,108,0.0003,False
+Cat Litter,Univen,21,4.619,1,109,0.0002,False
+Cat Litter,Varycony,21,3.619,3,110,0.0002,False
+Cat Litter,fatcatjoy,21,2.5714,6,111,0.0002,False
+Cat Litter,Nispet,20,2.45,1,112,0.0002,False
+Cat Litter,SOMORE,20,4.5,3,113,0.0002,False
+Cat Litter,"""Ames""",19,4.5263,1,114,0.0002,False
+Cat Litter,"Bye, Bye Litter",19,2.2632,1,115,0.0002,False
+Cat Litter,Catit,18,4.5556,5,116,0.0002,False
+Cat Litter,Ems,18,4.6667,1,117,0.0002,False
+Cat Litter,Living World,18,3.3889,1,118,0.0002,False
+Cat Litter,MURCAT MURCAT,18,3.3889,2,119,0.0002,False
+Cat Litter,NAEPPBAIG,18,4.2778,2,120,0.0002,False
+Cat Litter,Oley Hemp,18,3.4444,1,121,0.0002,False
+Cat Litter,STREYANT,18,3.2778,1,122,0.0002,False
+Cat Litter,Woof Woof Castle,18,4.1111,1,123,0.0002,False
+Cat Litter,YCSJPET,18,3.1667,6,124,0.0002,False
+Cat Litter,ACE Bulk Pellets,17,4.0,1,125,0.0002,False
+Cat Litter,Cature,17,4.4706,2,126,0.0002,False
+Cat Litter,Doyime,17,4.8824,1,127,0.0002,False
+Cat Litter,Firstnos,17,4.9412,1,128,0.0002,False
+Cat Litter,Lucky Brand,17,4.1765,1,129,0.0002,False
+Cat Litter,Unknown,17,4.3529,4,130,0.0002,False
+Cat Litter,Aeiniwer,16,4.25,2,131,0.0002,False
+Cat Litter,Horizon Poly Products,16,4.75,1,132,0.0002,False
+Cat Litter,Next Gen Pet,15,4.0667,2,133,0.0002,False
+Cat Litter,ALWZ-RDY,14,4.7143,1,134,0.0002,False
+Cat Litter,MEWTOGO,14,4.2143,1,135,0.0002,False
+Cat Litter,Blue Ribbon,13,2.9231,1,136,0.0002,False
+Cat Litter,Citrus Magic,13,3.8462,1,137,0.0002,False
+Cat Litter,PrettyLitter,13,3.6154,1,138,0.0002,False
+Cat Litter,Rocco & Roxie Supply Co.,13,4.4615,1,139,0.0002,False
+Cat Litter,BIODUDE,12,4.25,2,140,0.0001,False
+Cat Litter,Litter Genie,12,4.75,3,141,0.0001,False
+Cat Litter,Litter One,12,4.3333,1,142,0.0001,False
+Cat Litter,LongDear,12,3.0,1,143,0.0001,False
+Cat Litter,Pestell Pet Products,12,3.8333,4,144,0.0001,False
+Cat Litter,HempAlta Pets,11,2.5455,1,145,0.0001,False
+Cat Litter,PATLOOL,11,4.3636,1,146,0.0001,False
+Cat Litter,PROcats,11,2.9091,3,147,0.0001,False
+Cat Litter,toyshi,11,4.6364,1,148,0.0001,False
+Cat Litter,EcoKitty,10,3.0,1,149,0.0001,False
+Cat Litter,FIRIK,10,4.4,1,150,0.0001,False
+Cat Litter,HOMETEC,10,3.7,3,151,0.0001,False
+Cat Litter,Nivolli,10,3.5,4,152,0.0001,False
+Cat Litter,American Distribution,9,4.3333,2,153,0.0001,False
+Cat Litter,Aurora Pet,9,5.0,4,154,0.0001,False
+Cat Litter,Ferplast,9,2.8889,1,155,0.0001,False
+Cat Litter,MICHU,9,4.3333,1,156,0.0001,False
+Cat Litter,Silvertail,9,3.1111,1,157,0.0001,False
+Cat Litter,Auto Expressions,8,5.0,1,158,0.0001,False
+Cat Litter,Beans Royale,8,2.75,1,159,0.0001,False
+Cat Litter,Fresh & Natural,8,4.875,2,160,0.0001,False
+Cat Litter,GIUACL,8,4.0,1,161,0.0001,False
+Cat Litter,The Original PoopBags,8,3.75,1,162,0.0001,False
+Cat Litter,ANGIEHAIE,7,4.5714,1,163,0.0001,False
+Cat Litter,GÜLIFE,7,5.0,1,164,0.0001,False
+Cat Litter,IRIYAND,7,4.1429,1,165,0.0001,False
+Cat Litter,Joyi,7,4.4286,1,166,0.0001,False
+Cat Litter,Marshall Pet Products,7,4.8571,1,167,0.0001,False
+Cat Litter,Animal Treasures,6,4.3333,1,168,0.0001,False
+Cat Litter,Integrity,6,5.0,4,169,0.0001,False
+Cat Litter,Plasticolor,6,4.8333,1,170,0.0001,False
+Cat Litter,Rubber Queen,6,2.5,1,171,0.0001,False
+Cat Litter,SWESTLAKE,6,3.3333,1,172,0.0001,False
+Cat Litter,AxaTse,5,5.0,1,173,0.0001,False
+Cat Litter,Cat Magic,5,3.2,3,174,0.0001,False
+Cat Litter,ETICAT,5,3.8,1,175,0.0001,False
+Cat Litter,FORTUNE CAT - CAT LITTER,5,3.8,1,176,0.0001,False
+Cat Litter,Hemp Hub World,5,2.8,2,177,0.0001,False
+Cat Litter,Petsfit,5,3.6,1,178,0.0001,False
+Cat Litter,Purina Tidy Cat,5,5.0,1,179,0.0001,False
+Cat Litter,SKS Products,5,2.8,1,180,0.0001,False
+Cat Litter,ViviPet,5,4.0,2,181,0.0001,False
+Cat Litter,Zippland,5,3.2,2,182,0.0001,False
+Cat Litter,wellap,5,4.4,1,183,0.0001,False
+Cat Litter,CSCL,4,5.0,1,184,0.0,False
+Cat Litter,Dr. Wolfe's Energetic Healthcare,4,4.0,1,185,0.0,False
+Cat Litter,FRESH WHISKER,4,4.25,1,186,0.0,False
+Cat Litter,KMAOMALL,4,3.75,1,187,0.0,False
+Cat Litter,MILIFUN,4,4.75,1,188,0.0,False
+Cat Litter,NAR,4,5.0,2,189,0.0,False
+Cat Litter,Odorable,4,5.0,1,190,0.0,False
+Cat Litter,PETS CARE,4,3.25,1,191,0.0,False
+Cat Litter,Planet Wise,4,3.0,1,192,0.0,False
+Cat Litter,RUNDE,4,2.25,1,193,0.0,False
+Cat Litter,Scoop-Away Kitty Litter,4,3.75,1,194,0.0,False
+Cat Litter,terrafibre,4,4.75,1,195,0.0,False
+Cat Litter,Better Way,3,3.6667,1,196,0.0,False
+Cat Litter,Canada Litter,3,4.6667,1,197,0.0,False
+Cat Litter,Clear Choice,3,3.0,1,198,0.0,False
+Cat Litter,Dr. Pol,3,3.6667,1,199,0.0,False
+Cat Litter,EcoCare Organic Bamboo Cat Litter,3,3.6667,1,200,0.0,False
+Cat Litter,Fam Fun,3,4.6667,1,201,0.0,False
+Cat Litter,Furrytail,3,4.0,3,202,0.0,False
+Cat Litter,Junai Pet,3,3.6667,1,203,0.0,False
+Cat Litter,Kikikat,3,4.0,1,204,0.0,False
+Cat Litter,NOSORB,3,3.6667,1,205,0.0,False
+Cat Litter,Petlinks,3,3.6667,1,206,0.0,False
+Cat Litter,Royal Canin,3,5.0,1,207,0.0,False
+Cat Litter,Scamp Clay Litter,3,3.6667,1,208,0.0,False
+Cat Litter,Snowcat,3,3.6667,1,209,0.0,False
+Cat Litter,TANGDIAABBCC,3,5.0,1,210,0.0,False
+Cat Litter,Top Cat,3,3.0,1,211,0.0,False
+Cat Litter,Touchcat,3,2.3333,1,212,0.0,False
+Cat Litter,AOY,2,5.0,1,213,0.0,False
+Cat Litter,Back to Nature,2,4.5,1,214,0.0,False
+Cat Litter,Bubbacare,2,3.0,1,215,0.0,False
+Cat Litter,CAT'S PRIDE LITTER,2,5.0,1,216,0.0,False
+Cat Litter,CATLINK,2,4.0,1,217,0.0,False
+Cat Litter,Clean + Easy,2,3.5,2,218,0.0,False
+Cat Litter,DAFENCHI,2,5.0,1,219,0.0,False
+Cat Litter,Earth Friendly Products,2,5.0,1,220,0.0,False
+Cat Litter,Essential Pet Products,2,4.5,1,221,0.0,False
+Cat Litter,Garfield4Pets,2,5.0,1,222,0.0,False
+Cat Litter,HONEY CARE,2,1.5,1,223,0.0,False
+Cat Litter,JUNAI,2,5.0,1,224,0.0,False
+Cat Litter,"Kent Pet Group, Inc.",2,5.0,1,225,0.0,False
+Cat Litter,"Litter Magnet, 20 oz.",2,3.0,1,226,0.0,False
+Cat Litter,N\\A,2,5.0,2,227,0.0,False
+Cat Litter,PETTIME,2,5.0,1,228,0.0,False
+Cat Litter,PRECISION PET,2,4.5,1,229,0.0,False
+Cat Litter,ProSense,2,4.5,1,230,0.0,False
+Cat Litter,Purina Litter,2,4.0,2,231,0.0,False
+Cat Litter,QUEARN,2,5.0,1,232,0.0,False
+Cat Litter,RINOZO,2,5.0,1,233,0.0,False
+Cat Litter,SPOT,2,2.0,2,234,0.0,False
+Cat Litter,TEHONGJU,2,5.0,1,235,0.0,False
+Cat Litter,YIROCK,2,4.5,1,236,0.0,False
+Cat Litter,7pets,1,5.0,1,237,0.0,False
+Cat Litter,AMERICALITTER,1,2.0,1,238,0.0,False
+Cat Litter,Bags on Board,1,5.0,1,239,0.0,False
+Cat Litter,Beachy Products,1,2.0,1,240,0.0,False
+Cat Litter,BoomBa,1,2.0,1,241,0.0,False
+Cat Litter,BreederCelect,1,5.0,1,242,0.0,False
+Cat Litter,CLSR2U,1,5.0,1,243,0.0,False
+Cat Litter,Cat Lady,1,1.0,1,244,0.0,False
+Cat Litter,EP Minerals,1,3.0,1,245,0.0,False
+Cat Litter,Format: Audio CD,1,5.0,1,246,0.0,False
+Cat Litter,G That's Awesome Brand,1,5.0,1,247,0.0,False
+Cat Litter,Good State,1,2.0,1,248,0.0,False
+Cat Litter,Gytejmi,1,4.0,1,249,0.0,False
+Cat Litter,JIADIXI,1,5.0,1,250,0.0,False
+Cat Litter,LitterLocker Fashion,1,5.0,1,251,0.0,False
+Cat Litter,Lixit,1,1.0,1,252,0.0,False
+Cat Litter,Lugarti,1,5.0,1,253,0.0,False
+Cat Litter,Member's Mark,1,5.0,1,254,0.0,False
+Cat Litter,Meowgic Paws,1,5.0,1,255,0.0,False
+Cat Litter,MiauStore.com,1,3.0,1,256,0.0,False
+Cat Litter,Mountain Meadows Pet Prod,1,5.0,1,257,0.0,False
+Cat Litter,Naturally Fresh Litter,1,2.0,1,258,0.0,False
+Cat Litter,Non Branded,1,5.0,1,259,0.0,False
+Cat Litter,PESTELL PET,1,3.0,1,260,0.0,False
+Cat Litter,PESTELL PET - SM ANIMAL,1,5.0,1,261,0.0,False
+Cat Litter,PQE,1,3.0,1,262,0.0,False
+Cat Litter,PawCheck,1,5.0,1,263,0.0,False
+Cat Litter,Pettex,1,3.0,1,264,0.0,False
+Cat Litter,Simple Solution,1,5.0,1,265,0.0,False
+Cat Litter,Smart Litter,1,1.0,1,266,0.0,False
+Cat Litter,Snappy Tom,1,5.0,1,267,0.0,False
+Cat Litter,TOMENGBEIAABBCC,1,5.0,1,268,0.0,False
+Cat Litter,ThePetStop,1,5.0,1,269,0.0,False
+Cat Litter,TonGass,1,2.0,1,270,0.0,False
+Cat Litter,Ultra Fresh,1,5.0,1,271,0.0,False
+Cat Litter,Uniquely Greener,1,5.0,1,272,0.0,False
+Cat Litter,United Pet Group,1,1.0,1,273,0.0,False
+Cat Litter,VENUS LABORATORIES,1,5.0,1,274,0.0,False
+Cat Litter,coisisns,1,1.0,1,275,0.0,False
+Cat Litter,flufluf,1,5.0,1,276,0.0,False
+Cat Litter,vimton,1,3.0,1,277,0.0,False
+Dog Food,Blue Buffalo,15747,4.0365,177,1,0.0777,True
+Dog Food,Hill's Science Diet,13636,4.2936,93,2,0.0673,True
+Dog Food,Pedigree,12895,4.2675,94,3,0.0636,True
+Dog Food,Purina Pro Plan,11130,4.0902,64,4,0.0549,True
+Dog Food,Purina ONE,10527,4.1878,41,5,0.0519,True
+Dog Food,Cesar,9473,4.3639,88,6,0.0467,True
+Dog Food,Royal Canin,7145,4.3754,165,7,0.0352,True
+Dog Food,Nutro,5158,4.2257,102,8,0.0254,True
+Dog Food,Stella & Chewy's,5154,4.1488,90,9,0.0254,True
+Dog Food,Wellness,4559,3.9634,76,10,0.0225,True
+Dog Food,Iams,4491,4.2835,70,11,0.0222,False
+Dog Food,Nature's Recipe,4440,4.1984,56,12,0.0219,False
+Dog Food,Rachael Ray Nutrish,4253,4.0858,58,13,0.021,False
+Dog Food,Beneful,4175,4.2469,60,14,0.0206,False
+Dog Food,Wag,3986,3.6337,17,15,0.0197,False
+Dog Food,Diamond Naturals,3732,4.0635,9,16,0.0184,False
+Dog Food,The Honest Kitchen,3677,3.7939,38,17,0.0181,False
+Dog Food,Taste of the Wild,3608,4.1225,33,18,0.0178,False
+Dog Food,Natural Balance,3287,3.9641,103,19,0.0162,False
+Dog Food,Merrick,3235,3.873,150,20,0.016,False
+Dog Food,Instinct,3144,4.0146,43,21,0.0155,False
+Dog Food,Victor,2220,4.0856,15,22,0.011,False
+Dog Food,Dr. Harvey's,2200,4.4709,17,23,0.0109,False
+Dog Food,Purina Moist & Meaty,1939,4.3801,4,24,0.0096,False
+Dog Food,CANIDAE,1886,3.5027,47,25,0.0093,False
+Dog Food,Kibbles 'n Bits,1728,4.2812,35,26,0.0085,False
+Dog Food,NutriSource,1486,4.4004,86,27,0.0073,False
+Dog Food,Solid Gold,1451,4.2447,35,28,0.0072,False
+Dog Food,Beyond,1429,3.9657,14,29,0.007,False
+Dog Food,EUKANUBA,1398,4.3591,33,30,0.0069,False
+Dog Food,Native Pet,1278,4.0305,3,31,0.0063,False
+Dog Food,ORIJEN,1267,4.2407,25,32,0.0063,False
+Dog Food,Purina ALPO Brand Dog Food,1258,4.2917,29,33,0.0062,False
+Dog Food,I AND LOVE AND YOU,1182,3.8232,13,34,0.0058,False
+Dog Food,PRIMAL PET FOODS INC. SINCE 2001,1118,4.1556,19,35,0.0055,False
+Dog Food,HILL'S PRESCRIPTION DIET,1097,4.2634,36,36,0.0054,False
+Dog Food,Wellness Natural Pet Food,1095,3.9635,34,37,0.0054,False
+Dog Food,Bella,1070,4.3168,5,38,0.0053,False
+Dog Food,Nulo,975,3.9097,19,39,0.0048,False
+Dog Food,Castor & Pollux,974,3.9959,86,40,0.0048,False
+Dog Food,Fromm,970,4.3608,53,41,0.0048,False
+Dog Food,JustFoodForDogs,962,3.921,13,42,0.0047,False
+Dog Food,Weruva,861,4.115,27,43,0.0042,False
+Dog Food,CRAVE,835,4.3078,6,44,0.0041,False
+Dog Food,Zignature,832,4.0589,39,45,0.0041,False
+Dog Food,Health Extension,777,4.269,15,46,0.0038,False
+Dog Food,Purina Beyond,741,4.0864,14,47,0.0037,False
+Dog Food,Nature's Diet,718,3.2075,18,48,0.0035,False
+Dog Food,ACANA,706,4.1558,25,49,0.0035,False
+Dog Food,Halo,687,4.179,30,50,0.0034,False
+Dog Food,Diamond,679,4.0162,13,51,0.0033,False
+Dog Food,Whole Earth Farms,626,4.0304,41,52,0.0031,False
+Dog Food,ZIWI,602,4.0997,4,53,0.003,False
+Dog Food,SmartBones,599,4.2104,1,54,0.003,False
+Dog Food,Earthborn Holistic,568,4.1197,48,55,0.0028,False
+Dog Food,Forza10,529,4.2439,26,56,0.0026,False
+Dog Food,Open Farm,514,4.035,35,57,0.0025,False
+Dog Food,Halo Purely For Pets,512,4.0293,8,58,0.0025,False
+Dog Food,Solimo,504,3.5377,13,59,0.0025,False
+Dog Food,TIKI PETS,495,4.0667,32,60,0.0024,False
+Dog Food,AvoDerm,490,4.1449,41,61,0.0024,False
+Dog Food,Chicken Soup for the Soul,476,4.2164,23,62,0.0023,False
+Dog Food,Dog Chow,443,4.1896,10,63,0.0022,False
+Dog Food,Lucy Pet Products,426,4.2817,11,64,0.0021,False
+Dog Food,Natures Blend,423,3.5508,4,65,0.0021,False
+Dog Food,Bully Max,412,3.9636,6,66,0.002,False
+Dog Food,Herbsmith,391,4.023,1,67,0.0019,False
+Dog Food,grandma lucy's,389,3.874,47,68,0.0019,False
+Dog Food,Wysong,387,3.7519,22,69,0.0019,False
+Dog Food,Vital Essentials,386,4.2047,20,70,0.0019,False
+Dog Food,Purina,372,3.8038,63,71,0.0018,False
+Dog Food,Wild Earth,371,3.8922,5,72,0.0018,False
+Dog Food,Redbarn Pet Products,370,3.5486,10,73,0.0018,False
+Dog Food,Nupro,365,4.4493,1,74,0.0018,False
+Dog Food,K9 Natural,339,4.5398,6,75,0.0017,False
+Dog Food,PURINA Mighty Dog,332,4.3524,7,76,0.0016,False
+Dog Food,Simply Perfection,321,3.5545,15,77,0.0016,False
+Dog Food,Raw Paws,299,3.9766,13,78,0.0015,False
+Dog Food,Bil-Jac,294,4.1973,18,79,0.0015,False
+Dog Food,GENTLE GIANTS,268,4.5821,16,80,0.0013,False
+Dog Food,SOJOS,262,3.9924,14,81,0.0013,False
+Dog Food,smallbatch,260,4.3346,14,82,0.0013,False
+Dog Food,V-dog,258,4.2519,3,83,0.0013,False
+Dog Food,ULTIMATE PET NUTRITION,257,3.7626,1,84,0.0013,False
+Dog Food,Wonder Bound,256,3.7969,3,85,0.0013,False
+Dog Food,Evanger's,254,4.0,32,86,0.0013,False
+Dog Food,Tender & True,252,3.8333,28,87,0.0012,False
+Dog Food,Freshpet,249,4.1526,20,88,0.0012,False
+Dog Food,Northwest Naturals,249,4.1888,5,89,0.0012,False
+Dog Food,Annamaet,240,4.5,26,90,0.0012,False
+Dog Food,Dave's Pet Food,239,4.0962,19,91,0.0012,False
+Dog Food,PS KOREA,238,3.8193,1,92,0.0012,False
+Dog Food,Ketona,236,4.1695,3,93,0.0012,False
+Dog Food,Newman's Own,236,3.7373,19,94,0.0012,False
+Dog Food,Clear Conscience Pet,229,3.7293,7,95,0.0011,False
+Dog Food,Left Coast Performance,223,4.8206,1,96,0.0011,False
+Dog Food,"Evanger's Dog & Cat Food Company, Inc.",207,3.8696,7,97,0.001,False
+Dog Food,Steve's Real Food,196,4.4745,8,98,0.001,False
+Dog Food,Visionary Pet Foods,193,4.0674,4,99,0.001,False
+Dog Food,Farmina,190,4.3421,34,100,0.0009,False
+Dog Food,CARNA4,187,4.1497,8,101,0.0009,False
+Dog Food,360 Pet Nutrition,185,3.573,1,102,0.0009,False
+Dog Food,BRUTUS & BARNABY,181,4.4641,1,103,0.0009,False
+Dog Food,Eagle Pack Natural Pet Food,177,4.1638,4,104,0.0009,False
+Dog Food,Only Natural Pet,176,3.608,15,105,0.0009,False
+Dog Food,Kirkland Signature,175,4.4114,11,106,0.0009,False
+Dog Food,TruDog,175,4.5257,2,107,0.0009,False
+Dog Food,Canine Caviar,174,4.046,3,108,0.0009,False
+Dog Food,spot farms,172,4.0756,6,109,0.0008,False
+Dog Food,Holistic Select,168,3.9643,20,110,0.0008,False
+Dog Food,BIXBI,165,3.8364,11,111,0.0008,False
+Dog Food,PetAg,159,4.2264,3,112,0.0008,False
+Dog Food,Nummy Tum Tum,158,4.0316,5,113,0.0008,False
+Dog Food,Stewart,150,3.6267,3,114,0.0007,False
+Dog Food,Primalvore,146,3.9315,1,115,0.0007,False
+Dog Food,NATURE'S LOGIC,139,4.0288,13,116,0.0007,False
+Dog Food,Real Meat,134,4.3209,10,117,0.0007,False
+Dog Food,Diamond Naturals Grain Free,127,4.2913,1,118,0.0006,False
+Dog Food,Dr. Marty,127,3.9449,8,119,0.0006,False
+Dog Food,iHeartDogs,126,4.1984,1,120,0.0006,False
+Dog Food,Blackwood,125,4.136,16,121,0.0006,False
+Dog Food,Pure Vita,119,4.4706,11,122,0.0006,False
+Dog Food,Hill's Ideal Balance,116,4.5172,14,123,0.0006,False
+Dog Food,Karma,115,4.1652,1,124,0.0006,False
+Dog Food,The New Zealand Natural Pet Food Co.,113,3.7434,3,125,0.0006,False
+Dog Food,OPtimeal,109,4.3761,8,126,0.0005,False
+Dog Food,Jiminy's,108,4.3241,3,127,0.0005,False
+Dog Food,Best Breed,106,4.4151,15,128,0.0005,False
+Dog Food,Evolve,103,4.0583,4,129,0.0005,False
+Dog Food,MVP K9 Supplements,103,3.8738,2,130,0.0005,False
+Dog Food,MINDPET-MED,102,3.8137,3,131,0.0005,False
+Dog Food,Dogswell,101,3.8515,20,132,0.0005,False
+Dog Food,Buckley,99,3.9192,6,133,0.0005,False
+Dog Food,Tucker's Raw Frozen,95,4.1684,9,134,0.0005,False
+Dog Food,Whole Paws,95,4.3053,11,135,0.0005,False
+Dog Food,Yumwoof,95,3.6105,2,136,0.0005,False
+Dog Food,Gravy Train,94,4.2766,6,137,0.0005,False
+Dog Food,Inception,94,3.8404,2,138,0.0005,False
+Dog Food,A Better Treat,93,4.2688,1,139,0.0005,False
+Dog Food,Purina Puppy Chow,92,3.5543,6,140,0.0005,False
+Dog Food,Dr. Pol,88,4.4091,9,141,0.0004,False
+Dog Food,Petchup,88,3.2273,7,142,0.0004,False
+Dog Food,Pawstruck,87,4.7931,1,143,0.0004,False
+Dog Food,Farmina Pet Foods,86,4.314,14,144,0.0004,False
+Dog Food,PRO PAC Ultimates,85,4.2118,13,145,0.0004,False
+Dog Food,Addiction,84,3.7738,11,146,0.0004,False
+Dog Food,Farmers Market Pet Food,83,3.8795,9,147,0.0004,False
+Dog Food,Alitamei,78,3.5641,1,148,0.0004,False
+Dog Food,Healthy Breeds,78,4.641,2,149,0.0004,False
+Dog Food,SPORT DOG FOOD,78,4.1795,7,150,0.0004,False
+Dog Food,SquarePet,78,4.0385,9,151,0.0004,False
+Dog Food,Tuffy'S Pet Food,78,3.6667,7,152,0.0004,False
+Dog Food,Against The Grain Pet Food,77,3.6234,1,153,0.0004,False
+Dog Food,Crafted by Humans Loved by Dogs,77,4.4416,5,154,0.0004,False
+Dog Food,Eagle Pack,74,3.5946,6,155,0.0004,False
+Dog Food,Lotus,74,4.473,19,156,0.0004,False
+Dog Food,Primal,70,4.4714,10,157,0.0003,False
+Dog Food,Supreme Source,70,4.5857,2,158,0.0003,False
+Dog Food,Crumps' Naturals,69,3.6087,1,159,0.0003,False
+Dog Food,Sportmix Wholesomes,69,4.3623,7,160,0.0003,False
+Dog Food,Earthborn Holistic Venture,68,3.8235,4,161,0.0003,False
+Dog Food,Hungry Bark,68,4.3088,10,162,0.0003,False
+Dog Food,Artist Unknown,67,3.7015,12,163,0.0003,False
+Dog Food,Nutri Bites,67,4.7612,1,164,0.0003,False
+Dog Food,Pure Balance,67,4.2537,12,165,0.0003,False
+Dog Food,Furvor,65,4.1846,1,166,0.0003,False
+Dog Food,BEAUMONT BASICS,62,3.7581,1,167,0.0003,False
+Dog Food,Doc's Choice,56,4.5893,8,168,0.0003,False
+Dog Food,Generic,56,3.9107,16,169,0.0003,False
+Dog Food,Grandma Mae's Country Naturals,56,4.3214,6,170,0.0003,False
+Dog Food,Manna Pro,55,4.0727,2,171,0.0003,False
+Dog Food,Natural Farm,54,3.6481,1,172,0.0003,False
+Dog Food,DOCTOR JEFF,52,3.4808,1,173,0.0003,False
+Dog Food,Dr. Tim's,51,4.3725,7,174,0.0003,False
+Dog Food,Puppy Chow,51,2.0784,3,175,0.0003,False
+Dog Food,Black Gold,50,4.1,3,176,0.0002,False
+Dog Food,Freely,49,3.7755,9,177,0.0002,False
+Dog Food,Petcurean,48,4.4167,20,178,0.0002,False
+Dog Food,Ol' Roy,46,4.413,9,179,0.0002,False
+Dog Food,Marshall Pet Products,44,4.5682,1,180,0.0002,False
+Dog Food,Alpha Paw,43,4.0465,4,181,0.0002,False
+Dog Food,GO! SOLUTIONS,43,4.093,8,182,0.0002,False
+Dog Food,Mann Filter,43,3.9767,1,183,0.0002,False
+Dog Food,DiatomaceousEarth,42,4.4762,1,184,0.0002,False
+Dog Food,Heed Foods,42,4.7381,5,185,0.0002,False
+Dog Food,SPORTMiX,42,4.0476,6,186,0.0002,False
+Dog Food,Miracle Vet,41,3.8293,2,187,0.0002,False
+Dog Food,Purina Dog Chow,41,4.2195,5,188,0.0002,False
+Dog Food,"Beaverdam Pet Food, Inc.",40,4.775,4,189,0.0002,False
+Dog Food,SIMPLY NOURISH,40,2.575,8,190,0.0002,False
+Dog Food,TRIKOS,39,4.8974,7,191,0.0002,False
+Dog Food,Exotic Nutrition,38,4.4474,1,192,0.0002,False
+Dog Food,Meat Mates,38,4.5,7,193,0.0002,False
+Dog Food,Mighty Paw,38,4.6842,1,194,0.0002,False
+Dog Food,Tripett,38,4.0526,7,195,0.0002,False
+Dog Food,American Natural Premium,37,4.4054,12,196,0.0002,False
+Dog Food,Nutro Dry Dog Food,36,3.8333,2,197,0.0002,False
+Dog Food,Bravo!,35,4.2,10,198,0.0002,False
+Dog Food,Mighty Dog,35,4.2286,6,199,0.0002,False
+Dog Food,Now Fresh,35,4.9143,7,200,0.0002,False
+Dog Food,WholeHearted,35,4.3714,13,201,0.0002,False
+Dog Food,Holistic Select Natural Pet Food,34,4.3824,4,202,0.0002,False
+Dog Food,Power Paw,34,4.3235,3,203,0.0002,False
+Dog Food,TOP SHELF DOG,33,3.9697,1,204,0.0002,False
+Dog Food,BROTHERS DOG FOOD ULTRA PREMIUM DOG FOOD,32,4.3438,1,205,0.0002,False
+Dog Food,Flavored Sprays,32,3.0625,8,206,0.0002,False
+Dog Food,Blackwood Pet Food,31,3.6452,5,207,0.0002,False
+Dog Food,by             Hill's Science Diet,31,4.1935,1,208,0.0002,False
+Dog Food,Gracie's Doggie Delights,30,4.9333,2,209,0.0001,False
+Dog Food,Shepherd Boy Farms,30,5.0,1,210,0.0001,False
+Dog Food,Puppy Cake,29,4.4483,1,211,0.0001,False
+Dog Food,Tractor Supply Company,29,4.1379,3,212,0.0001,False
+Dog Food,Authority,28,3.0,5,213,0.0001,False
+Dog Food,Unknown,28,4.1429,10,214,0.0001,False
+Dog Food,With a Purpose,28,4.3929,6,215,0.0001,False
+Dog Food,FirstMate,27,4.1111,11,216,0.0001,False
+Dog Food,GRIZZLY SALMON OIL OMEGA 3 FATTY ACIDS ALL-NATURAL,27,4.6296,3,217,0.0001,False
+Dog Food,Tonisity,27,3.1852,2,218,0.0001,False
+Dog Food,4health,26,3.9231,3,219,0.0001,False
+Dog Food,HOLI,26,3.8846,2,220,0.0001,False
+Dog Food,Adirondack Pet Food,25,4.0,4,221,0.0001,False
+Dog Food,Little Giant,25,4.44,1,222,0.0001,False
+Dog Food,CEDAR CRATE MARKET,24,4.1667,2,223,0.0001,False
+Dog Food,HORIZON PET NUTRITION,24,4.0,7,224,0.0001,False
+Dog Food,KONG,24,3.2917,1,225,0.0001,False
+Dog Food,Lively Tails,24,4.7917,1,226,0.0001,False
+Dog Food,Muenster,24,4.5833,6,227,0.0001,False
+Dog Food,Simple Food Project,24,4.625,1,228,0.0001,False
+Dog Food,TopIt!,24,3.5,1,229,0.0001,False
+Dog Food,Tuffy's,24,3.5,2,230,0.0001,False
+Dog Food,Exclusive,23,4.4783,5,231,0.0001,False
+Dog Food,Infinia,23,4.6957,7,232,0.0001,False
+Dog Food,Rawz,23,4.6957,10,233,0.0001,False
+Dog Food,Ready Set Gourmet,23,3.913,2,234,0.0001,False
+Dog Food,Diamond Natural,22,4.5,3,235,0.0001,False
+Dog Food,Emma's Choice,22,4.5455,3,236,0.0001,False
+Dog Food,Green Seal Products,22,2.9545,3,237,0.0001,False
+Dog Food,Higgins,22,4.0,2,238,0.0001,False
+Dog Food,Native,22,4.7273,5,239,0.0001,False
+Dog Food,NutriSource Adult Chicken & Rice Small Bites Dog Food 5lb,22,4.8182,1,240,0.0001,False
+Dog Food,RAISED RIGHT RR,22,4.4545,14,241,0.0001,False
+Dog Food,Tuffys Pet Foods Inc,22,4.5909,2,242,0.0001,False
+Dog Food,Ageless Paws,21,4.1429,3,243,0.0001,False
+Dog Food,Billy + Margot,21,2.6667,10,244,0.0001,False
+Dog Food,Muenster Milling Co.,21,4.2857,6,245,0.0001,False
+Dog Food,Now!,21,4.1429,7,246,0.0001,False
+Dog Food,3 WAY WIN,20,1.65,10,247,0.0001,False
+Dog Food,Against The Grain,20,2.5,5,248,0.0001,False
+Dog Food,Essence,20,4.45,8,249,0.0001,False
+Dog Food,Fresh Is Best,20,4.55,3,250,0.0001,False
+Dog Food,Ketogenic Pet Foods,20,4.1,1,251,0.0001,False
+Dog Food,OrgaNOMics,20,4.2,1,252,0.0001,False
+Dog Food,PetGuard,20,4.15,6,253,0.0001,False
+Dog Food,Walk About Pet,20,3.85,2,254,0.0001,False
+Dog Food,Alpha Dog Series,19,4.5263,5,255,0.0001,False
+Dog Food,Blue Divine Delights,19,1.8421,2,256,0.0001,False
+Dog Food,FARMER QUEEN,19,3.3684,4,257,0.0001,False
+Dog Food,Sunseed,19,4.9474,1,258,0.0001,False
+Dog Food,Team Dog,19,3.4211,2,259,0.0001,False
+Dog Food,Verus,19,4.4737,12,260,0.0001,False
+Dog Food,Witte Molen,19,4.4737,1,261,0.0001,False
+Dog Food,Applaws,18,3.5,8,262,0.0001,False
+Dog Food,Costco,18,4.4444,2,263,0.0001,False
+Dog Food,EnerCal,18,4.3333,1,264,0.0001,False
+Dog Food,HOUND & GATOS,18,4.2778,6,265,0.0001,False
+Dog Food,Nature's Variety,18,4.4444,11,266,0.0001,False
+Dog Food,Side by Side,18,3.7222,11,267,0.0001,False
+Dog Food,almo nature,18,3.5556,2,268,0.0001,False
+Dog Food,ARTEMIS,17,4.7059,6,269,0.0001,False
+Dog Food,Rudy Greens Doggy Cuisine,17,4.7647,3,270,0.0001,False
+Dog Food,Stella Chewy,17,3.8824,2,271,0.0001,False
+Dog Food,WILD FRONTIER,17,4.8235,5,272,0.0001,False
+Dog Food,FIDELIS,16,4.5625,2,273,0.0001,False
+Dog Food,Gorilla Max,16,4.4375,1,274,0.0001,False
+Dog Food,Pet D,16,3.5,1,275,0.0001,False
+Dog Food,TRMC,16,3.9375,5,276,0.0001,False
+Dog Food,CosmoLiving by Cosmopolitan,15,4.0,7,277,0.0001,False
+Dog Food,EARTH ANIMAL,15,3.8,1,278,0.0001,False
+Dog Food,Earthblend Super Premium Natural Dog Food,15,3.9333,1,279,0.0001,False
+Dog Food,Evanger's Dog & Cat Food,15,2.8667,2,280,0.0001,False
+Dog Food,Kirklans Signature,15,4.2,1,281,0.0001,False
+Dog Food,MerlinsMart,15,2.5333,7,282,0.0001,False
+Dog Food,Nylabone,15,3.9333,2,283,0.0001,False
+Dog Food,Pupford,15,4.8667,1,284,0.0001,False
+Dog Food,Shop Save U More,15,3.8667,1,285,0.0001,False
+Dog Food,Wholesomes,15,4.0,2,286,0.0001,False
+Dog Food,Wilderdog,15,4.8,1,287,0.0001,False
+Dog Food,Younber,15,4.0667,1,288,0.0001,False
+Dog Food,Benevo,14,3.6429,2,289,0.0001,False
+Dog Food,Blue Seal,14,4.6429,9,290,0.0001,False
+Dog Food,Healthy Dogma,14,4.8571,3,291,0.0001,False
+Dog Food,Maev,14,4.3571,3,292,0.0001,False
+Dog Food,Purina Waggin' Train,14,4.6429,7,293,0.0001,False
+Dog Food,SBK'S,14,4.0,1,294,0.0001,False
+Dog Food,Smart Cookie,14,4.4286,1,295,0.0001,False
+Dog Food,Whole Life Pet Products,14,4.7857,4,296,0.0001,False
+Dog Food,Amazon Renewed,13,3.1538,1,297,0.0001,False
+Dog Food,Bully Performance Audio,13,3.6923,1,298,0.0001,False
+Dog Food,CountryPet Naturals,13,3.6923,2,299,0.0001,False
+Dog Food,GREATER WILD,13,3.3077,2,300,0.0001,False
+Dog Food,Know Better Pet Food,13,4.3077,2,301,0.0001,False
+Dog Food,Moist & Meaty,13,3.7692,4,302,0.0001,False
+Dog Food,Purina Veterinary Diets,13,4.4615,3,303,0.0001,False
+Dog Food,Sera,13,3.5385,8,304,0.0001,False
+Dog Food,Tractor Supply,13,3.4615,1,305,0.0001,False
+Dog Food,Xdog,13,4.6154,1,306,0.0001,False
+Dog Food,Addiction Pet Foods,12,3.6667,4,307,0.0001,False
+Dog Food,Caru,12,2.4167,3,308,0.0001,False
+Dog Food,Cutiful,12,5.0,1,309,0.0001,False
+Dog Food,Drs. Foster & Smith,12,2.4167,2,310,0.0001,False
+Dog Food,Flourish,12,4.9167,2,311,0.0001,False
+Dog Food,Horizon Models,12,4.0,3,312,0.0001,False
+Dog Food,K. Signature,12,4.9167,3,313,0.0001,False
+Dog Food,PRAIRIE,12,4.75,7,314,0.0001,False
+Dog Food,Wellness CORE,12,4.3333,2,315,0.0001,False
+Dog Food,Wolf Spring,12,3.9167,1,316,0.0001,False
+Dog Food,Abnaok,11,3.5455,1,317,0.0001,False
+Dog Food,Boss Dog,11,4.5455,2,318,0.0001,False
+Dog Food,Evolution Diet,11,4.6364,5,319,0.0001,False
+Dog Food,LILYS KITCHEN,11,3.9091,7,320,0.0001,False
+Dog Food,PRIMAL PET,11,5.0,2,321,0.0001,False
+Dog Food,Wishbone,11,4.4545,2,322,0.0001,False
+Dog Food,COSMIC CHEWERS,10,3.8,1,323,0.0,False
+Dog Food,Dr. Mercola,10,5.0,1,324,0.0,False
+Dog Food,Gather,10,5.0,1,325,0.0,False
+Dog Food,Gimborne,10,4.4,1,326,0.0,False
+Dog Food,HEART TO TAIL,10,3.9,2,327,0.0,False
+Dog Food,Maximum Bully,10,3.9,2,328,0.0,False
+Dog Food,PURELUXE,10,4.6,1,329,0.0,False
+Dog Food,Pinnacle,10,4.7,6,330,0.0,False
+Dog Food,Sharp's Little Pig Town,10,4.4,1,331,0.0,False
+Dog Food,Shinemade,10,3.9,1,332,0.0,False
+Dog Food,Sweet Choice,10,4.6,1,333,0.0,False
+Dog Food,Three Dog Bakery,10,4.6,2,334,0.0,False
+Dog Food,Triumph,10,4.5,9,335,0.0,False
+Dog Food,Amoretti,9,4.5556,2,336,0.0,False
+Dog Food,Aulett Home,9,3.5556,1,337,0.0,False
+Dog Food,Bench & Field Holistic Natural,9,4.7778,1,338,0.0,False
+Dog Food,Blue,9,3.7778,3,339,0.0,False
+Dog Food,Boo Boo's Best,9,5.0,2,340,0.0,False
+Dog Food,By Nature Pet Foods,9,5.0,2,341,0.0,False
+Dog Food,Cloud Star,9,4.8889,2,342,0.0,False
+Dog Food,Dipsy Dog,9,4.4444,1,343,0.0,False
+Dog Food,Farmhouse Naturals,9,3.4444,2,344,0.0,False
+Dog Food,Kal Kan,9,4.1111,1,345,0.0,False
+Dog Food,L.O.L. Surprise!,9,4.5556,1,346,0.0,False
+Dog Food,Nature Zone,9,3.2222,1,347,0.0,False
+Dog Food,Nature's Advantage,9,4.6667,1,348,0.0,False
+Dog Food,Pet Factory,9,4.4444,1,349,0.0,False
+Dog Food,Petyoung,9,3.0,1,350,0.0,False
+Dog Food,Bone Dry,8,5.0,1,351,0.0,False
+Dog Food,Cesar Bundle,8,3.625,1,352,0.0,False
+Dog Food,Country Vet Naturals,8,4.5,3,353,0.0,False
+Dog Food,FVLFIL,8,4.5,2,354,0.0,False
+Dog Food,LIVELONG HEALTHY & STRONG,8,3.5,6,355,0.0,False
+Dog Food,Member's Mark,8,5.0,3,356,0.0,False
+Dog Food,Merrick Pet,8,4.0,2,357,0.0,False
+Dog Food,Precise,8,3.375,5,358,0.0,False
+Dog Food,Pure Vita Grain Free Turkey & Sweet Potato Small Bites Dog Food 5lb,8,4.625,1,359,0.0,False
+Dog Food,Regal Pet Foods,8,4.875,2,360,0.0,False
+Dog Food,Run Two Three,8,3.5,2,361,0.0,False
+Dog Food,"Simply Nourish, Especiales Cosas",8,4.25,1,362,0.0,False
+Dog Food,Yummy Can Bacon,8,3.0,1,363,0.0,False
+Dog Food,Brightwell Aquatics,7,4.1429,2,364,0.0,False
+Dog Food,Essence Pet Foods,7,4.0,4,365,0.0,False
+Dog Food,FirstMate Pet Foods,7,4.8571,3,366,0.0,False
+Dog Food,Fruitables,7,3.5714,3,367,0.0,False
+Dog Food,Klnta,7,5.0,1,368,0.0,False
+Dog Food,Nestle Purina Petcare,7,3.0,1,369,0.0,False
+Dog Food,Onlinesupplies.Pet,7,4.0,1,370,0.0,False
+Dog Food,"P.S. For Dogs, With Love",7,3.8571,1,371,0.0,False
+Dog Food,Pawant,7,4.5714,1,372,0.0,False
+Dog Food,Petlix,7,5.0,1,373,0.0,False
+Dog Food,PureVita Grain Free Salmon and Pea Food for Dogs 5lb,7,4.4286,1,374,0.0,False
+Dog Food,SNAPPY,7,3.8571,1,375,0.0,False
+Dog Food,Ultimates,7,3.8571,2,376,0.0,False
+Dog Food,Vitakraft,7,5.0,1,377,0.0,False
+Dog Food,XFOX,7,4.8571,1,378,0.0,False
+Dog Food,ZIWIPEAK,7,2.4286,4,379,0.0,False
+Dog Food,Brutus Bone Broths,6,4.5,1,380,0.0,False
+Dog Food,DOCLOGE,6,5.0,1,381,0.0,False
+Dog Food,Hamkaw,6,2.3333,1,382,0.0,False
+Dog Food,JanYoo,6,4.6667,1,383,0.0,False
+Dog Food,PetKind,6,4.3333,6,384,0.0,False
+Dog Food,Trader Joe's,6,5.0,1,385,0.0,False
+Dog Food,Under the Weather,6,4.8333,3,386,0.0,False
+Dog Food,VitaLife,6,5.0,2,387,0.0,False
+Dog Food,Wild Frontier Wet Dog,6,3.6667,1,388,0.0,False
+Dog Food,XGATML,6,5.0,2,389,0.0,False
+Dog Food,Core,5,4.2,1,390,0.0,False
+Dog Food,Dentalife,5,3.8,2,391,0.0,False
+Dog Food,Diggin' Your Dog,5,5.0,1,392,0.0,False
+Dog Food,Ems,5,3.2,4,393,0.0,False
+Dog Food,Full Life For Pets,5,3.8,1,394,0.0,False
+Dog Food,Hilton Herbs,5,3.8,4,395,0.0,False
+Dog Food,Huntaway,5,5.0,2,396,0.0,False
+Dog Food,JBUBN,5,4.2,1,397,0.0,False
+Dog Food,KetchPup,5,3.4,1,398,0.0,False
+Dog Food,N-Bone,5,3.2,1,399,0.0,False
+Dog Food,Nutrience,5,3.4,4,400,0.0,False
+Dog Food,PET-EVER,5,4.8,1,401,0.0,False
+Dog Food,Portland Pet Food Company,5,5.0,2,402,0.0,False
+Dog Food,Pure,5,5.0,2,403,0.0,False
+Dog Food,Remy’s Kitchen,5,4.2,1,404,0.0,False
+Dog Food,Sheba,5,4.4,1,405,0.0,False
+Dog Food,Tender And True Pet Food,5,3.6,3,406,0.0,False
+Dog Food,Wet Noses,5,2.8,2,407,0.0,False
+Dog Food,BLUEBIRD PROVISIONS,4,4.25,1,408,0.0,False
+Dog Food,Bocce's Bakery,4,5.0,2,409,0.0,False
+Dog Food,Breed Science,4,5.0,2,410,0.0,False
+Dog Food,Bundle x Joy,4,5.0,1,411,0.0,False
+Dog Food,CHDENUO,4,4.75,1,412,0.0,False
+Dog Food,Chasing Our Tails,4,5.0,1,413,0.0,False
+Dog Food,Dapper Dog Cuisine,4,3.5,2,414,0.0,False
+Dog Food,FRONT OF THE PACK,4,3.25,1,415,0.0,False
+Dog Food,Get Joy,4,4.0,1,416,0.0,False
+Dog Food,Good'n'Fun,4,3.0,2,417,0.0,False
+Dog Food,Grandma Mae's,4,4.75,4,418,0.0,False
+Dog Food,InukShuk Professional Dog Food,4,5.0,1,419,0.0,False
+Dog Food,Jack's Premium,4,3.25,1,420,0.0,False
+Dog Food,KINETIC PERFORMANCE DOG FOOD,4,4.25,1,421,0.0,False
+Dog Food,Kiwi Kitchens,4,5.0,4,422,0.0,False
+Dog Food,Madison Park Foods,4,5.0,1,423,0.0,False
+Dog Food,Mavvel,4,5.0,1,424,0.0,False
+Dog Food,NUTRISCA,4,4.0,2,425,0.0,False
+Dog Food,Nature's Select Premium Pet Products,4,5.0,3,426,0.0,False
+Dog Food,Natures Gourmet,4,3.25,1,427,0.0,False
+Dog Food,Northfin,4,3.0,1,428,0.0,False
+Dog Food,Ol' Roy STOPWOOFER,4,4.5,1,429,0.0,False
+Dog Food,Party Animal,4,5.0,3,430,0.0,False
+Dog Food,Pet Resolve,4,5.0,1,431,0.0,False
+Dog Food,Pets Global,4,5.0,1,432,0.0,False
+Dog Food,Petshine,4,3.25,2,433,0.0,False
+Dog Food,Power Animal,4,2.0,1,434,0.0,False
+Dog Food,Shrimp King,4,4.25,1,435,0.0,False
+Dog Food,Variety,4,4.25,1,436,0.0,False
+Dog Food,Wishbone Pet Foods,4,5.0,1,437,0.0,False
+Dog Food,by Gravy Train,4,4.0,1,438,0.0,False
+Dog Food,Abound,3,4.3333,1,439,0.0,False
+Dog Food,AniMed,3,4.3333,1,440,0.0,False
+Dog Food,Brutus,3,4.0,2,441,0.0,False
+Dog Food,Cobalt Aquatics,3,1.0,1,442,0.0,False
+Dog Food,Dr. Tim's Pet Food Co,3,5.0,1,443,0.0,False
+Dog Food,Europe Standard,3,5.0,1,444,0.0,False
+Dog Food,Healthier Paws,3,1.3333,2,445,0.0,False
+Dog Food,Herders Choice,3,4.6667,1,446,0.0,False
+Dog Food,Holistic Blend,3,1.0,1,447,0.0,False
+Dog Food,ILC Buy,3,3.6667,1,448,0.0,False
+Dog Food,Kala Corp,3,2.3333,1,449,0.0,False
+Dog Food,Lovely Annie,3,2.3333,3,450,0.0,False
+Dog Food,Lumino Home,3,4.6667,1,451,0.0,False
+Dog Food,MOLANU,3,5.0,1,452,0.0,False
+Dog Food,Mann Lake,3,2.3333,1,453,0.0,False
+Dog Food,Maximus,3,5.0,1,454,0.0,False
+Dog Food,Monument,3,2.6667,1,455,0.0,False
+Dog Food,NSKER,3,5.0,1,456,0.0,False
+Dog Food,Natural Planet,3,4.3333,1,457,0.0,False
+Dog Food,Nulo Freestyle,3,2.3333,1,458,0.0,False
+Dog Food,Petmate,3,4.3333,1,459,0.0,False
+Dog Food,Pets Choice,3,3.0,2,460,0.0,False
+Dog Food,Purina Pro Plan Bundle,3,2.3333,1,461,0.0,False
+Dog Food,STELLA AND CHEWY,3,4.6667,1,462,0.0,False
+Dog Food,Science Diet,3,4.6667,1,463,0.0,False
+Dog Food,Smack,3,3.3333,2,464,0.0,False
+Dog Food,SparkleDog,3,3.3333,1,465,0.0,False
+Dog Food,The Natural Bowl,3,4.0,2,466,0.0,False
+Dog Food,Tuffys Pet Foods,3,2.6667,2,467,0.0,False
+Dog Food,Vetdiet,3,5.0,3,468,0.0,False
+Dog Food,Waggin' Train,3,3.6667,1,469,0.0,False
+Dog Food,ZuPreem,3,3.0,2,470,0.0,False
+Dog Food,darbrrd,3,5.0,1,471,0.0,False
+Dog Food,4star,2,3.0,1,472,0.0,False
+Dog Food,Adirondack,2,2.5,1,473,0.0,False
+Dog Food,Apollo & Luna,2,5.0,1,474,0.0,False
+Dog Food,AttaBoy,2,3.5,2,475,0.0,False
+Dog Food,Aurora Pet,2,4.5,1,476,0.0,False
+Dog Food,Azmira,2,5.0,1,477,0.0,False
+Dog Food,Azoo,2,4.5,2,478,0.0,False
+Dog Food,Bbeegod,2,5.0,1,479,0.0,False
+Dog Food,Big Red Pet Food,2,3.5,1,480,0.0,False
+Dog Food,Bubbletastic,2,4.0,1,481,0.0,False
+Dog Food,CNP,2,5.0,1,482,0.0,False
+Dog Food,CPN (Canine Performance Nutrition),2,5.0,1,483,0.0,False
+Dog Food,Canine Performance Nutrition,2,5.0,1,484,0.0,False
+Dog Food,Catered Bowl,2,5.0,2,485,0.0,False
+Dog Food,Country Pet,2,5.0,1,486,0.0,False
+Dog Food,DOG for DOG,2,3.0,1,487,0.0,False
+Dog Food,ER Emergency Ration,2,2.0,1,488,0.0,False
+Dog Food,Elevate,2,3.0,2,489,0.0,False
+Dog Food,Friskies,2,3.0,2,490,0.0,False
+Dog Food,Furesh,2,5.0,2,491,0.0,False
+Dog Food,GO!,2,4.5,2,492,0.0,False
+Dog Food,Gfujuyouge,2,5.0,1,493,0.0,False
+Dog Food,Good Lovin',2,4.0,1,494,0.0,False
+Dog Food,Hi-Standard,2,3.0,2,495,0.0,False
+Dog Food,Holistic Hound,2,5.0,1,496,0.0,False
+Dog Food,Joy Dog Food,2,4.5,2,497,0.0,False
+Dog Food,KENT,2,5.0,1,498,0.0,False
+Dog Food,Kal Kan Complete Adult Dog Food 52 lb. Bag (1),2,3.0,1,499,0.0,False
+Dog Food,Leerburg,2,5.0,1,500,0.0,False
+Dog Food,Luxor,2,5.0,1,501,0.0,False
+Dog Food,MIGHTY,2,1.0,1,502,0.0,False
+Dog Food,MISTER BEN'S,2,2.5,1,503,0.0,False
+Dog Food,Mars Pet Care,2,3.0,2,504,0.0,False
+Dog Food,Mayday,2,4.0,1,505,0.0,False
+Dog Food,Merrick Pets MainWare,2,5.0,1,506,0.0,False
+Dog Food,My Healthy Pet,2,4.0,1,507,0.0,False
+Dog Food,Natural Planet Organics Rabbit & Salmon Entree Dry Dog Food 25 lb,2,5.0,1,508,0.0,False
+Dog Food,Nestle Petcare,2,1.0,2,509,0.0,False
+Dog Food,OKThings,2,3.0,1,510,0.0,False
+Dog Food,PMI Nutrition,2,4.5,1,511,0.0,False
+Dog Food,Pattersons,2,5.0,1,512,0.0,False
+Dog Food,Perfectus Pet Food,2,5.0,1,513,0.0,False
+Dog Food,Pet Supply,2,5.0,2,514,0.0,False
+Dog Food,Pets Choice Naturals,2,2.5,2,515,0.0,False
+Dog Food,Pets Primal,2,3.0,1,516,0.0,False
+Dog Food,Poochie Butter,2,5.0,1,517,0.0,False
+Dog Food,Precise Pet,2,5.0,1,518,0.0,False
+Dog Food,Pro Pac,2,5.0,1,519,0.0,False
+Dog Food,Purina Bella Bundle,2,2.0,1,520,0.0,False
+Dog Food,Raw Bistro,2,5.0,2,521,0.0,False
+Dog Food,SPRING NATURALS,2,5.0,2,522,0.0,False
+Dog Food,SnapWag,2,4.0,1,523,0.0,False
+Dog Food,Special Dog,2,3.0,1,524,0.0,False
+Dog Food,Tender & True Pet Nutrition,2,4.5,1,525,0.0,False
+Dog Food,Timber Wolf,2,5.0,2,526,0.0,False
+Dog Food,Tropical Carnival,2,5.0,1,527,0.0,False
+Dog Food,"Tuffy'S Pet Food 131116 Nutri Large Breed Chicken/Rice Puppy Food, 18-Pound",2,3.0,1,528,0.0,False
+Dog Food,TurboPup by Fetch for Pets,2,4.5,1,529,0.0,False
+Dog Food,United Pet Group - Spectrum,2,5.0,1,530,0.0,False
+Dog Food,Urban Wolf,2,5.0,2,531,0.0,False
+Dog Food,Wellpet LLC (Old Mother Hubbard),2,3.0,2,532,0.0,False
+Dog Food,by Ol' Roy,2,5.0,1,533,0.0,False
+Dog Food,healthybud,2,5.0,1,534,0.0,False
+Dog Food,ANF,1,5.0,1,535,0.0,False
+Dog Food,AOLDHYY,1,5.0,1,536,0.0,False
+Dog Food,Adeptus Nutrition,1,5.0,1,537,0.0,False
+Dog Food,Agatige,1,4.0,1,538,0.0,False
+Dog Food,Allprovide,1,1.0,1,539,0.0,False
+Dog Food,American Distribution,1,5.0,1,540,0.0,False
+Dog Food,American Distribution & Mfg Co,1,1.0,1,541,0.0,False
+Dog Food,Apollo Peak,1,3.0,1,542,0.0,False
+Dog Food,Aquarium Life Support Systems,1,4.0,1,543,0.0,False
+Dog Food,BEYOND MEAT,1,5.0,1,544,0.0,False
+Dog Food,BOTARO,1,5.0,1,545,0.0,False
+Dog Food,Bama Pet,1,5.0,1,546,0.0,False
+Dog Food,Beggar Dog,1,5.0,1,547,0.0,False
+Dog Food,Blackout365,1,1.0,1,548,0.0,False
+Dog Food,Brothers Complete,1,5.0,1,549,0.0,False
+Dog Food,"Brothers Complete Dog Food, Llc.",1,1.0,1,550,0.0,False
+Dog Food,Bubba Rose Biscuit Company,1,4.0,1,551,0.0,False
+Dog Food,CABLE4U,1,5.0,1,552,0.0,False
+Dog Food,Canine Naturals,1,5.0,1,553,0.0,False
+Dog Food,Champion Puppy Training System Train Through Play,1,5.0,1,554,0.0,False
+Dog Food,Chicken Soup,1,1.0,1,555,0.0,False
+Dog Food,Chicken Soup for the Soul Pet Food,1,1.0,1,556,0.0,False
+Dog Food,Chippin,1,5.0,1,557,0.0,False
+Dog Food,Clean Bowl Club NYC,1,5.0,1,558,0.0,False
+Dog Food,Collections Etc,1,5.0,1,559,0.0,False
+Dog Food,Creaides,1,4.0,1,560,0.0,False
+Dog Food,Darford,1,5.0,1,561,0.0,False
+Dog Food,Dave's Pet Foods,1,5.0,1,562,0.0,False
+Dog Food,Divine Delights,1,1.0,1,563,0.0,False
+Dog Food,EBPP,1,4.0,1,564,0.0,False
+Dog Food,ETTA SAYS!,1,5.0,1,565,0.0,False
+Dog Food,Farrinne,1,5.0,1,566,0.0,False
+Dog Food,Fromm Family Pet Foods,1,3.0,1,567,0.0,False
+Dog Food,Front Row,1,5.0,1,568,0.0,False
+Dog Food,Future Essentials,1,4.0,1,569,0.0,False
+Dog Food,Go Natural,1,5.0,1,570,0.0,False
+Dog Food,Great Lakes Gelatin,1,1.0,1,571,0.0,False
+Dog Food,HOME FRESH,1,5.0,1,572,0.0,False
+Dog Food,HOUND & GATOS PET FOOD,1,5.0,1,573,0.0,False
+Dog Food,Harrington's,1,1.0,1,574,0.0,False
+Dog Food,Healthy Spot,1,5.0,1,575,0.0,False
+Dog Food,Herz,1,5.0,1,576,0.0,False
+Dog Food,Hi-Tek Naturals,1,5.0,1,577,0.0,False
+Dog Food,Hound & Gatos Dog 98% Rabbit 12-13Z,1,3.0,1,578,0.0,False
+Dog Food,INABA,1,5.0,1,579,0.0,False
+Dog Food,JFS,1,5.0,1,580,0.0,False
+Dog Food,KOHA,1,5.0,1,581,0.0,False
+Dog Food,Kasiks,1,5.0,1,582,0.0,False
+Dog Food,Komodo,1,5.0,1,583,0.0,False
+Dog Food,Land O Lakes,1,5.0,1,584,0.0,False
+Dog Food,Lucky Dog,1,5.0,1,585,0.0,False
+Dog Food,Lucky Dog Cuisine,1,5.0,1,586,0.0,False
+Dog Food,Merrick Backcountry Stew,1,1.0,1,587,0.0,False
+Dog Food,Merrick Pets,1,1.0,1,588,0.0,False
+Dog Food,Milk,1,5.0,1,589,0.0,False
+Dog Food,Natural Planet Organics,1,5.0,1,590,0.0,False
+Dog Food,Natural Planet Organics Duck & WhiteFish Entree Dry Dog Food 25 lb,1,5.0,1,591,0.0,False
+Dog Food,Natural Planet Organics Rabbit & Salmon Entree Dry Dog Food 15 lb,1,5.0,1,592,0.0,False
+Dog Food,Nature's Select,1,5.0,1,593,0.0,False
+Dog Food,Natures Menu,1,5.0,1,594,0.0,False
+Dog Food,ONMOG,1,5.0,1,595,0.0,False
+Dog Food,Oasis Supply,1,5.0,1,596,0.0,False
+Dog Food,Pawfect Foods,1,5.0,1,597,0.0,False
+Dog Food,"Pet Center, Inc.",1,2.0,1,598,0.0,False
+Dog Food,Petlewa,1,5.0,1,599,0.0,False
+Dog Food,Pets First,1,5.0,1,600,0.0,False
+Dog Food,Pinnacle Pet,1,2.0,1,601,0.0,False
+Dog Food,Primal/Uk9,1,5.0,1,602,0.0,False
+Dog Food,Pure Being,1,5.0,1,603,0.0,False
+Dog Food,PureVita Grain Free Kangaroo & Green Lentils Dog Food 5 lb,1,2.0,1,604,0.0,False
+Dog Food,PureVita Grain Free Pork & Pea Dog Food 5 lb,1,5.0,1,605,0.0,False
+Dog Food,Roam,1,5.0,1,606,0.0,False
+Dog Food,SPRUCE CAMP PROVISIONS,1,5.0,1,607,0.0,False
+Dog Food,SUNSHINE MILL,1,5.0,1,608,0.0,False
+Dog Food,Sawmill Creek Smokehouse,1,5.0,1,609,0.0,False
+Dog Food,Scout & Zoe's,1,5.0,1,610,0.0,False
+Dog Food,Sunshine Mills,1,5.0,1,611,0.0,False
+Dog Food,Swanson,1,1.0,1,612,0.0,False
+Dog Food,TAILSPRING,1,5.0,1,613,0.0,False
+Dog Food,TANGDIAABBCC,1,5.0,1,614,0.0,False
+Dog Food,THE GIFT FOR LIFE,1,5.0,1,615,0.0,False
+Dog Food,THE LAZY DOG COMPANY,1,5.0,1,616,0.0,False
+Dog Food,TOOBOSS,1,5.0,1,617,0.0,False
+Dog Food,The Good The Bad & The Queen   Format: Vinyl,1,5.0,1,618,0.0,False
+Dog Food,Thefeederfarm,1,5.0,1,619,0.0,False
+Dog Food,Tiki Dog,1,5.0,1,620,0.0,False
+Dog Food,Triumph Pet Industries,1,1.0,1,621,0.0,False
+Dog Food,Triumph Pet-sunshine Mill,1,1.0,1,622,0.0,False
+Dog Food,Trufood,1,1.0,1,623,0.0,False
+Dog Food,Un branded,1,5.0,1,624,0.0,False
+Dog Food,VeRus Pet Foods,1,5.0,1,625,0.0,False
+Dog Food,Victor - Mid America Pet Food,1,2.0,1,626,0.0,False
+Dog Food,WM,1,5.0,1,627,0.0,False
+Dog Food,Waggers,1,1.0,1,628,0.0,False
+Dog Food,Well Fed Pets,1,3.0,1,629,0.0,False
+Dog Food,Wild Calling!,1,5.0,1,630,0.0,False
+Dog Food,Woof,1,5.0,1,631,0.0,False
+Dog Food,Zymise,1,5.0,1,632,0.0,False
+Dog Food,iLikePar,1,3.0,1,633,0.0,False
+Dog Food,pawTree,1,5.0,1,634,0.0,False
+Dog Food,通用,1,5.0,1,635,0.0,False
+Flea & Tick,Seresto,14421,3.5126,6,1,0.1424,True
+Flea & Tick,Vet's Best,9276,3.4473,17,2,0.0916,True
+Flea & Tick,Advantage,7493,3.5776,29,3,0.074,True
+Flea & Tick,Hartz,6171,2.9893,63,4,0.061,True
+Flea & Tick,TevraPet,6058,3.1359,12,5,0.0598,True
+Flea & Tick,Capstar,4849,3.4075,9,6,0.0479,True
+Flea & Tick,K9 Advantix,4618,3.3748,6,7,0.0456,True
+Flea & Tick,Amazon Basics,4322,2.6601,4,8,0.0427,True
+Flea & Tick,PetArmor,3910,3.3164,22,9,0.0386,True
+Flea & Tick,Frontline,3796,3.0909,20,10,0.0375,True
+Flea & Tick,Beloved Pets,2452,3.8626,7,11,0.0242,False
+Flea & Tick,ShengKou,2397,4.5252,6,12,0.0237,False
+Flea & Tick,Sentry,2387,3.2861,19,13,0.0236,False
+Flea & Tick,Adams,2227,3.3875,34,14,0.022,False
+Flea & Tick,Wondercide,2178,3.5684,8,15,0.0215,False
+Flea & Tick,YiXiEr,1726,4.8285,1,16,0.017,False
+Flea & Tick,Advantus,1383,3.3586,1,17,0.0137,False
+Flea & Tick,Rolf Club,1285,3.7735,4,18,0.0127,False
+Flea & Tick,Bayer Animal Health,1063,3.9868,28,19,0.0105,False
+Flea & Tick,PROVECTA,1060,3.6415,10,20,0.0105,False
+Flea & Tick,FurFinds,849,3.8693,1,21,0.0084,False
+Flea & Tick,Fipukin,725,4.4538,3,22,0.0072,False
+Flea & Tick,TropiClean,668,3.6347,9,23,0.0066,False
+Flea & Tick,Advecta,663,3.3725,2,24,0.0065,False
+Flea & Tick,Arava - Dead Sea Pet Spa,631,3.4057,1,25,0.0062,False
+Flea & Tick,ADVENTURE PLUS FOR CATS,606,3.9158,4,26,0.006,False
+Flea & Tick,PetHonesty,600,3.175,1,27,0.0059,False
+Flea & Tick,FURALAND,588,4.1395,1,28,0.0058,False
+Flea & Tick,Zodiac,583,3.3842,20,29,0.0058,False
+Flea & Tick,EcoFlea,516,3.0543,1,30,0.0051,False
+Flea & Tick,Grateful Pawz,492,4.2663,1,31,0.0049,False
+Flea & Tick,VECTRA 3D,472,4.0127,15,32,0.0047,False
+Flea & Tick,ZOECON,466,4.279,5,33,0.0046,False
+Flea & Tick,Artullano,457,3.9278,1,34,0.0045,False
+Flea & Tick,Craveit,455,4.1758,3,35,0.0045,False
+Flea & Tick,ShieldTec,414,3.2923,8,36,0.0041,False
+Flea & Tick,ZoGuard,359,3.4039,8,37,0.0035,False
+Flea & Tick,Cheristin,340,3.8441,1,38,0.0034,False
+Flea & Tick,Richard’s Organics,319,3.8777,1,39,0.0032,False
+Flea & Tick,zafelous,315,4.0635,15,40,0.0031,False
+Flea & Tick,flea away,286,3.1469,2,41,0.0028,False
+Flea & Tick,Primova Pet Products,274,3.8066,1,42,0.0027,False
+Flea & Tick,Activyl,263,4.0989,9,43,0.0026,False
+Flea & Tick,Fleabusters,249,3.9237,2,44,0.0025,False
+Flea & Tick,ADVENTURE PLUS FOR DOGS,226,3.8274,7,45,0.0022,False
+Flea & Tick,Black Flag,225,3.1333,2,46,0.0022,False
+Flea & Tick,Cedarcide,216,4.2917,19,47,0.0021,False
+Flea & Tick,VetOne,216,4.0139,3,48,0.0021,False
+Flea & Tick,BugMD,204,3.3627,2,49,0.002,False
+Flea & Tick,SALVO,203,2.4335,2,50,0.002,False
+Flea & Tick,Advanllent,193,3.2642,3,51,0.0019,False
+Flea & Tick,Missona,184,3.5163,4,52,0.0018,False
+Flea & Tick,NextStar,176,2.2159,2,53,0.0017,False
+Flea & Tick,Sergeant's,170,3.2765,11,54,0.0017,False
+Flea & Tick,Enforcer,168,3.75,7,55,0.0017,False
+Flea & Tick,Only Natural Pet,133,3.0827,7,56,0.0013,False
+Flea & Tick,Natural Care,132,2.8333,2,57,0.0013,False
+Flea & Tick,Pet Action,132,4.2121,12,58,0.0013,False
+Flea & Tick,always88,114,4.0439,1,59,0.0011,False
+Flea & Tick,Precor 2000,113,4.5221,1,60,0.0011,False
+Flea & Tick,Farnam,104,3.4808,5,61,0.001,False
+Flea & Tick,Veterinary Formula,103,3.0777,1,62,0.001,False
+Flea & Tick,Direct Protect Plus,98,3.1327,4,63,0.001,False
+Flea & Tick,kin+kind,95,3.4,1,64,0.0009,False
+Flea & Tick,Catego,88,3.9318,2,65,0.0009,False
+Flea & Tick,MONIPGU,87,3.4138,1,66,0.0009,False
+Flea & Tick,Kinpur Pet Care,83,3.2771,1,67,0.0008,False
+Flea & Tick,Happy Jack,82,4.1463,2,68,0.0008,False
+Flea & Tick,YAYA ORGANICS,82,3.7317,1,69,0.0008,False
+Flea & Tick,Texas Pet Company,77,3.4286,1,70,0.0008,False
+Flea & Tick,Nutri-Vet,76,3.0921,8,71,0.0008,False
+Flea & Tick,Sobaken Pets,76,3.5921,1,72,0.0008,False
+Flea & Tick,YUMA'S,76,3.2237,2,73,0.0008,False
+Flea & Tick,Pets vv,74,2.8514,5,74,0.0007,False
+Flea & Tick,Natural Chemistry,72,3.5556,7,75,0.0007,False
+Flea & Tick,ARK NATURALS,69,3.6522,2,76,0.0007,False
+Flea & Tick,HOT SHOT,69,3.6522,1,77,0.0007,False
+Flea & Tick,Youzxde,67,3.6269,4,78,0.0007,False
+Flea & Tick,Promika,66,3.4242,5,79,0.0007,False
+Flea & Tick,MARTIN'S,65,3.1538,3,80,0.0006,False
+Flea & Tick,Jmxu's,64,3.5,6,81,0.0006,False
+Flea & Tick,Bonide,61,4.2131,1,82,0.0006,False
+Flea & Tick,ALZOO,58,2.8276,9,83,0.0006,False
+Flea & Tick,Duuda,51,2.6078,3,84,0.0005,False
+Flea & Tick,Fleebs,49,3.2245,1,85,0.0005,False
+Flea & Tick,Vet Promise,49,4.1429,2,86,0.0005,False
+Flea & Tick,Ceva,46,3.8261,3,87,0.0005,False
+Flea & Tick,Virbac,44,4.3864,6,88,0.0004,False
+Flea & Tick,STOPWOOFER,43,4.6512,1,89,0.0004,False
+Flea & Tick,Bayer,42,3.9286,11,90,0.0004,False
+Flea & Tick,Pet Parade,42,1.8571,1,91,0.0004,False
+Flea & Tick,EcoVenger,39,3.3077,1,92,0.0004,False
+Flea & Tick,Ovitrol,39,4.3077,1,93,0.0004,False
+Flea & Tick,Unknown,39,3.5385,3,94,0.0004,False
+Flea & Tick,Berkley,38,3.3421,5,95,0.0004,False
+Flea & Tick,ProSense,38,2.4737,6,96,0.0004,False
+Flea & Tick,AODA,37,4.1622,1,97,0.0004,False
+Flea & Tick,PRN Pharmacal Inc,37,4.1351,3,98,0.0004,False
+Flea & Tick,Parenda,34,2.4412,3,99,0.0003,False
+Flea & Tick,MGK,33,4.0909,2,100,0.0003,False
+Flea & Tick,Nature-Cide,33,3.5455,1,101,0.0003,False
+Flea & Tick,Bio-groom,32,3.4062,2,102,0.0003,False
+Flea & Tick,Next Generation,31,3.129,1,103,0.0003,False
+Flea & Tick,Para Defense,27,4.037,2,104,0.0003,False
+Flea & Tick,SEALUXE,27,3.1852,1,105,0.0003,False
+Flea & Tick,SUNNYCHEWS,27,3.2222,1,106,0.0003,False
+Flea & Tick,Tick Killer,26,4.7308,1,107,0.0003,False
+Flea & Tick,TriOak,26,4.5385,3,108,0.0003,False
+Flea & Tick,Parastar,25,4.48,3,109,0.0002,False
+Flea & Tick,Cadorabo,24,2.75,1,110,0.0002,False
+Flea & Tick,Para Defense Advanced,24,3.9583,4,111,0.0002,False
+Flea & Tick,NaturVet,23,3.8261,3,112,0.0002,False
+Flea & Tick,Nootie,22,4.3636,1,113,0.0002,False
+Flea & Tick,PetPrevea,22,4.7273,4,114,0.0002,False
+Flea & Tick,Summit...reponsible solutions.,22,2.5455,2,115,0.0002,False
+Flea & Tick,Antonio Ordonez,21,4.5238,1,116,0.0002,False
+Flea & Tick,DEsect Diatomaceous Earth Insecticide,21,2.8095,1,117,0.0002,False
+Flea & Tick,Dr. Mercola,21,3.0,1,118,0.0002,False
+Flea & Tick,Advantix,20,4.1,4,119,0.0002,False
+Flea & Tick,CrossBlock II,20,4.2,1,120,0.0002,False
+Flea & Tick,Raid,20,3.65,2,121,0.0002,False
+Flea & Tick,The Ecology Works,20,3.9,2,122,0.0002,False
+Flea & Tick,Vectra,20,4.2,1,123,0.0002,False
+Flea & Tick,Bio Spot,19,4.0,1,124,0.0002,False
+Flea & Tick,Vet-Kem,19,3.8947,1,125,0.0002,False
+Flea & Tick,BUDOCI,18,2.6667,1,126,0.0002,False
+Flea & Tick,COSYWORLD,18,3.2778,2,127,0.0002,False
+Flea & Tick,LULUMORE,18,3.0,2,128,0.0002,False
+Flea & Tick,Premo Guard,18,4.1111,1,129,0.0002,False
+Flea & Tick,FELIWAY,17,3.4118,1,130,0.0002,False
+Flea & Tick,OUT!,17,3.4706,1,131,0.0002,False
+Flea & Tick,True Tails,17,2.1176,1,132,0.0002,False
+Flea & Tick,Cedar Oil Industries,16,4.3125,2,133,0.0002,False
+Flea & Tick,FALIOPUO,16,1.9375,1,134,0.0002,False
+Flea & Tick,Summit,16,3.5,1,135,0.0002,False
+Flea & Tick,Fido,15,4.6667,1,136,0.0001,False
+Flea & Tick,KN FLAX,15,3.5333,3,137,0.0001,False
+Flea & Tick,Ultracide,15,4.8,1,138,0.0001,False
+Flea & Tick,zournetalion,15,2.9333,7,139,0.0001,False
+Flea & Tick,cottarricks,13,3.6923,8,140,0.0001,False
+Flea & Tick,Durvet,12,2.6667,3,141,0.0001,False
+Flea & Tick,PATPET,12,3.5,1,142,0.0001,False
+Flea & Tick,Permaguard,12,4.75,1,143,0.0001,False
+Flea & Tick,Artist Unknown,10,4.2,1,144,0.0001,False
+Flea & Tick,DERMagic,10,3.7,2,145,0.0001,False
+Flea & Tick,K-9 Advantix II,10,4.2,1,146,0.0001,False
+Flea & Tick,Mycodex,10,4.1,3,147,0.0001,False
+Flea & Tick,NaSeny,10,3.5,1,148,0.0001,False
+Flea & Tick,Novartis Animal Health,10,3.4,1,149,0.0001,False
+Flea & Tick,Petlock,10,4.0,2,150,0.0001,False
+Flea & Tick,Resultix,10,4.2,1,151,0.0001,False
+Flea & Tick,SOBAKEN,10,3.9,1,152,0.0001,False
+Flea & Tick,STRELLALAB,10,4.4,2,153,0.0001,False
+Flea & Tick,Generic,9,4.1111,2,154,0.0001,False
+Flea & Tick,Kate's Pet Care,9,2.7778,2,155,0.0001,False
+Flea & Tick,OCSOSO,9,3.3333,2,156,0.0001,False
+Flea & Tick,Fiproguard,8,4.5,2,157,0.0001,False
+Flea & Tick,PetAction Plus,8,4.5,1,158,0.0001,False
+Flea & Tick,Sergeants Pet Care Prod,8,2.625,2,159,0.0001,False
+Flea & Tick,Effitix Plus,7,3.4286,3,160,0.0001,False
+Flea & Tick,FERGRELM L,7,4.8571,1,161,0.0001,False
+Flea & Tick,LOVE2PET,7,1.8571,1,162,0.0001,False
+Flea & Tick,Max & Molly,7,2.7143,1,163,0.0001,False
+Flea & Tick,PetAction Plus DogBaby,7,5.0,1,164,0.0001,False
+Flea & Tick,Rhode Island Novelty,7,4.2857,1,165,0.0001,False
+Flea & Tick,VETRISCIENCE,7,3.4286,1,166,0.0001,False
+Flea & Tick,Advantix II,6,2.5,1,167,0.0001,False
+Flea & Tick,Elanco,6,3.6667,2,168,0.0001,False
+Flea & Tick,Oimmal,6,3.0,1,169,0.0001,False
+Flea & Tick,RAPIDTUFF,6,3.5,1,170,0.0001,False
+Flea & Tick,SKOUT'S HONOR,6,3.6667,1,171,0.0001,False
+Flea & Tick,Tickless,6,2.5,3,172,0.0001,False
+Flea & Tick,American Standart,5,4.0,1,173,0.0,False
+Flea & Tick,OSKIDE,5,5.0,5,174,0.0,False
+Flea & Tick,Organic Way,5,5.0,1,175,0.0,False
+Flea & Tick,The Tick Key,5,4.2,1,176,0.0,False
+Flea & Tick,BARK&SPARK,4,5.0,2,177,0.0,False
+Flea & Tick,BugPursuit,4,3.5,1,178,0.0,False
+Flea & Tick,ESFOTO,4,2.75,1,179,0.0,False
+Flea & Tick,GERMOFIN,4,3.5,2,180,0.0,False
+Flea & Tick,INDREMY,4,5.0,3,181,0.0,False
+Flea & Tick,MXCZBSM,4,3.75,1,182,0.0,False
+Flea & Tick,Novartis,4,3.0,2,183,0.0,False
+Flea & Tick,Petlock II,4,3.75,1,184,0.0,False
+Flea & Tick,RibRave,4,5.0,1,185,0.0,False
+Flea & Tick,iHeartDogs,4,3.25,1,186,0.0,False
+Flea & Tick,0Bug!Zone,3,5.0,1,187,0.0,False
+Flea & Tick,AEEPOTOL,3,2.3333,1,188,0.0,False
+Flea & Tick,Advantage II,3,2.0,1,189,0.0,False
+Flea & Tick,BASF,3,1.6667,1,190,0.0,False
+Flea & Tick,CESLITO,3,5.0,1,191,0.0,False
+Flea & Tick,Dog and Cat,3,4.3333,1,192,0.0,False
+Flea & Tick,Effitix,3,3.6667,1,193,0.0,False
+Flea & Tick,FRDUGA,3,2.6667,1,194,0.0,False
+Flea & Tick,Fluffy Family,3,4.6667,1,195,0.0,False
+Flea & Tick,PetLock Max,3,4.0,1,196,0.0,False
+Flea & Tick,Spesso Organics,3,3.6667,1,197,0.0,False
+Flea & Tick,AQOTER,2,5.0,1,198,0.0,False
+Flea & Tick,American Pet Botanicals,2,1.0,1,199,0.0,False
+Flea & Tick,BDBFZCFP,2,4.0,1,200,0.0,False
+Flea & Tick,Bargain Smart Plug,2,5.0,1,201,0.0,False
+Flea & Tick,Barkworthies,2,5.0,1,202,0.0,False
+Flea & Tick,Coastal,2,3.0,1,203,0.0,False
+Flea & Tick,Effipro,2,2.5,1,204,0.0,False
+Flea & Tick,Flee,2,3.0,1,205,0.0,False
+Flea & Tick,Gmsqj,2,1.0,1,206,0.0,False
+Flea & Tick,Hywean,2,1.0,2,207,0.0,False
+Flea & Tick,ICA,2,2.0,1,208,0.0,False
+Flea & Tick,IEWHJX,2,3.0,1,209,0.0,False
+Flea & Tick,IROFOL,2,2.5,1,210,0.0,False
+Flea & Tick,Micnaron,2,5.0,1,211,0.0,False
+Flea & Tick,Nantucket Spider,2,5.0,1,212,0.0,False
+Flea & Tick,Natrapel,2,1.0,1,213,0.0,False
+Flea & Tick,Nature's Bounty,2,3.0,1,214,0.0,False
+Flea & Tick,Pawflower Co.,2,3.5,1,215,0.0,False
+Flea & Tick,Petcor Flea Spray,2,5.0,1,216,0.0,False
+Flea & Tick,RSGRT,2,2.5,1,217,0.0,False
+Flea & Tick,Sergeant's Pronyl,2,5.0,1,218,0.0,False
+Flea & Tick,SimpleSource,2,5.0,1,219,0.0,False
+Flea & Tick,Woyamay,2,5.0,1,220,0.0,False
+Flea & Tick,ZingZap,2,3.0,1,221,0.0,False
+Flea & Tick,ultpeak,2,5.0,1,222,0.0,False
+Flea & Tick,Absolutely Clean,1,5.0,1,223,0.0,False
+Flea & Tick,Anlevit,1,5.0,1,224,0.0,False
+Flea & Tick,Cifotink,1,5.0,1,225,0.0,False
+Flea & Tick,Comfort Zone,1,5.0,1,226,0.0,False
+Flea & Tick,EPA Enterprises,1,5.0,1,227,0.0,False
+Flea & Tick,Fresh 'n Clean,1,5.0,1,228,0.0,False
+Flea & Tick,GSC,1,5.0,1,229,0.0,False
+Flea & Tick,Gragaski,1,1.0,1,230,0.0,False
+Flea & Tick,Intervet,1,1.0,1,231,0.0,False
+Flea & Tick,Little Heartbeats Whelping,1,5.0,1,232,0.0,False
+Flea & Tick,Lumino Wellness,1,5.0,1,233,0.0,False
+Flea & Tick,Midoricide,1,5.0,1,234,0.0,False
+Flea & Tick,PETAVI,1,5.0,1,235,0.0,False
+Flea & Tick,Precor,1,5.0,1,236,0.0,False
+Flea & Tick,Program,1,5.0,1,237,0.0,False
+Flea & Tick,Pure Element,1,5.0,1,238,0.0,False
+Flea & Tick,Rendasun,1,4.0,1,239,0.0,False
+Flea & Tick,Royal Pet,1,1.0,1,240,0.0,False
+Flea & Tick,SunSun,1,5.0,1,241,0.0,False
+Flea & Tick,Tamsco,1,2.0,1,242,0.0,False
+Flea & Tick,Tekola,1,5.0,1,243,0.0,False
+Flea & Tick,TheraNeem Organix,1,5.0,1,244,0.0,False
+Flea & Tick,VICSOM,1,1.0,1,245,0.0,False
+Flea & Tick,Xunulyn,1,5.0,1,246,0.0,False
+Flea & Tick,Zone,1,5.0,1,247,0.0,False
+Flea & Tick,lolafo,1,5.0,1,248,0.0,False
+Flea & Tick,selfhelppestcontrolonline,1,5.0,1,249,0.0,False

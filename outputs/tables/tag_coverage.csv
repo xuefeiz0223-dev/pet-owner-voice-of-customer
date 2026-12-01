@@ -1,0 +1,10 @@
+analysis_category,star_sentiment,any_pain,any_praise
+Cat Litter,negative,76.2,22.7
+Cat Litter,neutral,67.9,34.1
+Cat Litter,positive,24.1,57.5
+Dog Food,negative,75.6,17.4
+Dog Food,neutral,56.7,34.9
+Dog Food,positive,15.0,70.7
+Flea & Tick,negative,85.1,16.8
+Flea & Tick,neutral,60.5,34.7
+Flea & Tick,positive,18.7,66.4

@@ -1,0 +1,8 @@
+check,value
+Reviews in final dataset,224941.0
+Unique reviewers,198410.0
+Reviewers with 10+ reviews,26.0
+Most reviews written by one reviewer,29.0
+Products with 50+ reviews,505.0
+...of which 95%+ are 5-star (possible fake-review pattern),0.0
+Share of reviews with 3 words or fewer (%),8.5

@@ -1,0 +1,10 @@
+step,rows_remaining,rows_removed,pct_of_previous
+All Pet Supplies reviews in the raw file,16827862,0,
+Product belongs to Dog Food / Cat Litter / Flea & Tick,834656,15993206,0.0496
+Written on or after 2019-01-01,467952,366704,0.5607
+Verified purchase,423718,44234,0.9055
+Review text not empty,422845,873,0.9979
+"Core products only (drop litter boxes/pads, flea combs, tick tools)",395917,26928,0.9363
+Drop duplicates (same user + product + text),392412,3505,0.9911
+Drop copy-pasted reviews (same user + text on another product),390260,2152,0.9945
+Top 10 brands per category,224941,165319,0.5764

@@ -1,0 +1,75 @@
+analysis_category,theme_id,theme,group,polarity,base,base_reviews,mentions,pct_of_base,pct_in_negative,pct_in_positive
+Cat Litter,pet_rejects,Pet refuses it (won't eat / won't use),Pet health & acceptance,pain,negative,14807,760,5.13,5.13,1.36
+Cat Litter,digestive_upset,"Vomiting, diarrhea or upset stomach",Pet health & acceptance,pain,negative,14807,85,0.57,0.57,0.16
+Cat Litter,got_sick,"Pet got sick, needed the vet, or died",Pet health & acceptance,pain,negative,14807,205,1.38,1.38,0.42
+Cat Litter,skin_reaction,"Skin reaction, hair loss or itching",Pet health & acceptance,pain,negative,14807,178,1.2,1.2,0.44
+Cat Litter,odor_control_fail,Doesn't control litter-box odor,Product performance,pain,negative,14807,1594,10.77,10.77,2.05
+Cat Litter,dusty,Dusty litter,Product performance,pain,negative,14807,3054,20.63,20.63,5.85
+Cat Litter,tracking_mess,Tracks everywhere / messy,Product performance,pain,negative,14807,3329,22.48,22.48,7.17
+Cat Litter,clumping_fail,"Poor clumping, mushy or sticks to box",Product performance,pain,negative,14807,3499,23.63,23.63,3.91
+Cat Litter,bad_smell,Product smells bad / scent too strong,Product quality & consistency,pain,negative,14807,606,4.09,4.09,1.07
+Cat Litter,changed_inconsistent,Formula changed / inconsistent batches,Product quality & consistency,pain,negative,14807,700,4.73,4.73,0.52
+Cat Litter,contamination_defect,"Spoiled, contaminated or defective",Product quality & consistency,pain,negative,14807,233,1.57,1.57,0.2
+Cat Litter,price_value,Too expensive / price went up,Value & listing,pain,negative,14807,688,4.65,4.65,3.88
+Cat Litter,listing_mismatch,Not as described / wrong item / false claims,Value & listing,pain,negative,14807,219,1.48,1.48,0.13
+Cat Litter,damaged_packaging,"Arrived damaged, opened or leaking",Delivery & service,pain,negative,14807,634,4.28,4.28,1.16
+Cat Litter,delivery_problem,"Late, missing or short delivery",Delivery & service,pain,negative,14807,131,0.88,0.88,0.18
+Cat Litter,authenticity,Counterfeit / untrusted seller,Delivery & service,pain,negative,14807,135,0.91,0.91,0.26
+Cat Litter,hard_to_use,"Hard to apply, messy, or won't stay on",Usability,pain,negative,14807,432,2.92,2.92,1.55
+Cat Litter,returns_service,Can't return / refund / poor service,Delivery & service,pain,negative,14807,169,1.14,1.14,0.09
+Cat Litter,safety_concern,"Safety scare: recall, FDA/EPA, toxic",Trust & safety,pain,negative,14807,155,1.05,1.05,0.17
+Cat Litter,wears_off,Wears off too soon / doesn't last,Product performance,pain,negative,14807,179,1.21,1.21,0.23
+Cat Litter,pet_loves,Pet loves it / eats eagerly,Pet health & acceptance,praise,positive,44432,5846,13.16,3.15,13.16
+Cat Litter,odor_control_good,Great odor control,Product performance,praise,positive,44432,8874,19.97,6.25,19.97
+Cat Litter,low_dust_tracking,Low dust & low tracking,Product performance,praise,positive,44432,6538,14.71,7.66,14.71
+Cat Litter,clumps_well,Clumps well / easy to scoop,Product performance,praise,positive,44432,9643,21.7,6.12,21.7
+Cat Litter,good_value,Good value / lasts long,Value & listing,praise,positive,44432,5305,11.94,2.87,11.94
+Cat Litter,convenient_delivery,Convenient delivery / Subscribe & Save,Delivery & service,praise,positive,44432,1167,2.63,0.97,2.63
+Cat Litter,recommend_rebuy,Will buy again / recommend / vet-recommended,Loyalty & trust,praise,positive,44432,2321,5.22,1.08,5.22
+Cat Litter,long_time_user,Long-time user (context),Loyalty & trust,context,all,64603,2116,3.28,2.78,3.55
+Dog Food,pet_rejects,Pet refuses it (won't eat / won't use),Pet health & acceptance,pain,negative,15853,3197,20.17,20.17,2.72
+Dog Food,digestive_upset,"Vomiting, diarrhea or upset stomach",Pet health & acceptance,pain,negative,15853,3265,20.6,20.6,2.78
+Dog Food,got_sick,"Pet got sick, needed the vet, or died",Pet health & acceptance,pain,negative,15853,2353,14.84,14.84,1.07
+Dog Food,skin_reaction,"Skin reaction, hair loss or itching",Pet health & acceptance,pain,negative,15853,391,2.47,2.47,1.05
+Dog Food,bad_smell,Product smells bad / scent too strong,Product quality & consistency,pain,negative,15853,689,4.35,4.35,0.66
+Dog Food,changed_inconsistent,Formula changed / inconsistent batches,Product quality & consistency,pain,negative,15853,976,6.16,6.16,0.33
+Dog Food,contamination_defect,"Spoiled, contaminated or defective",Product quality & consistency,pain,negative,15853,1884,11.88,11.88,0.72
+Dog Food,price_value,Too expensive / price went up,Value & listing,pain,negative,15853,902,5.69,5.69,4.92
+Dog Food,listing_mismatch,Not as described / wrong item / false claims,Value & listing,pain,negative,15853,322,2.03,2.03,0.17
+Dog Food,damaged_packaging,"Arrived damaged, opened or leaking",Delivery & service,pain,negative,15853,1540,9.71,9.71,1.09
+Dog Food,delivery_problem,"Late, missing or short delivery",Delivery & service,pain,negative,15853,235,1.48,1.48,0.21
+Dog Food,authenticity,Counterfeit / untrusted seller,Delivery & service,pain,negative,15853,230,1.45,1.45,0.12
+Dog Food,hard_to_use,"Hard to apply, messy, or won't stay on",Usability,pain,negative,15853,58,0.37,0.37,0.18
+Dog Food,returns_service,Can't return / refund / poor service,Delivery & service,pain,negative,15853,617,3.89,3.89,0.15
+Dog Food,safety_concern,"Safety scare: recall, FDA/EPA, toxic",Trust & safety,pain,negative,15853,475,3.0,3.0,0.39
+Dog Food,texture_size,Texture or kibble size problems,Product quality & consistency,pain,negative,15853,459,2.9,2.9,0.83
+Dog Food,pet_loves,Pet loves it / eats eagerly,Pet health & acceptance,praise,positive,74786,45751,61.18,12.63,61.18
+Dog Food,health_benefits,"Healthier coat, skin, weight or energy",Pet health & acceptance,praise,positive,74786,2507,3.35,0.75,3.35
+Dog Food,good_digestion,Good digestion / firm stool,Pet health & acceptance,praise,positive,74786,1174,1.57,0.89,1.57
+Dog Food,good_value,Good value / lasts long,Value & listing,praise,positive,74786,7929,10.6,1.56,10.6
+Dog Food,convenient_delivery,Convenient delivery / Subscribe & Save,Delivery & service,praise,positive,74786,3017,4.03,1.55,4.03
+Dog Food,recommend_rebuy,Will buy again / recommend / vet-recommended,Loyalty & trust,praise,positive,74786,4540,6.07,1.79,6.07
+Dog Food,long_time_user,Long-time user (context),Loyalty & trust,context,all,95424,1752,1.84,2.6,1.7
+Flea & Tick,pet_rejects,Pet refuses it (won't eat / won't use),Pet health & acceptance,pain,negative,25322,180,0.71,0.71,0.79
+Flea & Tick,digestive_upset,"Vomiting, diarrhea or upset stomach",Pet health & acceptance,pain,negative,25322,488,1.93,1.93,0.19
+Flea & Tick,got_sick,"Pet got sick, needed the vet, or died",Pet health & acceptance,pain,negative,25322,2289,9.04,9.04,1.81
+Flea & Tick,skin_reaction,"Skin reaction, hair loss or itching",Pet health & acceptance,pain,negative,25322,2458,9.71,9.71,2.68
+Flea & Tick,ineffective,Doesn't work (fleas / ticks remain),Product performance,pain,negative,25322,15951,62.99,62.99,6.66
+Flea & Tick,bad_smell,Product smells bad / scent too strong,Product quality & consistency,pain,negative,25322,624,2.46,2.46,1.78
+Flea & Tick,changed_inconsistent,Formula changed / inconsistent batches,Product quality & consistency,pain,negative,25322,939,3.71,3.71,0.96
+Flea & Tick,contamination_defect,"Spoiled, contaminated or defective",Product quality & consistency,pain,negative,25322,718,2.84,2.84,0.25
+Flea & Tick,price_value,Too expensive / price went up,Value & listing,pain,negative,25322,743,2.93,2.93,3.87
+Flea & Tick,listing_mismatch,Not as described / wrong item / false claims,Value & listing,pain,negative,25322,129,0.51,0.51,0.06
+Flea & Tick,damaged_packaging,"Arrived damaged, opened or leaking",Delivery & service,pain,negative,25322,377,1.49,1.49,0.32
+Flea & Tick,delivery_problem,"Late, missing or short delivery",Delivery & service,pain,negative,25322,113,0.45,0.45,0.08
+Flea & Tick,authenticity,Counterfeit / untrusted seller,Delivery & service,pain,negative,25322,948,3.74,3.74,0.63
+Flea & Tick,hard_to_use,"Hard to apply, messy, or won't stay on",Usability,pain,negative,25322,336,1.33,1.33,1.2
+Flea & Tick,returns_service,Can't return / refund / poor service,Delivery & service,pain,negative,25322,579,2.29,2.29,0.1
+Flea & Tick,safety_concern,"Safety scare: recall, FDA/EPA, toxic",Trust & safety,pain,negative,25322,788,3.11,3.11,0.46
+Flea & Tick,wears_off,Wears off too soon / doesn't last,Product performance,pain,negative,25322,631,2.49,2.49,0.85
+Flea & Tick,pet_loves,Pet loves it / eats eagerly,Pet health & acceptance,praise,positive,35606,893,2.51,1.31,2.51
+Flea & Tick,effective,Works: kills / prevents fleas & ticks,Product performance,praise,positive,35606,19773,55.53,12.89,55.53
+Flea & Tick,good_value,Good value / lasts long,Value & listing,praise,positive,35606,4977,13.98,2.7,13.98
+Flea & Tick,convenient_delivery,Convenient delivery / Subscribe & Save,Delivery & service,praise,positive,35606,770,2.16,0.3,2.16
+Flea & Tick,recommend_rebuy,Will buy again / recommend / vet-recommended,Loyalty & trust,praise,positive,35606,2568,7.21,1.01,7.21
+Flea & Tick,long_time_user,Long-time user (context),Loyalty & trust,context,all,64914,2067,3.18,2.26,3.95

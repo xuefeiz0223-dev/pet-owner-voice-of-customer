@@ -1,0 +1,4 @@
+analysis_category,reviews,pct_negative,themes_in_model,pseudo_r2,auc
+Dog Food,95424,16.61,23,0.395,0.907
+Cat Litter,64603,22.92,28,0.254,0.842
+Flea & Tick,64914,39.01,23,0.437,0.907

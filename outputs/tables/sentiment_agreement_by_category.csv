@@ -1,0 +1,4 @@
+analysis_category,reviews,agreement_pct,neg_reviews_vader_positive_pct,pos_reviews_vader_negative_pct,spearman_rho
+Dog Food,95424.0,81.177,28.058,4.732,0.528
+Cat Litter,64603.0,74.339,36.935,7.053,0.511
+Flea & Tick,64914.0,63.829,29.555,14.419,0.511
