@@ -1,0 +1,741 @@
+category,brand,theme_id,short_name,polarity,group,journey_stage,base,base_reviews,mentions,pct_of_base
+Dog Food,Blue Buffalo,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,3222,657,20.39
+Dog Food,Cesar,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1203,207,17.21
+Dog Food,Hill's Science Diet,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1956,442,22.6
+Dog Food,Nutro,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,843,172,20.4
+Dog Food,Pedigree,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1896,303,15.98
+Dog Food,Purina ONE,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1741,330,18.95
+Dog Food,Purina Pro Plan,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2160,459,21.25
+Dog Food,Royal Canin,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,901,178,19.76
+Dog Food,Stella & Chewy's,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,920,188,20.43
+Dog Food,Wellness,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1011,261,25.82
+Cat Litter,Arm & Hammer,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2835,155,5.47
+Cat Litter,Boxiecat,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,683,23,3.37
+Cat Litter,Cat's Pride,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,741,24,3.24
+Cat Litter,Dr. Elsey's,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2292,96,4.19
+Cat Litter,Fresh Step,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2226,45,2.02
+Cat Litter,Nature's Miracle,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,878,20,2.28
+Cat Litter,PetSafe,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1039,85,8.18
+Cat Litter,Tidy Cats,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2421,114,4.71
+Cat Litter,World's Best,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1027,124,12.07
+Cat Litter,ökocat,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,665,74,11.13
+Flea & Tick,Advantage,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2406,19,0.79
+Flea & Tick,Amazon Basics,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2414,8,0.33
+Flea & Tick,Capstar,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1764,5,0.28
+Flea & Tick,Frontline,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1734,4,0.23
+Flea & Tick,Hartz,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2874,34,1.18
+Flea & Tick,K9 Advantix,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1731,4,0.23
+Flea & Tick,PetArmor,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,1523,8,0.53
+Flea & Tick,Seresto,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,5118,29,0.57
+Flea & Tick,TevraPet,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,2598,9,0.35
+Flea & Tick,Vet's Best,pet_rejects,Pet refuses it,pain,Pet health & acceptance,3 First use,negative,3160,60,1.9
+Dog Food,Blue Buffalo,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,3222,837,25.98
+Dog Food,Cesar,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1203,166,13.8
+Dog Food,Hill's Science Diet,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1956,349,17.84
+Dog Food,Nutro,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,843,227,26.93
+Dog Food,Pedigree,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1896,255,13.45
+Dog Food,Purina ONE,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1741,347,19.93
+Dog Food,Purina Pro Plan,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2160,523,24.21
+Dog Food,Royal Canin,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,901,157,17.43
+Dog Food,Stella & Chewy's,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,920,129,14.02
+Dog Food,Wellness,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1011,275,27.2
+Cat Litter,Arm & Hammer,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2835,19,0.67
+Cat Litter,Boxiecat,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,683,1,0.15
+Cat Litter,Cat's Pride,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,741,3,0.4
+Cat Litter,Dr. Elsey's,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2292,7,0.31
+Cat Litter,Fresh Step,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2226,8,0.36
+Cat Litter,Nature's Miracle,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,878,3,0.34
+Cat Litter,PetSafe,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1039,7,0.67
+Cat Litter,Tidy Cats,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2421,12,0.5
+Cat Litter,World's Best,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1027,21,2.04
+Cat Litter,ökocat,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,665,4,0.6
+Flea & Tick,Advantage,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2406,32,1.33
+Flea & Tick,Amazon Basics,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2414,23,0.95
+Flea & Tick,Capstar,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1764,39,2.21
+Flea & Tick,Frontline,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1734,18,1.04
+Flea & Tick,Hartz,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2874,65,2.26
+Flea & Tick,K9 Advantix,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1731,47,2.72
+Flea & Tick,PetArmor,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,1523,32,2.1
+Flea & Tick,Seresto,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,5118,141,2.75
+Flea & Tick,TevraPet,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,2598,41,1.58
+Flea & Tick,Vet's Best,digestive_upset,Digestive upset,pain,Pet health & acceptance,3 First use,negative,3160,50,1.58
+Dog Food,Blue Buffalo,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,3222,645,20.02
+Dog Food,Cesar,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1203,132,10.97
+Dog Food,Hill's Science Diet,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1956,273,13.96
+Dog Food,Nutro,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,843,167,19.81
+Dog Food,Pedigree,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1896,199,10.5
+Dog Food,Purina ONE,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1741,245,14.07
+Dog Food,Purina Pro Plan,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2160,336,15.56
+Dog Food,Royal Canin,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,901,105,11.65
+Dog Food,Stella & Chewy's,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,920,78,8.48
+Dog Food,Wellness,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1011,173,17.11
+Cat Litter,Arm & Hammer,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2835,46,1.62
+Cat Litter,Boxiecat,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,683,8,1.17
+Cat Litter,Cat's Pride,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,741,14,1.89
+Cat Litter,Dr. Elsey's,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2292,25,1.09
+Cat Litter,Fresh Step,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2226,33,1.48
+Cat Litter,Nature's Miracle,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,878,11,1.25
+Cat Litter,PetSafe,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1039,27,2.6
+Cat Litter,Tidy Cats,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2421,24,0.99
+Cat Litter,World's Best,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1027,15,1.46
+Cat Litter,ökocat,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,665,2,0.3
+Flea & Tick,Advantage,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2406,189,7.86
+Flea & Tick,Amazon Basics,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2414,128,5.3
+Flea & Tick,Capstar,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1764,127,7.2
+Flea & Tick,Frontline,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1734,107,6.17
+Flea & Tick,Hartz,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2874,310,10.79
+Flea & Tick,K9 Advantix,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1731,171,9.88
+Flea & Tick,PetArmor,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,1523,135,8.86
+Flea & Tick,Seresto,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,5118,758,14.81
+Flea & Tick,TevraPet,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,2598,194,7.47
+Flea & Tick,Vet's Best,got_sick,Got sick / vet visit,pain,Pet health & acceptance,3 First use,negative,3160,170,5.38
+Dog Food,Blue Buffalo,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,3222,96,2.98
+Dog Food,Cesar,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1203,10,0.83
+Dog Food,Hill's Science Diet,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1956,52,2.66
+Dog Food,Nutro,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,843,24,2.85
+Dog Food,Pedigree,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1896,11,0.58
+Dog Food,Purina ONE,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1741,48,2.76
+Dog Food,Purina Pro Plan,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2160,77,3.56
+Dog Food,Royal Canin,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,901,35,3.88
+Dog Food,Stella & Chewy's,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,920,10,1.09
+Dog Food,Wellness,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1011,28,2.77
+Cat Litter,Arm & Hammer,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2835,32,1.13
+Cat Litter,Boxiecat,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,683,6,0.88
+Cat Litter,Cat's Pride,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,741,7,0.94
+Cat Litter,Dr. Elsey's,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2292,26,1.13
+Cat Litter,Fresh Step,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2226,29,1.3
+Cat Litter,Nature's Miracle,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,878,3,0.34
+Cat Litter,PetSafe,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1039,18,1.73
+Cat Litter,Tidy Cats,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2421,29,1.2
+Cat Litter,World's Best,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1027,15,1.46
+Cat Litter,ökocat,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,665,13,1.95
+Flea & Tick,Advantage,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2406,229,9.52
+Flea & Tick,Amazon Basics,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2414,156,6.46
+Flea & Tick,Capstar,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1764,55,3.12
+Flea & Tick,Frontline,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1734,94,5.42
+Flea & Tick,Hartz,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2874,401,13.95
+Flea & Tick,K9 Advantix,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1731,215,12.42
+Flea & Tick,PetArmor,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,1523,166,10.9
+Flea & Tick,Seresto,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,5118,730,14.26
+Flea & Tick,TevraPet,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,2598,260,10.01
+Flea & Tick,Vet's Best,skin_reaction,Skin reaction,pain,Pet health & acceptance,3 First use,negative,3160,152,4.81
+Flea & Tick,Advantage,ineffective,Doesn't work,pain,Product performance,3 First use,negative,2406,1544,64.17
+Flea & Tick,Amazon Basics,ineffective,Doesn't work,pain,Product performance,3 First use,negative,2414,1846,76.47
+Flea & Tick,Capstar,ineffective,Doesn't work,pain,Product performance,3 First use,negative,1764,1301,73.75
+Flea & Tick,Frontline,ineffective,Doesn't work,pain,Product performance,3 First use,negative,1734,1313,75.72
+Flea & Tick,Hartz,ineffective,Doesn't work,pain,Product performance,3 First use,negative,2874,1618,56.3
+Flea & Tick,K9 Advantix,ineffective,Doesn't work,pain,Product performance,3 First use,negative,1731,1110,64.12
+Flea & Tick,PetArmor,ineffective,Doesn't work,pain,Product performance,3 First use,negative,1523,965,63.36
+Flea & Tick,Seresto,ineffective,Doesn't work,pain,Product performance,3 First use,negative,5118,2550,49.82
+Flea & Tick,TevraPet,ineffective,Doesn't work,pain,Product performance,3 First use,negative,2598,1744,67.13
+Flea & Tick,Vet's Best,ineffective,Doesn't work,pain,Product performance,3 First use,negative,3160,1960,62.03
+Cat Litter,Arm & Hammer,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,2835,313,11.04
+Cat Litter,Boxiecat,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,683,73,10.69
+Cat Litter,Cat's Pride,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,741,92,12.42
+Cat Litter,Dr. Elsey's,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,2292,217,9.47
+Cat Litter,Fresh Step,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,2226,145,6.51
+Cat Litter,Nature's Miracle,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,878,87,9.91
+Cat Litter,PetSafe,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,1039,163,15.69
+Cat Litter,Tidy Cats,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,2421,255,10.53
+Cat Litter,World's Best,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,1027,164,15.97
+Cat Litter,ökocat,odor_control_fail,Odor not controlled,pain,Product performance,3 First use,negative,665,85,12.78
+Cat Litter,Arm & Hammer,dusty,Dusty,pain,Product performance,3 First use,negative,2835,534,18.84
+Cat Litter,Boxiecat,dusty,Dusty,pain,Product performance,3 First use,negative,683,104,15.23
+Cat Litter,Cat's Pride,dusty,Dusty,pain,Product performance,3 First use,negative,741,115,15.52
+Cat Litter,Dr. Elsey's,dusty,Dusty,pain,Product performance,3 First use,negative,2292,431,18.8
+Cat Litter,Fresh Step,dusty,Dusty,pain,Product performance,3 First use,negative,2226,577,25.92
+Cat Litter,Nature's Miracle,dusty,Dusty,pain,Product performance,3 First use,negative,878,422,48.06
+Cat Litter,PetSafe,dusty,Dusty,pain,Product performance,3 First use,negative,1039,127,12.22
+Cat Litter,Tidy Cats,dusty,Dusty,pain,Product performance,3 First use,negative,2421,415,17.14
+Cat Litter,World's Best,dusty,Dusty,pain,Product performance,3 First use,negative,1027,219,21.32
+Cat Litter,ökocat,dusty,Dusty,pain,Product performance,3 First use,negative,665,110,16.54
+Cat Litter,Arm & Hammer,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,2835,827,29.17
+Cat Litter,Boxiecat,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,683,207,30.31
+Cat Litter,Cat's Pride,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,741,157,21.19
+Cat Litter,Dr. Elsey's,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,2292,435,18.98
+Cat Litter,Fresh Step,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,2226,396,17.79
+Cat Litter,Nature's Miracle,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,878,109,12.41
+Cat Litter,PetSafe,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,1039,131,12.61
+Cat Litter,Tidy Cats,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,2421,601,24.82
+Cat Litter,World's Best,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,1027,210,20.45
+Cat Litter,ökocat,tracking_mess,Tracks / messy,pain,Product performance,3 First use,negative,665,256,38.5
+Cat Litter,Arm & Hammer,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,2835,584,20.6
+Cat Litter,Boxiecat,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,683,146,21.38
+Cat Litter,Cat's Pride,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,741,253,34.14
+Cat Litter,Dr. Elsey's,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,2292,859,37.48
+Cat Litter,Fresh Step,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,2226,390,17.52
+Cat Litter,Nature's Miracle,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,878,265,30.18
+Cat Litter,PetSafe,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,1039,133,12.8
+Cat Litter,Tidy Cats,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,2421,589,24.33
+Cat Litter,World's Best,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,1027,142,13.83
+Cat Litter,ökocat,clumping_fail,Poor clumping,pain,Product performance,3 First use,negative,665,138,20.75
+Dog Food,Blue Buffalo,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,3222,147,4.56
+Dog Food,Cesar,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1203,63,5.24
+Dog Food,Hill's Science Diet,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1956,62,3.17
+Dog Food,Nutro,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,843,25,2.97
+Dog Food,Pedigree,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1896,78,4.11
+Dog Food,Purina ONE,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1741,70,4.02
+Dog Food,Purina Pro Plan,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2160,118,5.46
+Dog Food,Royal Canin,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,901,30,3.33
+Dog Food,Stella & Chewy's,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,920,36,3.91
+Dog Food,Wellness,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1011,60,5.93
+Cat Litter,Arm & Hammer,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2835,196,6.91
+Cat Litter,Boxiecat,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,683,8,1.17
+Cat Litter,Cat's Pride,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,741,9,1.21
+Cat Litter,Dr. Elsey's,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2292,20,0.87
+Cat Litter,Fresh Step,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2226,198,8.89
+Cat Litter,Nature's Miracle,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,878,23,2.62
+Cat Litter,PetSafe,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1039,8,0.77
+Cat Litter,Tidy Cats,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2421,101,4.17
+Cat Litter,World's Best,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1027,39,3.8
+Cat Litter,ökocat,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,665,4,0.6
+Flea & Tick,Advantage,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2406,30,1.25
+Flea & Tick,Amazon Basics,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2414,14,0.58
+Flea & Tick,Capstar,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1764,1,0.06
+Flea & Tick,Frontline,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1734,1,0.06
+Flea & Tick,Hartz,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2874,121,4.21
+Flea & Tick,K9 Advantix,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1731,8,0.46
+Flea & Tick,PetArmor,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,1523,57,3.74
+Flea & Tick,Seresto,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,5118,20,0.39
+Flea & Tick,TevraPet,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,2598,41,1.58
+Flea & Tick,Vet's Best,bad_smell,Bad smell / strong scent,pain,Product quality & consistency,3 First use,negative,3160,331,10.47
+Dog Food,Blue Buffalo,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,3222,201,6.24
+Dog Food,Cesar,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1203,35,2.91
+Dog Food,Hill's Science Diet,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1956,169,8.64
+Dog Food,Nutro,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,843,86,10.2
+Dog Food,Pedigree,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1896,59,3.11
+Dog Food,Purina ONE,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1741,92,5.28
+Dog Food,Purina Pro Plan,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2160,193,8.94
+Dog Food,Royal Canin,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,901,44,4.88
+Dog Food,Stella & Chewy's,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,920,34,3.7
+Dog Food,Wellness,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1011,63,6.23
+Cat Litter,Arm & Hammer,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2835,98,3.46
+Cat Litter,Boxiecat,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,683,16,2.34
+Cat Litter,Cat's Pride,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,741,20,2.7
+Cat Litter,Dr. Elsey's,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2292,156,6.81
+Cat Litter,Fresh Step,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2226,71,3.19
+Cat Litter,Nature's Miracle,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,878,37,4.21
+Cat Litter,PetSafe,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1039,95,9.14
+Cat Litter,Tidy Cats,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2421,137,5.66
+Cat Litter,World's Best,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1027,37,3.6
+Cat Litter,ökocat,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,665,33,4.96
+Flea & Tick,Advantage,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2406,171,7.11
+Flea & Tick,Amazon Basics,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2414,38,1.57
+Flea & Tick,Capstar,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1764,21,1.19
+Flea & Tick,Frontline,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1734,139,8.02
+Flea & Tick,Hartz,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2874,41,1.43
+Flea & Tick,K9 Advantix,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1731,96,5.55
+Flea & Tick,PetArmor,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,1523,37,2.43
+Flea & Tick,Seresto,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,5118,334,6.53
+Flea & Tick,TevraPet,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,2598,36,1.39
+Flea & Tick,Vet's Best,changed_inconsistent,Formula changed / bad batch,pain,Product quality & consistency,4 Long-term,negative,3160,26,0.82
+Dog Food,Blue Buffalo,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,3222,295,9.16
+Dog Food,Cesar,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1203,138,11.47
+Dog Food,Hill's Science Diet,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1956,183,9.36
+Dog Food,Nutro,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,843,71,8.42
+Dog Food,Pedigree,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1896,179,9.44
+Dog Food,Purina ONE,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1741,288,16.54
+Dog Food,Purina Pro Plan,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2160,383,17.73
+Dog Food,Royal Canin,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,901,87,9.66
+Dog Food,Stella & Chewy's,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,920,148,16.09
+Dog Food,Wellness,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1011,112,11.08
+Cat Litter,Arm & Hammer,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2835,23,0.81
+Cat Litter,Boxiecat,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,683,4,0.59
+Cat Litter,Cat's Pride,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,741,6,0.81
+Cat Litter,Dr. Elsey's,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2292,25,1.09
+Cat Litter,Fresh Step,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2226,35,1.57
+Cat Litter,Nature's Miracle,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,878,6,0.68
+Cat Litter,PetSafe,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1039,17,1.64
+Cat Litter,Tidy Cats,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2421,28,1.16
+Cat Litter,World's Best,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1027,73,7.11
+Cat Litter,ökocat,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,665,16,2.41
+Flea & Tick,Advantage,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2406,98,4.07
+Flea & Tick,Amazon Basics,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2414,48,1.99
+Flea & Tick,Capstar,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1764,6,0.34
+Flea & Tick,Frontline,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1734,54,3.11
+Flea & Tick,Hartz,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2874,54,1.88
+Flea & Tick,K9 Advantix,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1731,49,2.83
+Flea & Tick,PetArmor,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,1523,40,2.63
+Flea & Tick,Seresto,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,5118,233,4.55
+Flea & Tick,TevraPet,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,2598,42,1.62
+Flea & Tick,Vet's Best,contamination_defect,Spoiled / defective,pain,Product quality & consistency,3 First use,negative,3160,94,2.97
+Dog Food,Blue Buffalo,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,3222,127,3.94
+Dog Food,Cesar,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1203,144,11.97
+Dog Food,Hill's Science Diet,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1956,83,4.24
+Dog Food,Nutro,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,843,43,5.1
+Dog Food,Pedigree,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1896,114,6.01
+Dog Food,Purina ONE,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1741,59,3.39
+Dog Food,Purina Pro Plan,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2160,69,3.19
+Dog Food,Royal Canin,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,901,115,12.76
+Dog Food,Stella & Chewy's,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,920,98,10.65
+Dog Food,Wellness,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1011,50,4.95
+Cat Litter,Arm & Hammer,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2835,86,3.03
+Cat Litter,Boxiecat,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,683,57,8.35
+Cat Litter,Cat's Pride,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,741,19,2.56
+Cat Litter,Dr. Elsey's,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2292,97,4.23
+Cat Litter,Fresh Step,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2226,67,3.01
+Cat Litter,Nature's Miracle,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,878,14,1.59
+Cat Litter,PetSafe,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1039,189,18.19
+Cat Litter,Tidy Cats,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2421,89,3.68
+Cat Litter,World's Best,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1027,51,4.97
+Cat Litter,ökocat,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,665,19,2.86
+Flea & Tick,Advantage,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2406,92,3.82
+Flea & Tick,Amazon Basics,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2414,55,2.28
+Flea & Tick,Capstar,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1764,50,2.83
+Flea & Tick,Frontline,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1734,73,4.21
+Flea & Tick,Hartz,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2874,40,1.39
+Flea & Tick,K9 Advantix,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1731,46,2.66
+Flea & Tick,PetArmor,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,1523,33,2.17
+Flea & Tick,Seresto,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,5118,273,5.33
+Flea & Tick,TevraPet,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,2598,51,1.96
+Flea & Tick,Vet's Best,price_value,Too expensive,pain,Value & listing,1 Before purchase,negative,3160,30,0.95
+Dog Food,Blue Buffalo,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,3222,35,1.09
+Dog Food,Cesar,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1203,50,4.16
+Dog Food,Hill's Science Diet,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1956,43,2.2
+Dog Food,Nutro,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,843,27,3.2
+Dog Food,Pedigree,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1896,58,3.06
+Dog Food,Purina ONE,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1741,37,2.13
+Dog Food,Purina Pro Plan,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2160,33,1.53
+Dog Food,Royal Canin,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,901,14,1.55
+Dog Food,Stella & Chewy's,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,920,7,0.76
+Dog Food,Wellness,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1011,18,1.78
+Cat Litter,Arm & Hammer,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2835,23,0.81
+Cat Litter,Boxiecat,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,683,7,1.02
+Cat Litter,Cat's Pride,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,741,6,0.81
+Cat Litter,Dr. Elsey's,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2292,20,0.87
+Cat Litter,Fresh Step,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2226,61,2.74
+Cat Litter,Nature's Miracle,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,878,12,1.37
+Cat Litter,PetSafe,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1039,20,1.92
+Cat Litter,Tidy Cats,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2421,52,2.15
+Cat Litter,World's Best,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1027,11,1.07
+Cat Litter,ökocat,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,665,7,1.05
+Flea & Tick,Advantage,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2406,12,0.5
+Flea & Tick,Amazon Basics,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2414,2,0.08
+Flea & Tick,Capstar,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1764,15,0.85
+Flea & Tick,Frontline,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1734,12,0.69
+Flea & Tick,Hartz,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2874,13,0.45
+Flea & Tick,K9 Advantix,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1731,4,0.23
+Flea & Tick,PetArmor,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,1523,7,0.46
+Flea & Tick,Seresto,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,5118,30,0.59
+Flea & Tick,TevraPet,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,2598,13,0.5
+Flea & Tick,Vet's Best,listing_mismatch,Not as described,pain,Value & listing,1 Before purchase,negative,3160,21,0.66
+Dog Food,Blue Buffalo,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,3222,366,11.36
+Dog Food,Cesar,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1203,42,3.49
+Dog Food,Hill's Science Diet,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1956,215,10.99
+Dog Food,Nutro,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,843,45,5.34
+Dog Food,Pedigree,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1896,349,18.41
+Dog Food,Purina ONE,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1741,184,10.57
+Dog Food,Purina Pro Plan,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2160,156,7.22
+Dog Food,Royal Canin,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,901,84,9.32
+Dog Food,Stella & Chewy's,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,920,38,4.13
+Dog Food,Wellness,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1011,61,6.03
+Cat Litter,Arm & Hammer,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2835,136,4.8
+Cat Litter,Boxiecat,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,683,69,10.1
+Cat Litter,Cat's Pride,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,741,33,4.45
+Cat Litter,Dr. Elsey's,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2292,41,1.79
+Cat Litter,Fresh Step,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2226,108,4.85
+Cat Litter,Nature's Miracle,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,878,75,8.54
+Cat Litter,PetSafe,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1039,14,1.35
+Cat Litter,Tidy Cats,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2421,104,4.3
+Cat Litter,World's Best,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1027,34,3.31
+Cat Litter,ökocat,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,665,20,3.01
+Flea & Tick,Advantage,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2406,89,3.7
+Flea & Tick,Amazon Basics,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2414,6,0.25
+Flea & Tick,Capstar,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1764,20,1.13
+Flea & Tick,Frontline,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1734,20,1.15
+Flea & Tick,Hartz,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2874,33,1.15
+Flea & Tick,K9 Advantix,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1731,40,2.31
+Flea & Tick,PetArmor,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,1523,23,1.51
+Flea & Tick,Seresto,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,5118,28,0.55
+Flea & Tick,TevraPet,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,2598,21,0.81
+Flea & Tick,Vet's Best,damaged_packaging,Arrived damaged,pain,Delivery & service,2 Delivery,negative,3160,97,3.07
+Dog Food,Blue Buffalo,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,3222,27,0.84
+Dog Food,Cesar,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1203,45,3.74
+Dog Food,Hill's Science Diet,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1956,12,0.61
+Dog Food,Nutro,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,843,9,1.07
+Dog Food,Pedigree,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1896,51,2.69
+Dog Food,Purina ONE,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1741,37,2.13
+Dog Food,Purina Pro Plan,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2160,27,1.25
+Dog Food,Royal Canin,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,901,9,1.0
+Dog Food,Stella & Chewy's,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,920,9,0.98
+Dog Food,Wellness,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1011,9,0.89
+Cat Litter,Arm & Hammer,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2835,14,0.49
+Cat Litter,Boxiecat,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,683,2,0.29
+Cat Litter,Cat's Pride,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,741,2,0.27
+Cat Litter,Dr. Elsey's,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2292,9,0.39
+Cat Litter,Fresh Step,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2226,27,1.21
+Cat Litter,Nature's Miracle,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,878,8,0.91
+Cat Litter,PetSafe,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1039,10,0.96
+Cat Litter,Tidy Cats,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2421,52,2.15
+Cat Litter,World's Best,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1027,4,0.39
+Cat Litter,ökocat,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,665,3,0.45
+Flea & Tick,Advantage,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2406,30,1.25
+Flea & Tick,Amazon Basics,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2414,1,0.04
+Flea & Tick,Capstar,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1764,4,0.23
+Flea & Tick,Frontline,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1734,7,0.4
+Flea & Tick,Hartz,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2874,7,0.24
+Flea & Tick,K9 Advantix,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1731,8,0.46
+Flea & Tick,PetArmor,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,1523,8,0.53
+Flea & Tick,Seresto,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,5118,10,0.2
+Flea & Tick,TevraPet,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,2598,6,0.23
+Flea & Tick,Vet's Best,delivery_problem,Late / short delivery,pain,Delivery & service,2 Delivery,negative,3160,32,1.01
+Dog Food,Blue Buffalo,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,3222,52,1.61
+Dog Food,Cesar,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1203,13,1.08
+Dog Food,Hill's Science Diet,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1956,27,1.38
+Dog Food,Nutro,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,843,14,1.66
+Dog Food,Pedigree,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1896,15,0.79
+Dog Food,Purina ONE,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1741,21,1.21
+Dog Food,Purina Pro Plan,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2160,34,1.57
+Dog Food,Royal Canin,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,901,24,2.66
+Dog Food,Stella & Chewy's,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,920,11,1.2
+Dog Food,Wellness,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1011,19,1.88
+Cat Litter,Arm & Hammer,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2835,35,1.23
+Cat Litter,Boxiecat,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,683,4,0.59
+Cat Litter,Cat's Pride,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,741,3,0.4
+Cat Litter,Dr. Elsey's,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2292,29,1.27
+Cat Litter,Fresh Step,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2226,11,0.49
+Cat Litter,Nature's Miracle,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,878,7,0.8
+Cat Litter,PetSafe,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1039,6,0.58
+Cat Litter,Tidy Cats,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2421,31,1.28
+Cat Litter,World's Best,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1027,5,0.49
+Cat Litter,ökocat,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,665,4,0.6
+Flea & Tick,Advantage,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2406,145,6.03
+Flea & Tick,Amazon Basics,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2414,15,0.62
+Flea & Tick,Capstar,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1764,21,1.19
+Flea & Tick,Frontline,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1734,93,5.36
+Flea & Tick,Hartz,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2874,16,0.56
+Flea & Tick,K9 Advantix,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1731,55,3.18
+Flea & Tick,PetArmor,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,1523,17,1.12
+Flea & Tick,Seresto,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,5118,550,10.75
+Flea & Tick,TevraPet,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,2598,12,0.46
+Flea & Tick,Vet's Best,authenticity,Counterfeit worry,pain,Delivery & service,2 Delivery,negative,3160,24,0.76
+Dog Food,Blue Buffalo,hard_to_use,Hard to use,pain,Usability,3 First use,negative,3222,7,0.22
+Dog Food,Cesar,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1203,5,0.42
+Dog Food,Hill's Science Diet,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1956,6,0.31
+Dog Food,Nutro,hard_to_use,Hard to use,pain,Usability,3 First use,negative,843,3,0.36
+Dog Food,Pedigree,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1896,10,0.53
+Dog Food,Purina ONE,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1741,4,0.23
+Dog Food,Purina Pro Plan,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2160,5,0.23
+Dog Food,Royal Canin,hard_to_use,Hard to use,pain,Usability,3 First use,negative,901,6,0.67
+Dog Food,Stella & Chewy's,hard_to_use,Hard to use,pain,Usability,3 First use,negative,920,4,0.43
+Dog Food,Wellness,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1011,8,0.79
+Cat Litter,Arm & Hammer,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2835,72,2.54
+Cat Litter,Boxiecat,hard_to_use,Hard to use,pain,Usability,3 First use,negative,683,17,2.49
+Cat Litter,Cat's Pride,hard_to_use,Hard to use,pain,Usability,3 First use,negative,741,8,1.08
+Cat Litter,Dr. Elsey's,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2292,132,5.76
+Cat Litter,Fresh Step,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2226,54,2.43
+Cat Litter,Nature's Miracle,hard_to_use,Hard to use,pain,Usability,3 First use,negative,878,20,2.28
+Cat Litter,PetSafe,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1039,3,0.29
+Cat Litter,Tidy Cats,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2421,114,4.71
+Cat Litter,World's Best,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1027,4,0.39
+Cat Litter,ökocat,hard_to_use,Hard to use,pain,Usability,3 First use,negative,665,8,1.2
+Flea & Tick,Advantage,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2406,24,1.0
+Flea & Tick,Amazon Basics,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2414,14,0.58
+Flea & Tick,Capstar,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1764,11,0.62
+Flea & Tick,Frontline,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1734,15,0.87
+Flea & Tick,Hartz,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2874,51,1.77
+Flea & Tick,K9 Advantix,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1731,11,0.64
+Flea & Tick,PetArmor,hard_to_use,Hard to use,pain,Usability,3 First use,negative,1523,18,1.18
+Flea & Tick,Seresto,hard_to_use,Hard to use,pain,Usability,3 First use,negative,5118,95,1.86
+Flea & Tick,TevraPet,hard_to_use,Hard to use,pain,Usability,3 First use,negative,2598,50,1.92
+Flea & Tick,Vet's Best,hard_to_use,Hard to use,pain,Usability,3 First use,negative,3160,47,1.49
+Dog Food,Blue Buffalo,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,3222,101,3.13
+Dog Food,Cesar,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1203,60,4.99
+Dog Food,Hill's Science Diet,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1956,72,3.68
+Dog Food,Nutro,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,843,29,3.44
+Dog Food,Pedigree,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1896,68,3.59
+Dog Food,Purina ONE,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1741,51,2.93
+Dog Food,Purina Pro Plan,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2160,74,3.43
+Dog Food,Royal Canin,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,901,59,6.55
+Dog Food,Stella & Chewy's,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,920,57,6.2
+Dog Food,Wellness,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1011,46,4.55
+Cat Litter,Arm & Hammer,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2835,33,1.16
+Cat Litter,Boxiecat,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,683,11,1.61
+Cat Litter,Cat's Pride,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,741,8,1.08
+Cat Litter,Dr. Elsey's,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2292,17,0.74
+Cat Litter,Fresh Step,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2226,23,1.03
+Cat Litter,Nature's Miracle,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,878,10,1.14
+Cat Litter,PetSafe,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1039,19,1.83
+Cat Litter,Tidy Cats,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2421,25,1.03
+Cat Litter,World's Best,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1027,16,1.56
+Cat Litter,ökocat,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,665,7,1.05
+Flea & Tick,Advantage,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2406,48,2.0
+Flea & Tick,Amazon Basics,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2414,65,2.69
+Flea & Tick,Capstar,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1764,21,1.19
+Flea & Tick,Frontline,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1734,68,3.92
+Flea & Tick,Hartz,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2874,36,1.25
+Flea & Tick,K9 Advantix,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1731,28,1.62
+Flea & Tick,PetArmor,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,1523,33,2.17
+Flea & Tick,Seresto,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,5118,179,3.5
+Flea & Tick,TevraPet,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,2598,51,1.96
+Flea & Tick,Vet's Best,returns_service,Can't return / service,pain,Delivery & service,2 Delivery,negative,3160,50,1.58
+Dog Food,Blue Buffalo,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,3222,138,4.28
+Dog Food,Cesar,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1203,16,1.33
+Dog Food,Hill's Science Diet,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1956,106,5.42
+Dog Food,Nutro,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,843,38,4.51
+Dog Food,Pedigree,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1896,26,1.37
+Dog Food,Purina ONE,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1741,21,1.21
+Dog Food,Purina Pro Plan,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2160,56,2.59
+Dog Food,Royal Canin,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,901,11,1.22
+Dog Food,Stella & Chewy's,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,920,17,1.85
+Dog Food,Wellness,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1011,46,4.55
+Cat Litter,Arm & Hammer,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2835,38,1.34
+Cat Litter,Boxiecat,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,683,2,0.29
+Cat Litter,Cat's Pride,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,741,2,0.27
+Cat Litter,Dr. Elsey's,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2292,8,0.35
+Cat Litter,Fresh Step,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2226,19,0.85
+Cat Litter,Nature's Miracle,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,878,8,0.91
+Cat Litter,PetSafe,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1039,26,2.5
+Cat Litter,Tidy Cats,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2421,27,1.12
+Cat Litter,World's Best,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1027,9,0.88
+Cat Litter,ökocat,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,665,16,2.41
+Flea & Tick,Advantage,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2406,36,1.5
+Flea & Tick,Amazon Basics,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2414,29,1.2
+Flea & Tick,Capstar,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1764,17,0.96
+Flea & Tick,Frontline,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1734,19,1.1
+Flea & Tick,Hartz,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2874,117,4.07
+Flea & Tick,K9 Advantix,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1731,43,2.48
+Flea & Tick,PetArmor,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,1523,33,2.17
+Flea & Tick,Seresto,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,5118,301,5.88
+Flea & Tick,TevraPet,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,2598,40,1.54
+Flea & Tick,Vet's Best,safety_concern,Safety scare / recall,pain,Trust & safety,4 Long-term,negative,3160,153,4.84
+Cat Litter,Arm & Hammer,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2835,22,0.78
+Cat Litter,Boxiecat,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,683,9,1.32
+Cat Litter,Cat's Pride,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,741,6,0.81
+Cat Litter,Dr. Elsey's,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2292,16,0.7
+Cat Litter,Fresh Step,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2226,16,0.72
+Cat Litter,Nature's Miracle,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,878,2,0.23
+Cat Litter,PetSafe,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1039,87,8.37
+Cat Litter,Tidy Cats,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2421,12,0.5
+Cat Litter,World's Best,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1027,4,0.39
+Cat Litter,ökocat,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,665,5,0.75
+Flea & Tick,Advantage,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2406,59,2.45
+Flea & Tick,Amazon Basics,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2414,39,1.62
+Flea & Tick,Capstar,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1764,50,2.83
+Flea & Tick,Frontline,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1734,25,1.44
+Flea & Tick,Hartz,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2874,44,1.53
+Flea & Tick,K9 Advantix,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1731,37,2.14
+Flea & Tick,PetArmor,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,1523,24,1.58
+Flea & Tick,Seresto,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,5118,265,5.18
+Flea & Tick,TevraPet,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,2598,58,2.23
+Flea & Tick,Vet's Best,wears_off,Wears off too soon,pain,Product performance,4 Long-term,negative,3160,30,0.95
+Dog Food,Blue Buffalo,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,3222,42,1.3
+Dog Food,Cesar,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,1203,8,0.67
+Dog Food,Hill's Science Diet,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,1956,85,4.35
+Dog Food,Nutro,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,843,18,2.14
+Dog Food,Pedigree,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,1896,32,1.69
+Dog Food,Purina ONE,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,1741,46,2.64
+Dog Food,Purina Pro Plan,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,2160,69,3.19
+Dog Food,Royal Canin,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,901,17,1.89
+Dog Food,Stella & Chewy's,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,920,104,11.3
+Dog Food,Wellness,texture_size,Texture / kibble size,pain,Product quality & consistency,3 First use,negative,1011,38,3.76
+Dog Food,Blue Buffalo,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,11630,7109,61.13
+Dog Food,Cesar,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,7883,5310,67.36
+Dog Food,Hill's Science Diet,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,11012,6351,57.67
+Dog Food,Nutro,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,4101,2447,59.67
+Dog Food,Pedigree,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,10382,6113,58.88
+Dog Food,Purina ONE,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,8240,5357,65.01
+Dog Food,Purina Pro Plan,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,8399,4951,58.95
+Dog Food,Royal Canin,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,5928,3197,53.93
+Dog Food,Stella & Chewy's,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,3934,2785,70.79
+Dog Food,Wellness,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,3277,2131,65.03
+Cat Litter,Arm & Hammer,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,7391,887,12.0
+Cat Litter,Boxiecat,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,1316,190,14.44
+Cat Litter,Cat's Pride,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,2145,275,12.82
+Cat Litter,Dr. Elsey's,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,6197,1016,16.4
+Cat Litter,Fresh Step,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,9586,1134,11.83
+Cat Litter,Nature's Miracle,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,1105,135,12.22
+Cat Litter,PetSafe,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,3324,349,10.5
+Cat Litter,Tidy Cats,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,8005,979,12.23
+Cat Litter,World's Best,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,3451,487,14.11
+Cat Litter,ökocat,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,1912,394,20.61
+Flea & Tick,Advantage,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,4642,94,2.02
+Flea & Tick,Amazon Basics,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,1622,35,2.16
+Flea & Tick,Capstar,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,2768,95,3.43
+Flea & Tick,Frontline,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,1888,28,1.48
+Flea & Tick,Hartz,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,2862,111,3.88
+Flea & Tick,K9 Advantix,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,2612,53,2.03
+Flea & Tick,PetArmor,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,2145,59,2.75
+Flea & Tick,Seresto,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,8755,206,2.35
+Flea & Tick,TevraPet,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,3018,50,1.66
+Flea & Tick,Vet's Best,pet_loves,Pet loves it,praise,Pet health & acceptance,3 First use,positive,5294,162,3.06
+Dog Food,Blue Buffalo,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,11630,439,3.77
+Dog Food,Cesar,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,7883,26,0.33
+Dog Food,Hill's Science Diet,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,11012,574,5.21
+Dog Food,Nutro,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,4101,202,4.93
+Dog Food,Pedigree,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,10382,114,1.1
+Dog Food,Purina ONE,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,8240,284,3.45
+Dog Food,Purina Pro Plan,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,8399,453,5.39
+Dog Food,Royal Canin,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,5928,224,3.78
+Dog Food,Stella & Chewy's,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,3934,53,1.35
+Dog Food,Wellness,health_benefits,Health benefits,praise,Pet health & acceptance,4 Long-term,positive,3277,138,4.21
+Dog Food,Blue Buffalo,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,11630,134,1.15
+Dog Food,Cesar,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,7883,15,0.19
+Dog Food,Hill's Science Diet,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,11012,352,3.2
+Dog Food,Nutro,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,4101,80,1.95
+Dog Food,Pedigree,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,10382,39,0.38
+Dog Food,Purina ONE,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,8240,133,1.61
+Dog Food,Purina Pro Plan,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,8399,254,3.02
+Dog Food,Royal Canin,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,5928,97,1.64
+Dog Food,Stella & Chewy's,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,3934,15,0.38
+Dog Food,Wellness,good_digestion,Good digestion,praise,Pet health & acceptance,4 Long-term,positive,3277,55,1.68
+Flea & Tick,Advantage,effective,Works,praise,Product performance,3 First use,positive,4642,2709,58.36
+Flea & Tick,Amazon Basics,effective,Works,praise,Product performance,3 First use,positive,1622,1004,61.9
+Flea & Tick,Capstar,effective,Works,praise,Product performance,3 First use,positive,2768,1832,66.18
+Flea & Tick,Frontline,effective,Works,praise,Product performance,3 First use,positive,1888,870,46.08
+Flea & Tick,Hartz,effective,Works,praise,Product performance,3 First use,positive,2862,1301,45.46
+Flea & Tick,K9 Advantix,effective,Works,praise,Product performance,3 First use,positive,2612,1369,52.41
+Flea & Tick,PetArmor,effective,Works,praise,Product performance,3 First use,positive,2145,1312,61.17
+Flea & Tick,Seresto,effective,Works,praise,Product performance,3 First use,positive,8755,4703,53.72
+Flea & Tick,TevraPet,effective,Works,praise,Product performance,3 First use,positive,3018,1781,59.01
+Flea & Tick,Vet's Best,effective,Works,praise,Product performance,3 First use,positive,5294,2892,54.63
+Cat Litter,Arm & Hammer,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,7391,1431,19.36
+Cat Litter,Boxiecat,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,1316,367,27.89
+Cat Litter,Cat's Pride,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,2145,376,17.53
+Cat Litter,Dr. Elsey's,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,6197,1417,22.87
+Cat Litter,Fresh Step,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,9586,1685,17.58
+Cat Litter,Nature's Miracle,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,1105,179,16.2
+Cat Litter,PetSafe,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,3324,739,22.23
+Cat Litter,Tidy Cats,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,8005,1239,15.48
+Cat Litter,World's Best,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,3451,777,22.52
+Cat Litter,ökocat,odor_control_good,Great odor control,praise,Product performance,3 First use,positive,1912,664,34.73
+Cat Litter,Arm & Hammer,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,7391,1380,18.67
+Cat Litter,Boxiecat,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,1316,361,27.43
+Cat Litter,Cat's Pride,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,2145,258,12.03
+Cat Litter,Dr. Elsey's,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,6197,1418,22.88
+Cat Litter,Fresh Step,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,9586,985,10.28
+Cat Litter,Nature's Miracle,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,1105,123,11.13
+Cat Litter,PetSafe,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,3324,249,7.49
+Cat Litter,Tidy Cats,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,8005,646,8.07
+Cat Litter,World's Best,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,3451,646,18.72
+Cat Litter,ökocat,low_dust_tracking,Low dust / tracking,praise,Product performance,3 First use,positive,1912,472,24.69
+Cat Litter,Arm & Hammer,clumps_well,Clumps well,praise,Product performance,3 First use,positive,7391,1771,23.96
+Cat Litter,Boxiecat,clumps_well,Clumps well,praise,Product performance,3 First use,positive,1316,408,31.0
+Cat Litter,Cat's Pride,clumps_well,Clumps well,praise,Product performance,3 First use,positive,2145,462,21.54
+Cat Litter,Dr. Elsey's,clumps_well,Clumps well,praise,Product performance,3 First use,positive,6197,1632,26.34
+Cat Litter,Fresh Step,clumps_well,Clumps well,praise,Product performance,3 First use,positive,9586,1794,18.71
+Cat Litter,Nature's Miracle,clumps_well,Clumps well,praise,Product performance,3 First use,positive,1105,242,21.9
+Cat Litter,PetSafe,clumps_well,Clumps well,praise,Product performance,3 First use,positive,3324,352,10.59
+Cat Litter,Tidy Cats,clumps_well,Clumps well,praise,Product performance,3 First use,positive,8005,1489,18.6
+Cat Litter,World's Best,clumps_well,Clumps well,praise,Product performance,3 First use,positive,3451,853,24.72
+Cat Litter,ökocat,clumps_well,Clumps well,praise,Product performance,3 First use,positive,1912,640,33.47
+Dog Food,Blue Buffalo,good_value,Good value,praise,Value & listing,1 Before purchase,positive,11630,1037,8.92
+Dog Food,Cesar,good_value,Good value,praise,Value & listing,1 Before purchase,positive,7883,828,10.5
+Dog Food,Hill's Science Diet,good_value,Good value,praise,Value & listing,1 Before purchase,positive,11012,826,7.5
+Dog Food,Nutro,good_value,Good value,praise,Value & listing,1 Before purchase,positive,4101,444,10.83
+Dog Food,Pedigree,good_value,Good value,praise,Value & listing,1 Before purchase,positive,10382,1964,18.92
+Dog Food,Purina ONE,good_value,Good value,praise,Value & listing,1 Before purchase,positive,8240,1158,14.05
+Dog Food,Purina Pro Plan,good_value,Good value,praise,Value & listing,1 Before purchase,positive,8399,709,8.44
+Dog Food,Royal Canin,good_value,Good value,praise,Value & listing,1 Before purchase,positive,5928,497,8.38
+Dog Food,Stella & Chewy's,good_value,Good value,praise,Value & listing,1 Before purchase,positive,3934,212,5.39
+Dog Food,Wellness,good_value,Good value,praise,Value & listing,1 Before purchase,positive,3277,254,7.75
+Cat Litter,Arm & Hammer,good_value,Good value,praise,Value & listing,1 Before purchase,positive,7391,631,8.54
+Cat Litter,Boxiecat,good_value,Good value,praise,Value & listing,1 Before purchase,positive,1316,181,13.75
+Cat Litter,Cat's Pride,good_value,Good value,praise,Value & listing,1 Before purchase,positive,2145,367,17.11
+Cat Litter,Dr. Elsey's,good_value,Good value,praise,Value & listing,1 Before purchase,positive,6197,877,14.15
+Cat Litter,Fresh Step,good_value,Good value,praise,Value & listing,1 Before purchase,positive,9586,943,9.84
+Cat Litter,Nature's Miracle,good_value,Good value,praise,Value & listing,1 Before purchase,positive,1105,174,15.75
+Cat Litter,PetSafe,good_value,Good value,praise,Value & listing,1 Before purchase,positive,3324,408,12.27
+Cat Litter,Tidy Cats,good_value,Good value,praise,Value & listing,1 Before purchase,positive,8005,1043,13.03
+Cat Litter,World's Best,good_value,Good value,praise,Value & listing,1 Before purchase,positive,3451,428,12.4
+Cat Litter,ökocat,good_value,Good value,praise,Value & listing,1 Before purchase,positive,1912,253,13.23
+Flea & Tick,Advantage,good_value,Good value,praise,Value & listing,1 Before purchase,positive,4642,541,11.65
+Flea & Tick,Amazon Basics,good_value,Good value,praise,Value & listing,1 Before purchase,positive,1622,400,24.66
+Flea & Tick,Capstar,good_value,Good value,praise,Value & listing,1 Before purchase,positive,2768,204,7.37
+Flea & Tick,Frontline,good_value,Good value,praise,Value & listing,1 Before purchase,positive,1888,273,14.46
+Flea & Tick,Hartz,good_value,Good value,praise,Value & listing,1 Before purchase,positive,2862,468,16.35
+Flea & Tick,K9 Advantix,good_value,Good value,praise,Value & listing,1 Before purchase,positive,2612,271,10.38
+Flea & Tick,PetArmor,good_value,Good value,praise,Value & listing,1 Before purchase,positive,2145,324,15.1
+Flea & Tick,Seresto,good_value,Good value,praise,Value & listing,1 Before purchase,positive,8755,1585,18.1
+Flea & Tick,TevraPet,good_value,Good value,praise,Value & listing,1 Before purchase,positive,3018,638,21.14
+Flea & Tick,Vet's Best,good_value,Good value,praise,Value & listing,1 Before purchase,positive,5294,273,5.16
+Dog Food,Blue Buffalo,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,11630,459,3.95
+Dog Food,Cesar,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,7883,313,3.97
+Dog Food,Hill's Science Diet,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,11012,444,4.03
+Dog Food,Nutro,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,4101,142,3.46
+Dog Food,Pedigree,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,10382,636,6.13
+Dog Food,Purina ONE,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,8240,388,4.71
+Dog Food,Purina Pro Plan,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,8399,309,3.68
+Dog Food,Royal Canin,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,5928,201,3.39
+Dog Food,Stella & Chewy's,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,3934,48,1.22
+Dog Food,Wellness,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,3277,77,2.35
+Cat Litter,Arm & Hammer,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,7391,161,2.18
+Cat Litter,Boxiecat,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,1316,20,1.52
+Cat Litter,Cat's Pride,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,2145,63,2.94
+Cat Litter,Dr. Elsey's,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,6197,135,2.18
+Cat Litter,Fresh Step,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,9586,311,3.24
+Cat Litter,Nature's Miracle,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,1105,31,2.81
+Cat Litter,PetSafe,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,3324,70,2.11
+Cat Litter,Tidy Cats,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,8005,298,3.72
+Cat Litter,World's Best,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,3451,62,1.8
+Cat Litter,ökocat,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,1912,16,0.84
+Flea & Tick,Advantage,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,4642,140,3.02
+Flea & Tick,Amazon Basics,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,1622,21,1.29
+Flea & Tick,Capstar,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,2768,47,1.7
+Flea & Tick,Frontline,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,1888,91,4.82
+Flea & Tick,Hartz,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,2862,67,2.34
+Flea & Tick,K9 Advantix,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,2612,91,3.48
+Flea & Tick,PetArmor,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,2145,42,1.96
+Flea & Tick,Seresto,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,8755,166,1.9
+Flea & Tick,TevraPet,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,3018,66,2.19
+Flea & Tick,Vet's Best,convenient_delivery,Convenient delivery,praise,Delivery & service,2 Delivery,positive,5294,39,0.74
+Dog Food,Blue Buffalo,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,11630,473,4.07
+Dog Food,Cesar,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,7883,202,2.56
+Dog Food,Hill's Science Diet,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,11012,1116,10.13
+Dog Food,Nutro,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,4101,208,5.07
+Dog Food,Pedigree,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,10382,282,2.72
+Dog Food,Purina ONE,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,8240,458,5.56
+Dog Food,Purina Pro Plan,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,8399,955,11.37
+Dog Food,Royal Canin,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,5928,495,8.35
+Dog Food,Stella & Chewy's,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,3934,177,4.5
+Dog Food,Wellness,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,3277,174,5.31
+Cat Litter,Arm & Hammer,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,7391,383,5.18
+Cat Litter,Boxiecat,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,1316,99,7.52
+Cat Litter,Cat's Pride,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,2145,117,5.45
+Cat Litter,Dr. Elsey's,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,6197,456,7.36
+Cat Litter,Fresh Step,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,9586,410,4.28
+Cat Litter,Nature's Miracle,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,1105,54,4.89
+Cat Litter,PetSafe,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,3324,158,4.75
+Cat Litter,Tidy Cats,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,8005,323,4.03
+Cat Litter,World's Best,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,3451,177,5.13
+Cat Litter,ökocat,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,1912,144,7.53
+Flea & Tick,Advantage,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,4642,271,5.84
+Flea & Tick,Amazon Basics,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,1622,110,6.78
+Flea & Tick,Capstar,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,2768,209,7.55
+Flea & Tick,Frontline,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,1888,99,5.24
+Flea & Tick,Hartz,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,2862,165,5.77
+Flea & Tick,K9 Advantix,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,2612,158,6.05
+Flea & Tick,PetArmor,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,2145,159,7.41
+Flea & Tick,Seresto,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,8755,751,8.58
+Flea & Tick,TevraPet,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,3018,222,7.36
+Flea & Tick,Vet's Best,recommend_rebuy,Would buy again,praise,Loyalty & trust,4 Long-term,positive,5294,424,8.01
+Dog Food,Blue Buffalo,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,3222,78,2.42
+Dog Food,Cesar,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1203,18,1.5
+Dog Food,Hill's Science Diet,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1956,58,2.97
+Dog Food,Nutro,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,843,33,3.91
+Dog Food,Pedigree,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1896,27,1.42
+Dog Food,Purina ONE,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1741,44,2.53
+Dog Food,Purina Pro Plan,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2160,89,4.12
+Dog Food,Royal Canin,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,901,14,1.55
+Dog Food,Stella & Chewy's,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,920,22,2.39
+Dog Food,Wellness,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1011,29,2.87
+Cat Litter,Arm & Hammer,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2835,60,2.12
+Cat Litter,Boxiecat,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,683,11,1.61
+Cat Litter,Cat's Pride,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,741,10,1.35
+Cat Litter,Dr. Elsey's,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2292,81,3.53
+Cat Litter,Fresh Step,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2226,39,1.75
+Cat Litter,Nature's Miracle,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,878,14,1.59
+Cat Litter,PetSafe,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1039,68,6.54
+Cat Litter,Tidy Cats,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2421,70,2.89
+Cat Litter,World's Best,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1027,44,4.28
+Cat Litter,ökocat,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,665,14,2.11
+Flea & Tick,Advantage,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2406,95,3.95
+Flea & Tick,Amazon Basics,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2414,48,1.99
+Flea & Tick,Capstar,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1764,12,0.68
+Flea & Tick,Frontline,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1734,60,3.46
+Flea & Tick,Hartz,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2874,19,0.66
+Flea & Tick,K9 Advantix,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1731,65,3.76
+Flea & Tick,PetArmor,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,1523,25,1.64
+Flea & Tick,Seresto,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,5118,206,4.03
+Flea & Tick,TevraPet,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,2598,22,0.85
+Flea & Tick,Vet's Best,long_time_user,Long-time user,context,Loyalty & trust,4 Long-term,negative,3160,20,0.63
